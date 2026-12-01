@@ -236,12 +236,12 @@
     "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
     "ACUTAAS.NS",
-    "AGARWALEYE.NS",
     "ALICON.NS",
     "ANANDRATHI.NS",
     "ANTHEM.NS",
     "APLLTD.NS",
     "ASAHIINDIA.NS",
+    "AVTNPL.NS",
     "CRAFTSMAN.NS",
     "CYIENT.NS",
     "DYNAMATECH.NS",
@@ -254,7 +254,6 @@
     "KRISHANA.NS",
     "LTTS.NS",
     "LUMAXTECH.NS",
-    "MACPOWER.NS",
     "MANAKCOAT.NS",
     "MBAPL.NS",
     "NAVINFLUOR.NS",
@@ -268,12 +267,11 @@
     "SAILIFE.NS",
     "SAMBHV.NS",
     "SANGAMIND.NS",
-    "SAREGAMA.NS",
-    "SHAILY.NS",
     "SHYAMMETL.NS",
     "SONACOMS.NS",
     "SOUTHBANK.NS",
     "THELEELA.NS",
-    "UNIMECH.NS"
+    "UNIMECH.NS",
+    "UTTAMSUGAR.NS"
   ]
 }
