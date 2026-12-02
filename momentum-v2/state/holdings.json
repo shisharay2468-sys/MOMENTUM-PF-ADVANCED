@@ -256,7 +256,6 @@
   "buyable": [
     "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
-    "ABDL.NS",
     "ACE.NS",
     "ACUTAAS.NS",
     "AJMERA.NS",
@@ -270,7 +269,7 @@
     "CRAFTSMAN.NS",
     "CYIENT.NS",
     "EIMCOELECO.NS",
-    "EMCURE.NS",
+    "GHCLTEXTIL.NS",
     "GLAND.NS",
     "GRWRHITECH.NS",
     "HONASA.NS",
@@ -283,10 +282,8 @@
     "MANAKCOAT.NS",
     "METROPOLIS.NS",
     "NAVINFLUOR.NS",
-    "NEOGEN.NS",
     "NITINSPIN.NS",
     "ORIENTHOT.NS",
-    "PDSL.NS",
     "PETRONET.NS",
     "PGIL.NS",
     "PPLPHARMA.NS",
@@ -298,6 +295,7 @@
     "SONACOMS.NS",
     "SOUTHBANK.NS",
     "THELEELA.NS",
+    "TIMETECHNO.NS",
     "UNIMECH.NS",
     "UTTAMSUGAR.NS"
   ]
