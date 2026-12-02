@@ -29644,15 +29644,6 @@
   ],
   "IPO": [
    {
-    "symbol": "BONFIG",
-    "name": "BONFIGLIOLI TRANS LIMITED",
-    "sector": "Industrials",
-    "price": 828.4,
-    "mcap": 15096,
-    "rank": null,
-    "rs": null
-   },
-   {
     "symbol": "BPLPHARMA",
     "name": "BHARAT PARENTERALS LTD.",
     "sector": "Healthcare",
@@ -29757,15 +29748,6 @@
     "sector": "Basic Materials",
     "price": 800.2,
     "mcap": 4586,
-    "rank": null,
-    "rs": null
-   },
-   {
-    "symbol": "SMT",
-    "name": "SAHAJANAND MEDICAL TECH L",
-    "sector": "Healthcare",
-    "price": 524.15,
-    "mcap": 5365,
     "rank": null,
     "rs": null
    },
