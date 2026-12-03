@@ -29987,7 +29987,7 @@
     "price": 625.7,
     "mcap": 12276,
     "rank": 144,
-    "rs": 75
+    "rs": 74
    },
    {
     "symbol": "HONASA",
@@ -30241,7 +30241,7 @@
     "price": 1762.0,
     "mcap": 2683,
     "rank": 21,
-    "rs": 55
+    "rs": 56
    },
    {
     "symbol": "BLUEJET",
@@ -30458,6 +30458,15 @@
     "sector": "Industrials",
     "price": 293.7,
     "mcap": 1636,
+    "rank": null,
+    "rs": null
+   },
+   {
+    "symbol": "BONFIG",
+    "name": "BONFIGLIOLI TRANS LIMITED",
+    "sector": "Industrials",
+    "price": 830.7,
+    "mcap": 15096,
     "rank": null,
     "rs": null
    },
