@@ -30777,7 +30777,7 @@
     "sector": "Healthcare",
     "price": 1855.6,
     "mcap": 39065,
-    "rank": 122,
+    "rank": 121,
     "rs": 95
    },
    {
@@ -30813,7 +30813,7 @@
     "sector": "Healthcare",
     "price": 625.7,
     "mcap": 12276,
-    "rank": 144,
+    "rank": 143,
     "rs": 74
    },
    {
@@ -30822,7 +30822,7 @@
     "sector": "Consumer Defensive",
     "price": 548.0,
     "mcap": 17355,
-    "rank": 152,
+    "rank": 151,
     "rs": 91
    },
    {
@@ -30831,7 +30831,7 @@
     "sector": "Technology",
     "price": 4358.8,
     "mcap": 46210,
-    "rank": 156,
+    "rank": 155,
     "rs": 78
    },
    {
@@ -30840,7 +30840,7 @@
     "sector": "Consumer Cyclical",
     "price": 727.4,
     "mcap": 3493,
-    "rank": 158,
+    "rank": 157,
     "rs": 88
    },
    {
@@ -30849,7 +30849,7 @@
     "sector": "Consumer Cyclical",
     "price": 179.73,
     "mcap": 3155,
-    "rank": 166,
+    "rank": 165,
     "rs": 92
    },
    {
@@ -30858,7 +30858,7 @@
     "sector": "Basic Materials",
     "price": 5989.5,
     "mcap": 17792,
-    "rank": 168,
+    "rank": 167,
     "rs": 79
    },
    {
@@ -30867,7 +30867,7 @@
     "sector": "Industrials",
     "price": 817.75,
     "mcap": 14968,
-    "rank": 175,
+    "rank": 174,
     "rs": 86
    },
    {
@@ -30876,7 +30876,7 @@
     "sector": "Healthcare",
     "price": 2381.3,
     "mcap": 39718,
-    "rank": 178,
+    "rank": 177,
     "rs": 91
    },
    {
@@ -30885,7 +30885,7 @@
     "sector": "Basic Materials",
     "price": 198.0,
     "mcap": 8504,
-    "rank": 186,
+    "rank": 185,
     "rs": 96
    },
    {
@@ -30894,7 +30894,7 @@
     "sector": "Basic Materials",
     "price": 7530.0,
     "mcap": 17549,
-    "rank": 191,
+    "rank": 190,
     "rs": 91
    },
    {
@@ -30903,7 +30903,7 @@
     "sector": "Basic Materials",
     "price": 244.77,
     "mcap": 7433,
-    "rank": 202,
+    "rank": 201,
     "rs": 97
    },
    {
@@ -30912,7 +30912,7 @@
     "sector": "Consumer Cyclical",
     "price": 1544.6,
     "mcap": 13858,
-    "rank": 205,
+    "rank": 204,
     "rs": 94
    },
    {
@@ -30921,7 +30921,7 @@
     "sector": "Basic Materials",
     "price": 1996.2,
     "mcap": 9271,
-    "rank": 214,
+    "rank": 213,
     "rs": 96
    },
    {
@@ -30930,7 +30930,7 @@
     "sector": "Consumer Cyclical",
     "price": 690.0,
     "mcap": 23906,
-    "rank": 220,
+    "rank": 219,
     "rs": 91
    },
    {
@@ -30948,7 +30948,7 @@
     "sector": "Basic Materials",
     "price": 1364.3,
     "mcap": 37226,
-    "rank": 226,
+    "rank": 225,
     "rs": 90
    },
    {
@@ -30957,7 +30957,7 @@
     "sector": "Consumer Cyclical",
     "price": 2344.4,
     "mcap": 16384,
-    "rank": 238,
+    "rank": 237,
     "rs": 85
    },
    {
@@ -30966,7 +30966,7 @@
     "sector": "Consumer Cyclical",
     "price": 1170.4,
     "mcap": 30125,
-    "rank": 241,
+    "rank": 240,
     "rs": 79
    },
    {
@@ -30975,7 +30975,7 @@
     "sector": "Consumer Cyclical",
     "price": 12368.0,
     "mcap": 31778,
-    "rank": 242,
+    "rank": 241,
     "rs": 89
    },
    {
@@ -30984,7 +30984,7 @@
     "sector": "Consumer Cyclical",
     "price": 198.74,
     "mcap": 40881,
-    "rank": 243,
+    "rank": 242,
     "rs": 73
    },
    {
@@ -30993,7 +30993,7 @@
     "sector": "Financial Services",
     "price": 2425.0,
     "mcap": 40514,
-    "rank": 245,
+    "rank": 244,
     "rs": 87
    },
    {
@@ -31002,7 +31002,7 @@
     "sector": "Consumer Cyclical",
     "price": 969.0,
     "mcap": 57815,
-    "rank": 253,
+    "rank": 252,
     "rs": 93
    },
    {
@@ -31011,7 +31011,7 @@
     "sector": "Healthcare",
     "price": 3471.8,
     "mcap": 57240,
-    "rank": 256,
+    "rank": 255,
     "rs": 93
    },
    {
@@ -31020,7 +31020,7 @@
     "sector": "Healthcare",
     "price": 1021.1,
     "mcap": 57516,
-    "rank": 259,
+    "rank": 258,
     "rs": 86
    },
    {
@@ -31029,7 +31029,7 @@
     "sector": "Basic Materials",
     "price": 10785.0,
     "mcap": 53765,
-    "rank": 261,
+    "rank": 260,
     "rs": 92
    }
   ],
@@ -31041,7 +31041,7 @@
     "price": 1054.8,
     "mcap": 1499,
     "rank": 1,
-    "rs": 56
+    "rs": 57
    },
    {
     "symbol": "AVTNPL",
@@ -31166,7 +31166,7 @@
     "sector": "Healthcare",
     "price": 1341.9,
     "mcap": 12813,
-    "rank": 153,
+    "rank": 152,
     "rs": 54
    },
    {
@@ -31175,7 +31175,7 @@
     "sector": "Basic Materials",
     "price": 500.15,
     "mcap": 20350,
-    "rank": 163,
+    "rank": 162,
     "rs": 91
    },
    {
@@ -31184,7 +31184,7 @@
     "sector": "Real Estate",
     "price": 612.25,
     "mcap": 20439,
-    "rank": 172,
+    "rank": 171,
     "rs": 59
    },
    {
@@ -31193,7 +31193,7 @@
     "sector": "Healthcare",
     "price": 781.8,
     "mcap": 32740,
-    "rank": 183,
+    "rank": 182,
     "rs": 64
    },
    {
@@ -31202,7 +31202,7 @@
     "sector": "Industrials",
     "price": 1249.1,
     "mcap": 19138,
-    "rank": 208,
+    "rank": 207,
     "rs": 71
    },
    {
@@ -31211,7 +31211,7 @@
     "sector": "Industrials",
     "price": 522.2,
     "mcap": 6462,
-    "rank": 223,
+    "rank": 221,
     "rs": 44
    },
    {
@@ -31220,7 +31220,7 @@
     "sector": "Consumer Defensive",
     "price": 1137.2,
     "mcap": 24170,
-    "rank": 224,
+    "rank": 223,
     "rs": 68
    },
    {
@@ -31229,7 +31229,7 @@
     "sector": "Financial Services",
     "price": 572.05,
     "mcap": 33857,
-    "rank": 228,
+    "rank": 227,
     "rs": 67
    },
    {
@@ -31238,7 +31238,7 @@
     "sector": "Consumer Defensive",
     "price": 424.9,
     "mcap": 18035,
-    "rank": 237,
+    "rank": 236,
     "rs": 60
    },
    {
@@ -31247,7 +31247,7 @@
     "sector": "Consumer Cyclical",
     "price": 198.74,
     "mcap": 40881,
-    "rank": 243,
+    "rank": 242,
     "rs": 73
    },
    {
@@ -31256,7 +31256,7 @@
     "sector": "Financial Services",
     "price": 393.5,
     "mcap": 35287,
-    "rank": 244,
+    "rank": 243,
     "rs": 89
    },
    {
@@ -31265,7 +31265,7 @@
     "sector": "Consumer Cyclical",
     "price": 22920.0,
     "mcap": 27851,
-    "rank": 251,
+    "rank": 250,
     "rs": 79
    },
    {
@@ -31274,7 +31274,7 @@
     "sector": "Healthcare",
     "price": 28470.0,
     "mcap": 58956,
-    "rank": 257,
+    "rank": 256,
     "rs": 65
    }
   ],
@@ -31285,15 +31285,6 @@
     "sector": "Industrials",
     "price": 293.7,
     "mcap": 1636,
-    "rank": null,
-    "rs": null
-   },
-   {
-    "symbol": "BONFIG",
-    "name": "BONFIGLIOLI TRANS LIMITED",
-    "sector": "Industrials",
-    "price": 830.7,
-    "mcap": 14995,
     "rank": null,
     "rs": null
    },
