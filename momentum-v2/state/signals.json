@@ -21,7 +21,7 @@
   "price": 1226.5999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 61",
   "last_seen": "2026-10-15",
-  "last_price": 1320.699951171875,
+  "last_price": 1343.300048828125,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -34,7 +34,7 @@
   "price": 1638.9000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 41",
   "last_seen": "2026-09-30",
-  "last_price": 1457.9000244140625,
+  "last_price": 1433.699951171875,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -47,7 +47,7 @@
   "price": 1767.0,
   "detail": "Cleared every entry rule \u00b7 rank 35",
   "last_seen": "2026-10-15",
-  "last_price": 1871.800048828125,
+  "last_price": 1878.9000244140625,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -60,7 +60,7 @@
   "price": 803.3499755859375,
   "detail": "Cleared every entry rule \u00b7 rank 34",
   "last_seen": "2026-09-30",
-  "last_price": 629.9500122070312,
+  "last_price": 631.2999877929688,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -73,7 +73,7 @@
   "price": 819.5499877929688,
   "detail": "Cleared every entry rule \u00b7 rank 46",
   "last_seen": "2026-10-10",
-  "last_price": 850.9000244140625,
+  "last_price": 869.1500244140625,
   "active": false,
   "ended": "2026-10-13"
  },
@@ -86,7 +86,7 @@
   "price": 1365.5999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 17",
   "last_seen": "2026-10-07",
-  "last_price": 1400.4000244140625,
+  "last_price": 1403.699951171875,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -99,7 +99,7 @@
   "price": 74.05000305175781,
   "detail": "Cleared every entry rule \u00b7 rank 28",
   "last_seen": "2026-09-30",
-  "last_price": 62.43000030517578,
+  "last_price": 61.709999084472656,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -151,7 +151,7 @@
   "price": 92.58000183105469,
   "detail": "Cleared every entry rule \u00b7 rank 1",
   "last_seen": "2026-09-30",
-  "last_price": 106.5999984741211,
+  "last_price": 106.2699966430664,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -177,7 +177,7 @@
   "price": 324.54998779296875,
   "detail": "Cleared every entry rule \u00b7 rank 26",
   "last_seen": "2026-10-06",
-  "last_price": 147.66000366210938,
+  "last_price": 147.9499969482422,
   "active": false,
   "ended": "2026-10-07"
  },
@@ -203,7 +203,7 @@
   "price": 1811.5999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 56",
   "last_seen": "2026-10-15",
-  "last_price": 1709.9000244140625,
+  "last_price": 1690.5999755859375,
   "active": false,
   "ended": "2026-10-16"
  },
@@ -216,7 +216,7 @@
   "price": 2835.10009765625,
   "detail": "Cleared every entry rule \u00b7 rank 23",
   "last_seen": "2026-09-29",
-  "last_price": 2045.800048828125,
+  "last_price": 2064.5,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -255,7 +255,7 @@
   "price": 88.27999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 4",
   "last_seen": "2026-10-07",
-  "last_price": 65.19000244140625,
+  "last_price": 64.48999786376953,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -268,7 +268,7 @@
   "price": 781.0999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 10",
   "last_seen": "2026-10-20",
-  "last_price": 615.9500122070312,
+  "last_price": 624.3499755859375,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -281,7 +281,7 @@
   "price": 687.4500122070312,
   "detail": "Cleared every entry rule \u00b7 rank 8",
   "last_seen": "2026-10-02",
-  "last_price": 645.0999755859375,
+  "last_price": 634.5499877929688,
   "active": false,
   "ended": "2026-10-05"
  },
@@ -294,7 +294,7 @@
   "price": 13153.0,
   "detail": "Cleared every entry rule \u00b7 rank 57",
   "last_seen": "2026-10-22",
-  "last_price": 14707.0,
+  "last_price": 14454.0,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -333,7 +333,7 @@
   "price": 74.05000305175781,
   "detail": "Monthly OBV above its 21-month EMA, crossed Aug 2026",
   "last_seen": "2026-09-30",
-  "last_price": 62.43000030517578,
+  "last_price": 61.709999084472656,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -346,7 +346,7 @@
   "price": 1811.5999755859375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Aug 2026",
   "last_seen": "2026-09-30",
-  "last_price": 1709.9000244140625,
+  "last_price": 1690.5999755859375,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -359,7 +359,7 @@
   "price": 13881.0,
   "detail": "Listed 22 Apr 2026 \u00b7 listing-day high Rs 9,281",
   "last_seen": "2026-10-20",
-  "last_price": 12140.0,
+  "last_price": 11969.0,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -385,7 +385,7 @@
   "price": 200.22000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 67",
   "last_seen": "2026-10-14",
-  "last_price": 136.72999572753906,
+  "last_price": 135.11000061035156,
   "active": false,
   "ended": "2026-10-14"
  },
@@ -398,7 +398,7 @@
   "price": 1821.800048828125,
   "detail": "Cleared every entry rule \u00b7 rank 55",
   "last_seen": "2026-09-30",
-  "last_price": 1768.5999755859375,
+  "last_price": 1773.199951171875,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -424,7 +424,7 @@
   "price": 6468.0,
   "detail": "Cleared every entry rule \u00b7 rank 34",
   "last_seen": "2026-10-06",
-  "last_price": 6074.5,
+  "last_price": 6062.5,
   "active": false,
   "ended": "2026-10-07"
  },
@@ -437,7 +437,7 @@
   "price": 139.1199951171875,
   "detail": "Cleared every entry rule \u00b7 rank 49",
   "last_seen": "2026-09-28",
-  "last_price": 148.7899932861328,
+  "last_price": 152.75999450683594,
   "active": false,
   "ended": "2026-09-29"
  },
@@ -450,7 +450,7 @@
   "price": 2917.199951171875,
   "detail": "Cleared every entry rule \u00b7 rank 61",
   "last_seen": "2026-10-22",
-  "last_price": 3438.39990234375,
+  "last_price": 3452.300048828125,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -463,7 +463,7 @@
   "price": 617.6500244140625,
   "detail": "Cleared every entry rule \u00b7 rank 13",
   "last_seen": "2026-10-06",
-  "last_price": 546.0999755859375,
+  "last_price": 534.4000244140625,
   "active": false,
   "ended": "2026-10-07"
  },
@@ -476,7 +476,7 @@
   "price": 630.2999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 36",
   "last_seen": "2026-10-07",
-  "last_price": 443.20001220703125,
+  "last_price": 442.3500061035156,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -489,7 +489,7 @@
   "price": 820.7000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 27",
   "last_seen": "2026-09-27",
-  "last_price": 826.25,
+  "last_price": 818.9500122070312,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -515,7 +515,7 @@
   "price": 1165.300048828125,
   "detail": "Cleared every entry rule \u00b7 rank 151",
   "last_seen": "2026-09-27",
-  "last_price": 1140.0999755859375,
+  "last_price": 1192.699951171875,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -554,7 +554,7 @@
   "price": 1318.199951171875,
   "detail": "Cleared every entry rule \u00b7 rank 37",
   "last_seen": "2026-09-28",
-  "last_price": 1223.199951171875,
+  "last_price": 1229.5999755859375,
   "active": false,
   "ended": "2026-09-29"
  },
@@ -567,7 +567,7 @@
   "price": 1281.0,
   "detail": "Cleared every entry rule \u00b7 rank 85",
   "last_seen": "2026-09-29",
-  "last_price": 1000.7000122070312,
+  "last_price": 1005.9000244140625,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -593,7 +593,7 @@
   "price": 1970.800048828125,
   "detail": "Cleared every entry rule \u00b7 rank 137",
   "last_seen": "2026-09-27",
-  "last_price": 1808.5999755859375,
+  "last_price": 1798.800048828125,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -606,7 +606,7 @@
   "price": 620.0999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 39",
   "last_seen": "2026-10-20",
-  "last_price": 514.7999877929688,
+  "last_price": 506.6499938964844,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -619,7 +619,7 @@
   "price": 1065.0999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 125",
   "last_seen": "2026-10-07",
-  "last_price": 1119.300048828125,
+  "last_price": 1183.5,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -632,7 +632,7 @@
   "price": 4033.39990234375,
   "detail": "Cleared every entry rule \u00b7 rank 50",
   "last_seen": "2026-10-10",
-  "last_price": 4606.89990234375,
+  "last_price": 4509.0,
   "active": false,
   "ended": "2026-10-13"
  },
@@ -645,7 +645,7 @@
   "price": 6237.5,
   "detail": "Cleared every entry rule \u00b7 rank 77",
   "last_seen": "2026-11-07",
-  "last_price": 6073.5,
+  "last_price": 5999.0,
   "active": false,
   "ended": "2026-11-10"
  },
@@ -684,7 +684,7 @@
   "price": 187.24000549316406,
   "detail": "Cleared every entry rule \u00b7 rank 47",
   "last_seen": "2026-11-05",
-  "last_price": 244.1999969482422,
+  "last_price": 243.05999755859375,
   "active": false,
   "ended": "2026-11-06"
  },
@@ -697,7 +697,7 @@
   "price": 964.7000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 79",
   "last_seen": "2026-09-30",
-  "last_price": 831.5499877929688,
+  "last_price": 831.6500244140625,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -723,7 +723,7 @@
   "price": 1952.300048828125,
   "detail": "Cleared every entry rule \u00b7 rank 117",
   "last_seen": "2026-10-07",
-  "last_price": 1991.0,
+  "last_price": 2006.5999755859375,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -736,7 +736,7 @@
   "price": 173.3800048828125,
   "detail": "Monthly OBV above its 21-month EMA, crossed Aug 2026",
   "last_seen": "2026-09-30",
-  "last_price": 218.7100067138672,
+  "last_price": 219.83999633789062,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -775,7 +775,7 @@
   "price": 593.8499755859375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-22",
-  "last_price": 538.4000244140625,
+  "last_price": 534.0999755859375,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -788,7 +788,7 @@
   "price": 1821.800048828125,
   "detail": "Monthly OBV above its 21-month EMA, crossed Aug 2026",
   "last_seen": "2026-09-27",
-  "last_price": 1768.5999755859375,
+  "last_price": 1773.199951171875,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -853,7 +853,7 @@
   "price": 348.3999938964844,
   "detail": "Listed 08 May 2026 \u00b7 listing-day high Rs 227",
   "last_seen": "2026-10-15",
-  "last_price": 322.3500061035156,
+  "last_price": 322.79998779296875,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -866,7 +866,7 @@
   "price": 594.7000122070312,
   "detail": "Listed 30 Jul 2026 \u00b7 listing-day high Rs 509",
   "last_seen": "2026-10-20",
-  "last_price": 469.79998779296875,
+  "last_price": 467.8999938964844,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -879,7 +879,7 @@
   "price": 156.22999572753906,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 146",
   "last_seen": "2026-10-14",
-  "last_price": 187.85000610351562,
+  "last_price": 184.85000610351562,
   "active": false,
   "ended": "2026-10-14"
  },
@@ -892,7 +892,7 @@
   "price": 266.04998779296875,
   "detail": "Listed 06 Aug 2026 \u00b7 listing-day high Rs 265",
   "last_seen": "2026-10-15",
-  "last_price": 238.1199951171875,
+  "last_price": 237.10000610351562,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -905,7 +905,7 @@
   "price": 2062.5,
   "detail": "Cleared every entry rule \u00b7 rank 56",
   "last_seen": "2026-09-27",
-  "last_price": 2501.39990234375,
+  "last_price": 2626.199951171875,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -918,7 +918,7 @@
   "price": 715.6500244140625,
   "detail": "Cleared every entry rule \u00b7 rank 186",
   "last_seen": "2026-10-02",
-  "last_price": 479.6499938964844,
+  "last_price": 486.79998779296875,
   "active": false,
   "ended": "2026-10-05"
  },
@@ -931,7 +931,7 @@
   "price": 84.6500015258789,
   "detail": "Cleared every entry rule \u00b7 rank 1",
   "last_seen": "2026-10-14",
-  "last_price": 71.29000091552734,
+  "last_price": 70.94000244140625,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -970,7 +970,7 @@
   "price": 1495.4000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 207",
   "last_seen": "2026-09-27",
-  "last_price": 1464.0999755859375,
+  "last_price": 1507.199951171875,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -983,7 +983,7 @@
   "price": 616.1500244140625,
   "detail": "Cleared every entry rule \u00b7 rank 130",
   "last_seen": "2026-09-27",
-  "last_price": 673.8499755859375,
+  "last_price": 682.0499877929688,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -996,7 +996,7 @@
   "price": 740.7999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 170",
   "last_seen": "2026-09-27",
-  "last_price": 646.2000122070312,
+  "last_price": 642.9000244140625,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -1022,7 +1022,7 @@
   "price": 8584.5,
   "detail": "Cleared every entry rule \u00b7 rank 167",
   "last_seen": "2026-09-28",
-  "last_price": 10699.0,
+  "last_price": 11049.0,
   "active": false,
   "ended": "2026-09-29"
  },
@@ -1035,7 +1035,7 @@
   "price": 2385.199951171875,
   "detail": "Cleared every entry rule \u00b7 rank 31",
   "last_seen": "2026-10-22",
-  "last_price": 2910.89990234375,
+  "last_price": 3025.0,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -1048,7 +1048,7 @@
   "price": 612.3499755859375,
   "detail": "Cleared every entry rule \u00b7 rank 44",
   "last_seen": "2026-09-27",
-  "last_price": 736.2000122070312,
+  "last_price": 748.5499877929688,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -1061,7 +1061,7 @@
   "price": 534.7999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 94",
   "last_seen": "2026-10-15",
-  "last_price": 478.20001220703125,
+  "last_price": 490.6499938964844,
   "active": false,
   "ended": "2026-10-16"
  },
@@ -1074,7 +1074,7 @@
   "price": 1064.9000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 35",
   "last_seen": "2026-09-27",
-  "last_price": 1085.4000244140625,
+  "last_price": 1151.0,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -1087,7 +1087,7 @@
   "price": 1329.0999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 147",
   "last_seen": "2026-10-22",
-  "last_price": 1509.4000244140625,
+  "last_price": 1545.0,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -1100,7 +1100,7 @@
   "price": 1162.4000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 66",
   "last_seen": "2026-09-27",
-  "last_price": 885.7999877929688,
+  "last_price": 900.8499755859375,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -1126,7 +1126,7 @@
   "price": 1254.5999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 211",
   "last_seen": "2026-09-27",
-  "last_price": 1681.0,
+  "last_price": 1695.5999755859375,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -1139,7 +1139,7 @@
   "price": 1517.800048828125,
   "detail": "Cleared every entry rule \u00b7 rank 197",
   "last_seen": "2026-10-13",
-  "last_price": 1712.4000244140625,
+  "last_price": 1722.0999755859375,
   "active": false,
   "ended": "2026-10-13"
  },
@@ -1152,7 +1152,7 @@
   "price": 340.8999938964844,
   "detail": "Cleared every entry rule \u00b7 rank 81",
   "last_seen": "2026-10-05",
-  "last_price": 337.95001220703125,
+  "last_price": 342.3500061035156,
   "active": false,
   "ended": "2026-10-06"
  },
@@ -1165,7 +1165,7 @@
   "price": 570.0,
   "detail": "Cleared every entry rule \u00b7 rank 9",
   "last_seen": "2026-10-20",
-  "last_price": 508.0,
+  "last_price": 508.8500061035156,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -1191,7 +1191,7 @@
   "price": 167.47000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 33",
   "last_seen": "2026-10-22",
-  "last_price": 146.2899932861328,
+  "last_price": 146.49000549316406,
   "active": false,
   "ended": "2026-10-23"
  },
@@ -1217,7 +1217,7 @@
   "price": 1402.699951171875,
   "detail": "Cleared every entry rule \u00b7 rank 6",
   "last_seen": "2026-09-28",
-  "last_price": 1535.199951171875,
+  "last_price": 1570.800048828125,
   "active": false,
   "ended": "2026-09-29"
  },
@@ -1230,7 +1230,7 @@
   "price": 1699.5,
   "detail": "Cleared every entry rule \u00b7 rank 150",
   "last_seen": "2026-09-27",
-  "last_price": 2058.800048828125,
+  "last_price": 2127.60009765625,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -1243,7 +1243,7 @@
   "price": 3050.60009765625,
   "detail": "Cleared every entry rule \u00b7 rank 32",
   "last_seen": "2026-09-30",
-  "last_price": 2689.199951171875,
+  "last_price": 2629.5,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -1256,7 +1256,7 @@
   "price": 523.2000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 100",
   "last_seen": "2026-10-22",
-  "last_price": 561.7999877929688,
+  "last_price": 600.25,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -1295,7 +1295,7 @@
   "price": 129.9499969482422,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-10",
-  "last_price": 109.18000030517578,
+  "last_price": 106.70999908447266,
   "active": false,
   "ended": "2026-10-13"
  },
@@ -1321,7 +1321,7 @@
   "price": 1796.300048828125,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-22",
-  "last_price": 1751.199951171875,
+  "last_price": 1736.5999755859375,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -1334,7 +1334,7 @@
   "price": 3594.10009765625,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-07",
-  "last_price": 3736.60009765625,
+  "last_price": 3894.5,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -1347,7 +1347,7 @@
   "price": 715.6500244140625,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-07",
-  "last_price": 479.6499938964844,
+  "last_price": 486.79998779296875,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -1360,7 +1360,7 @@
   "price": 532.5,
   "detail": "Monthly OBV above its 21-month EMA, crossed Aug 2026",
   "last_seen": "2026-09-30",
-  "last_price": 490.6000061035156,
+  "last_price": 491.0,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -1373,7 +1373,7 @@
   "price": 1254.5999755859375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Aug 2026",
   "last_seen": "2026-09-30",
-  "last_price": 1681.0,
+  "last_price": 1695.5999755859375,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -1399,7 +1399,7 @@
   "price": 60.459999084472656,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 48",
   "last_seen": "2026-10-22",
-  "last_price": 54.9900016784668,
+  "last_price": 54.130001068115234,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -1412,7 +1412,7 @@
   "price": 402.54998779296875,
   "detail": "Cleared every entry rule \u00b7 rank 286",
   "last_seen": "2026-10-14",
-  "last_price": 413.45001220703125,
+  "last_price": 411.04998779296875,
   "active": false,
   "ended": "2026-10-14"
  },
@@ -1425,7 +1425,7 @@
   "price": 4746.7998046875,
   "detail": "Cleared every entry rule \u00b7 rank 277",
   "last_seen": "2026-09-30",
-  "last_price": 4216.5,
+  "last_price": 4193.7998046875,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -1451,7 +1451,7 @@
   "price": 739.1500244140625,
   "detail": "Cleared every entry rule \u00b7 rank 19",
   "last_seen": "2026-10-02",
-  "last_price": 613.1500244140625,
+  "last_price": 626.4500122070312,
   "active": false,
   "ended": "2026-10-05"
  },
@@ -1464,7 +1464,7 @@
   "price": 618.0499877929688,
   "detail": "Cleared every entry rule \u00b7 rank 135",
   "last_seen": "2026-10-15",
-  "last_price": 531.7000122070312,
+  "last_price": 539.7000122070312,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -1490,7 +1490,7 @@
   "price": 880.0,
   "detail": "Cleared every entry rule \u00b7 rank 59",
   "last_seen": "2026-09-28",
-  "last_price": 687.5999755859375,
+  "last_price": 683.3499755859375,
   "active": false,
   "ended": "2026-09-29"
  },
@@ -1555,7 +1555,7 @@
   "price": 457.3500061035156,
   "detail": "Cleared every entry rule \u00b7 rank 71",
   "last_seen": "2026-09-27",
-  "last_price": 417.6499938964844,
+  "last_price": 411.95001220703125,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -1568,7 +1568,7 @@
   "price": 1793.199951171875,
   "detail": "Cleared every entry rule \u00b7 rank 89",
   "last_seen": "2026-10-22",
-  "last_price": 1740.199951171875,
+  "last_price": 1775.0999755859375,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -1581,7 +1581,7 @@
   "price": 1696.9000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 281",
   "last_seen": "2026-09-27",
-  "last_price": 1501.4000244140625,
+  "last_price": 1519.0,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -1593,7 +1593,7 @@
   "date": "2026-09-27",
   "price": 546.1500244140625,
   "detail": "Cleared every entry rule \u00b7 rank 266",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 703.8499755859375,
   "active": true,
   "ended": null
@@ -1633,7 +1633,7 @@
   "price": 664.2000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 68",
   "last_seen": "2026-10-15",
-  "last_price": 564.25,
+  "last_price": 570.7999877929688,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -1646,7 +1646,7 @@
   "price": 1665.0999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 101",
   "last_seen": "2026-09-30",
-  "last_price": 1902.699951171875,
+  "last_price": 1952.0,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -1672,7 +1672,7 @@
   "price": 7534.5,
   "detail": "Cleared every entry rule \u00b7 rank 82",
   "last_seen": "2026-09-27",
-  "last_price": 7312.5,
+  "last_price": 7241.0,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -1685,7 +1685,7 @@
   "price": 834.8499755859375,
   "detail": "Cleared every entry rule \u00b7 rank 171",
   "last_seen": "2026-10-07",
-  "last_price": 827.9000244140625,
+  "last_price": 815.0,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -1698,7 +1698,7 @@
   "price": 2163.199951171875,
   "detail": "Cleared every entry rule \u00b7 rank 131",
   "last_seen": "2026-10-14",
-  "last_price": 1753.0,
+  "last_price": 1734.0999755859375,
   "active": false,
   "ended": "2026-10-14"
  },
@@ -1711,7 +1711,7 @@
   "price": 1513.5999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 245",
   "last_seen": "2026-09-27",
-  "last_price": 1632.5,
+  "last_price": 1634.699951171875,
   "active": false,
   "ended": "2026-09-28"
  },
@@ -1737,7 +1737,7 @@
   "price": 2719.800048828125,
   "detail": "Cleared every entry rule \u00b7 rank 17",
   "last_seen": "2026-10-22",
-  "last_price": 2399.60009765625,
+  "last_price": 2374.39990234375,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -1789,7 +1789,7 @@
   "price": 731.9000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 207",
   "last_seen": "2026-11-07",
-  "last_price": 642.5999755859375,
+  "last_price": 645.8499755859375,
   "active": false,
   "ended": "2026-11-10"
  },
@@ -1802,7 +1802,7 @@
   "price": 1121.4000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 122",
   "last_seen": "2026-09-29",
-  "last_price": 1145.4000244140625,
+  "last_price": 1097.5,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -1815,7 +1815,7 @@
   "price": 2719.800048828125,
   "detail": "Monthly OBV above its 21-month EMA, crossed Aug 2026",
   "last_seen": "2026-09-30",
-  "last_price": 2399.60009765625,
+  "last_price": 2374.39990234375,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -1828,7 +1828,7 @@
   "price": 1652.800048828125,
   "detail": "Monthly OBV above its 21-month EMA, crossed Aug 2026",
   "last_seen": "2026-09-29",
-  "last_price": 1360.0,
+  "last_price": 1375.0,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -1841,7 +1841,7 @@
   "price": 21.40999984741211,
   "detail": "Monthly OBV above its 21-month EMA, crossed Aug 2026",
   "last_seen": "2026-09-29",
-  "last_price": 20.299999237060547,
+  "last_price": 20.020000457763672,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -1854,7 +1854,7 @@
   "price": 8646.0,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-09-30",
-  "last_price": 6787.5,
+  "last_price": 6784.0,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -1867,7 +1867,7 @@
   "price": 125.66999816894531,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-07",
-  "last_price": 119.4000015258789,
+  "last_price": 119.04000091552734,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -1906,7 +1906,7 @@
   "price": 1085.4000244140625,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 854",
   "last_seen": "2026-09-29",
-  "last_price": 894.5999755859375,
+  "last_price": 881.2000122070312,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -1919,7 +1919,7 @@
   "price": 1159.449951171875,
   "detail": "Cleared every entry rule \u00b7 rank 39",
   "last_seen": "2026-09-30",
-  "last_price": 837.1500244140625,
+  "last_price": 834.4500122070312,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -1932,7 +1932,7 @@
   "price": 650.3499755859375,
   "detail": "Cleared every entry rule \u00b7 rank 149",
   "last_seen": "2026-09-30",
-  "last_price": 610.5999755859375,
+  "last_price": 618.5,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -1945,7 +1945,7 @@
   "price": 4571.2001953125,
   "detail": "Cleared every entry rule \u00b7 rank 26",
   "last_seen": "2026-10-06",
-  "last_price": 4184.7998046875,
+  "last_price": 4146.89990234375,
   "active": false,
   "ended": "2026-10-07"
  },
@@ -1958,7 +1958,7 @@
   "price": 57.400001525878906,
   "detail": "Cleared every entry rule \u00b7 rank 108",
   "last_seen": "2026-10-22",
-  "last_price": 47.09000015258789,
+  "last_price": 45.31999969482422,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -1971,7 +1971,7 @@
   "price": 477.54998779296875,
   "detail": "Cleared every entry rule \u00b7 rank 27",
   "last_seen": "2026-10-15",
-  "last_price": 378.1499938964844,
+  "last_price": 375.04998779296875,
   "active": false,
   "ended": "2026-10-16"
  },
@@ -1984,7 +1984,7 @@
   "price": 62.779998779296875,
   "detail": "Cleared every entry rule \u00b7 rank 171",
   "last_seen": "2026-10-05",
-  "last_price": 56.45000076293945,
+  "last_price": 57.47999954223633,
   "active": false,
   "ended": "2026-10-06"
  },
@@ -2010,7 +2010,7 @@
   "price": 452.25,
   "detail": "Cleared every entry rule \u00b7 rank 14",
   "last_seen": "2026-10-05",
-  "last_price": 449.1499938964844,
+  "last_price": 444.45001220703125,
   "active": false,
   "ended": "2026-10-06"
  },
@@ -2036,7 +2036,7 @@
   "price": 1918.0,
   "detail": "Cleared every entry rule \u00b7 rank 59",
   "last_seen": "2026-09-28",
-  "last_price": 2003.300048828125,
+  "last_price": 1962.699951171875,
   "active": false,
   "ended": "2026-09-29"
  },
@@ -2049,7 +2049,7 @@
   "price": 79.5999984741211,
   "detail": "Cleared every entry rule \u00b7 rank 238",
   "last_seen": "2026-10-20",
-  "last_price": 72.37999725341797,
+  "last_price": 72.62999725341797,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -2062,7 +2062,7 @@
   "price": 58.849998474121094,
   "detail": "Cleared every entry rule \u00b7 rank 103",
   "last_seen": "2026-09-28",
-  "last_price": 42.38999938964844,
+  "last_price": 42.040000915527344,
   "active": false,
   "ended": "2026-09-29"
  },
@@ -2088,7 +2088,7 @@
   "price": 370.75,
   "detail": "Cleared every entry rule \u00b7 rank 106",
   "last_seen": "2026-10-15",
-  "last_price": 354.1000061035156,
+  "last_price": 347.75,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -2101,7 +2101,7 @@
   "price": 20.329999923706055,
   "detail": "Cleared every entry rule \u00b7 rank 62",
   "last_seen": "2026-09-29",
-  "last_price": 20.299999237060547,
+  "last_price": 20.020000457763672,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -2114,7 +2114,7 @@
   "price": 4117.89990234375,
   "detail": "Cleared every entry rule \u00b7 rank 78",
   "last_seen": "2026-09-29",
-  "last_price": 3650.699951171875,
+  "last_price": 3584.60009765625,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -2127,7 +2127,7 @@
   "price": 108.44000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 13",
   "last_seen": "2026-09-29",
-  "last_price": 105.11000061035156,
+  "last_price": 105.62999725341797,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -2153,7 +2153,7 @@
   "price": 1212.9000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 84",
   "last_seen": "2026-09-29",
-  "last_price": 773.0499877929688,
+  "last_price": 757.4500122070312,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -2166,7 +2166,7 @@
   "price": 137.77000427246094,
   "detail": "Cleared every entry rule \u00b7 rank 225",
   "last_seen": "2026-10-02",
-  "last_price": 118.22000122070312,
+  "last_price": 118.48999786376953,
   "active": false,
   "ended": "2026-10-05"
  },
@@ -2270,7 +2270,7 @@
   "price": 3620.800048828125,
   "detail": "Cleared every entry rule \u00b7 rank 177",
   "last_seen": "2026-10-07",
-  "last_price": 3305.699951171875,
+  "last_price": 3289.800048828125,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2309,7 +2309,7 @@
   "price": 591.6500244140625,
   "detail": "Cleared every entry rule \u00b7 rank 75",
   "last_seen": "2026-10-07",
-  "last_price": 538.4000244140625,
+  "last_price": 534.0999755859375,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2335,7 +2335,7 @@
   "price": 131.72999572753906,
   "detail": "Cleared every entry rule \u00b7 rank 125",
   "last_seen": "2026-09-30",
-  "last_price": 119.4000015258789,
+  "last_price": 119.04000091552734,
   "active": false,
   "ended": "2026-10-01"
  },
@@ -2348,7 +2348,7 @@
   "price": 401.04998779296875,
   "detail": "Cleared every entry rule \u00b7 rank 43",
   "last_seen": "2026-10-14",
-  "last_price": 384.6499938964844,
+  "last_price": 385.79998779296875,
   "active": false,
   "ended": "2026-10-14"
  },
@@ -2361,7 +2361,7 @@
   "price": 869.7999877929688,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-10",
-  "last_price": 1004.1500244140625,
+  "last_price": 1021.1500244140625,
   "active": false,
   "ended": "2026-10-13"
  },
@@ -2387,7 +2387,7 @@
   "price": 1104.5999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 145",
   "last_seen": "2026-10-29",
-  "last_price": 1332.0999755859375,
+  "last_price": 1384.800048828125,
   "active": false,
   "ended": "2026-10-29"
  },
@@ -2400,7 +2400,7 @@
   "price": 729.5,
   "detail": "Cleared every entry rule \u00b7 rank 3",
   "last_seen": "2026-10-15",
-  "last_price": 606.5,
+  "last_price": 594.4000244140625,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -2426,7 +2426,7 @@
   "price": 2093.39990234375,
   "detail": "Cleared every entry rule \u00b7 rank 114",
   "last_seen": "2026-10-07",
-  "last_price": 1591.9000244140625,
+  "last_price": 1567.300048828125,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2478,7 +2478,7 @@
   "price": 268.70001220703125,
   "detail": "Cleared every entry rule \u00b7 rank 8",
   "last_seen": "2026-10-22",
-  "last_price": 301.3500061035156,
+  "last_price": 293.1499938964844,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -2491,7 +2491,7 @@
   "price": 888.25,
   "detail": "Cleared every entry rule \u00b7 rank 160",
   "last_seen": "2026-10-22",
-  "last_price": 709.6500244140625,
+  "last_price": 714.7999877929688,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -2504,7 +2504,7 @@
   "price": 1944.9000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 110",
   "last_seen": "2026-10-15",
-  "last_price": 1802.0,
+  "last_price": 1831.0,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -2530,7 +2530,7 @@
   "price": 507.3999938964844,
   "detail": "Cleared every entry rule \u00b7 rank 54",
   "last_seen": "2026-10-07",
-  "last_price": 416.75,
+  "last_price": 397.6000061035156,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2543,7 +2543,7 @@
   "price": 529.25,
   "detail": "Cleared every entry rule \u00b7 rank 18",
   "last_seen": "2026-10-07",
-  "last_price": 401.79998779296875,
+  "last_price": 403.3500061035156,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2556,7 +2556,7 @@
   "price": 230.27000427246094,
   "detail": "Cleared every entry rule \u00b7 rank 213",
   "last_seen": "2026-11-28",
-  "last_price": 283.8999938964844,
+  "last_price": 284.95001220703125,
   "active": false,
   "ended": "2026-12-01"
  },
@@ -2569,7 +2569,7 @@
   "price": 87.19000244140625,
   "detail": "Monthly OBV above its 21-month EMA, crossed Oct 2026",
   "last_seen": "2026-10-22",
-  "last_price": 71.29000091552734,
+  "last_price": 70.94000244140625,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -2582,7 +2582,7 @@
   "price": 789.0499877929688,
   "detail": "Listed 16 Sep 2026 \u00b7 listing-day high Rs 671",
   "last_seen": "2026-10-14",
-  "last_price": 776.0,
+  "last_price": 781.1500244140625,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -2595,7 +2595,7 @@
   "price": 1269.5999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 252",
   "last_seen": "2026-10-06",
-  "last_price": 1024.4000244140625,
+  "last_price": 1016.7999877929688,
   "active": false,
   "ended": "2026-10-07"
  },
@@ -2608,7 +2608,7 @@
   "price": 5537.0,
   "detail": "Cleared every entry rule \u00b7 rank 172",
   "last_seen": "2026-10-07",
-  "last_price": 6109.0,
+  "last_price": 6310.5,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2621,7 +2621,7 @@
   "price": 2442.39990234375,
   "detail": "Cleared every entry rule \u00b7 rank 29",
   "last_seen": "2026-10-20",
-  "last_price": 2234.0,
+  "last_price": 2274.300048828125,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -2634,7 +2634,7 @@
   "price": 851.2000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 61",
   "last_seen": "2026-10-07",
-  "last_price": 826.25,
+  "last_price": 818.9500122070312,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2673,7 +2673,7 @@
   "price": 8536.0,
   "detail": "Cleared every entry rule \u00b7 rank 191",
   "last_seen": "2026-10-15",
-  "last_price": 10699.0,
+  "last_price": 11049.0,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -2711,7 +2711,7 @@
   "date": "2026-10-06",
   "price": 162.19000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 100",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 184.16000366210938,
   "active": true,
   "ended": null
@@ -2738,7 +2738,7 @@
   "price": 1649.199951171875,
   "detail": "Cleared every entry rule \u00b7 rank 19",
   "last_seen": "2026-10-07",
-  "last_price": 1112.699951171875,
+  "last_price": 1081.0999755859375,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2764,7 +2764,7 @@
   "price": 1093.4000244140625,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 854",
   "last_seen": "2026-10-07",
-  "last_price": 894.5999755859375,
+  "last_price": 881.2000122070312,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2777,7 +2777,7 @@
   "price": 511.1499938964844,
   "detail": "Listed 01 Jul 2026 \u00b7 listing-day high Rs 469",
   "last_seen": "2026-10-22",
-  "last_price": 495.20001220703125,
+  "last_price": 501.6000061035156,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -2790,7 +2790,7 @@
   "price": 197.33999633789062,
   "detail": "Listed 08 Jul 2026 \u00b7 listing-day high Rs 192",
   "last_seen": "2026-10-29",
-  "last_price": 195.6300048828125,
+  "last_price": 192.32000732421875,
   "active": false,
   "ended": "2026-10-29"
  },
@@ -2803,7 +2803,7 @@
   "price": 626.5499877929688,
   "detail": "Cleared every entry rule \u00b7 rank 148",
   "last_seen": "2026-10-07",
-  "last_price": 610.5999755859375,
+  "last_price": 618.5,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2855,7 +2855,7 @@
   "price": 101.0999984741211,
   "detail": "Cleared every entry rule \u00b7 rank 168",
   "last_seen": "2026-10-20",
-  "last_price": 83.47000122070312,
+  "last_price": 81.56999969482422,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -2881,7 +2881,7 @@
   "price": 537.0,
   "detail": "Cleared every entry rule \u00b7 rank 50",
   "last_seen": "2026-10-07",
-  "last_price": 446.95001220703125,
+  "last_price": 432.95001220703125,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2894,7 +2894,7 @@
   "price": 1343.800048828125,
   "detail": "Cleared every entry rule \u00b7 rank 154",
   "last_seen": "2026-11-07",
-  "last_price": 1681.0,
+  "last_price": 1695.5999755859375,
   "active": false,
   "ended": "2026-11-10"
  },
@@ -2907,7 +2907,7 @@
   "price": 1704.5,
   "detail": "Cleared every entry rule \u00b7 rank 237",
   "last_seen": "2026-10-07",
-  "last_price": 1501.4000244140625,
+  "last_price": 1519.0,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -2933,7 +2933,7 @@
   "price": 859.0,
   "detail": "Cleared every entry rule \u00b7 rank 75",
   "last_seen": "2026-10-22",
-  "last_price": 1004.1500244140625,
+  "last_price": 1021.1500244140625,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -2959,7 +2959,7 @@
   "price": 1981.0,
   "detail": "Cleared every entry rule \u00b7 rank 53",
   "last_seen": "2026-10-14",
-  "last_price": 2501.39990234375,
+  "last_price": 2626.199951171875,
   "active": false,
   "ended": "2026-10-14"
  },
@@ -2972,7 +2972,7 @@
   "price": 174.2899932861328,
   "detail": "Cleared every entry rule \u00b7 rank 39",
   "last_seen": "2026-10-20",
-  "last_price": 133.35000610351562,
+  "last_price": 133.3000030517578,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -2985,7 +2985,7 @@
   "price": 1717.199951171875,
   "detail": "Cleared every entry rule \u00b7 rank 115",
   "last_seen": "2026-10-15",
-  "last_price": 2058.800048828125,
+  "last_price": 2127.60009765625,
   "active": false,
   "ended": "2026-10-16"
  },
@@ -2998,7 +2998,7 @@
   "price": 1751.9000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 26",
   "last_seen": "2026-10-22",
-  "last_price": 1902.699951171875,
+  "last_price": 1952.0,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -3024,7 +3024,7 @@
   "price": 1531.699951171875,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 1,500",
   "last_seen": "2026-10-14",
-  "last_price": 1745.0,
+  "last_price": 1733.5,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -3037,7 +3037,7 @@
   "price": 94.77999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 4",
   "last_seen": "2026-10-22",
-  "last_price": 106.5999984741211,
+  "last_price": 106.2699966430664,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -3050,7 +3050,7 @@
   "price": 184.5800018310547,
   "detail": "Cleared every entry rule \u00b7 rank 20",
   "last_seen": "2026-10-21",
-  "last_price": 197.25,
+  "last_price": 196.49000549316406,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -3102,7 +3102,7 @@
   "price": 1137.300048828125,
   "detail": "Listed 16 Sep 2026 \u00b7 listing-day high Rs 787",
   "last_seen": "2026-10-22",
-  "last_price": 1017.9000244140625,
+  "last_price": 1010.5,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -3115,7 +3115,7 @@
   "price": 3152.800048828125,
   "detail": "Cleared every entry rule \u00b7 rank 159",
   "last_seen": "2026-10-15",
-  "last_price": 2572.10009765625,
+  "last_price": 2543.699951171875,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -3154,7 +3154,7 @@
   "price": 1542.800048828125,
   "detail": "Cleared every entry rule \u00b7 rank 7",
   "last_seen": "2026-11-24",
-  "last_price": 1535.199951171875,
+  "last_price": 1570.800048828125,
   "active": false,
   "ended": "2026-11-25"
  },
@@ -3180,7 +3180,7 @@
   "price": 2466.300048828125,
   "detail": "Monthly OBV above its 21-month EMA, crossed Oct 2026",
   "last_seen": "2026-11-27",
-  "last_price": 2368.0,
+  "last_price": 2480.0,
   "active": false,
   "ended": "2026-11-28"
  },
@@ -3219,7 +3219,7 @@
   "price": 5501.5,
   "detail": "Cleared every entry rule \u00b7 rank 148",
   "last_seen": "2026-10-14",
-  "last_price": 6109.0,
+  "last_price": 6310.5,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -3232,7 +3232,7 @@
   "price": 1969.699951171875,
   "detail": "Cleared every entry rule \u00b7 rank 174",
   "last_seen": "2026-10-14",
-  "last_price": 1991.0,
+  "last_price": 2006.5999755859375,
   "active": false,
   "ended": "2026-10-14"
  },
@@ -3258,7 +3258,7 @@
   "price": 513.0,
   "detail": "Cleared every entry rule \u00b7 rank 42",
   "last_seen": "2026-10-14",
-  "last_price": 446.95001220703125,
+  "last_price": 432.95001220703125,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -3271,7 +3271,7 @@
   "price": 4417.0,
   "detail": "Cleared every entry rule \u00b7 rank 80",
   "last_seen": "2026-10-20",
-  "last_price": 4537.2998046875,
+  "last_price": 4491.60009765625,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -3284,7 +3284,7 @@
   "price": 242.17999267578125,
   "detail": "Cleared every entry rule \u00b7 rank 135",
   "last_seen": "2026-10-15",
-  "last_price": 221.14999389648438,
+  "last_price": 220.50999450683594,
   "active": false,
   "ended": "2026-10-16"
  },
@@ -3336,7 +3336,7 @@
   "price": 237.0800018310547,
   "detail": "Cleared every entry rule \u00b7 rank 117",
   "last_seen": "2026-10-20",
-  "last_price": 157.17999267578125,
+  "last_price": 162.4600067138672,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -3349,7 +3349,7 @@
   "price": 1141.5999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 211",
   "last_seen": "2026-10-22",
-  "last_price": 1344.4000244140625,
+  "last_price": 1353.9000244140625,
   "active": false,
   "ended": "2026-10-23"
  },
@@ -3375,7 +3375,7 @@
   "price": 1580.699951171875,
   "detail": "Cleared every entry rule \u00b7 rank 19",
   "last_seen": "2026-10-14",
-  "last_price": 1112.699951171875,
+  "last_price": 1081.0999755859375,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -3388,7 +3388,7 @@
   "price": 116.80000305175781,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-20",
-  "last_price": 119.4000015258789,
+  "last_price": 119.04000091552734,
   "active": false,
   "ended": "2026-10-20"
  },
@@ -3414,7 +3414,7 @@
   "price": 104.11000061035156,
   "detail": "Cleared every entry rule \u00b7 rank 76",
   "last_seen": "2026-10-15",
-  "last_price": 113.81999969482422,
+  "last_price": 115.62000274658203,
   "active": false,
   "ended": "2026-10-16"
  },
@@ -3427,7 +3427,7 @@
   "price": 360.1000061035156,
   "detail": "Cleared every entry rule \u00b7 rank 33",
   "last_seen": "2026-11-18",
-  "last_price": 343.3500061035156,
+  "last_price": 347.75,
   "active": false,
   "ended": "2026-11-19"
  },
@@ -3440,7 +3440,7 @@
   "price": 577.2000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 50",
   "last_seen": "2026-10-22",
-  "last_price": 502.45001220703125,
+  "last_price": 498.8999938964844,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -3466,7 +3466,7 @@
   "price": 579.1500244140625,
   "detail": "Cleared every entry rule \u00b7 rank 5",
   "last_seen": "2026-10-15",
-  "last_price": 489.45001220703125,
+  "last_price": 484.6000061035156,
   "active": false,
   "ended": "2026-10-16"
  },
@@ -3557,7 +3557,7 @@
   "price": 653.8499755859375,
   "detail": "Cleared every entry rule \u00b7 rank 44",
   "last_seen": "2026-10-22",
-  "last_price": 736.2000122070312,
+  "last_price": 748.5499877929688,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -3596,7 +3596,7 @@
   "price": 1486.0999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 113",
   "last_seen": "2026-10-22",
-  "last_price": 1445.9000244140625,
+  "last_price": 1443.5,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -3609,7 +3609,7 @@
   "price": 141.94000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 103",
   "last_seen": "2026-10-22",
-  "last_price": 129.47000122070312,
+  "last_price": 128.24000549316406,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -3648,7 +3648,7 @@
   "price": 480.3500061035156,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-22",
-  "last_price": 439.3999938964844,
+  "last_price": 436.3500061035156,
   "active": false,
   "ended": "2026-10-22"
  },
@@ -3660,8 +3660,8 @@
   "date": "2026-10-20",
   "price": 151.8000030517578,
   "detail": "Cleared every entry rule \u00b7 rank 40",
-  "last_seen": "2026-12-08",
-  "last_price": 179.69000244140625,
+  "last_seen": "2026-12-09",
+  "last_price": 178.94000244140625,
   "active": true,
   "ended": null
  },
@@ -3687,7 +3687,7 @@
   "price": 870.3499755859375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Oct 2026",
   "last_seen": "2026-11-17",
-  "last_price": 871.2999877929688,
+  "last_price": 945.1500244140625,
   "active": false,
   "ended": "2026-11-18"
  },
@@ -3699,7 +3699,7 @@
   "date": "2026-10-21",
   "price": 2200.0,
   "detail": "Cleared every entry rule \u00b7 rank 108",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 2440.0,
   "active": true,
   "ended": null
@@ -3713,7 +3713,7 @@
   "price": 391.6000061035156,
   "detail": "Cleared every entry rule \u00b7 rank 50",
   "last_seen": "2026-10-22",
-  "last_price": 439.95001220703125,
+  "last_price": 432.0,
   "active": false,
   "ended": "2026-10-23"
  },
@@ -3726,7 +3726,7 @@
   "price": 150.1999969482422,
   "detail": "Cleared every entry rule \u00b7 rank 44",
   "last_seen": "2026-11-07",
-  "last_price": 174.60000610351562,
+  "last_price": 175.82000732421875,
   "active": false,
   "ended": "2026-11-10"
  },
@@ -3752,7 +3752,7 @@
   "price": 589.4000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 2",
   "last_seen": "2026-11-06",
-  "last_price": 489.45001220703125,
+  "last_price": 484.6000061035156,
   "active": false,
   "ended": "2026-11-06"
  },
@@ -3765,7 +3765,7 @@
   "price": 1233.0,
   "detail": "Monthly OBV above its 21-month EMA, crossed Oct 2026",
   "last_seen": "2026-11-07",
-  "last_price": 1332.0999755859375,
+  "last_price": 1384.800048828125,
   "active": false,
   "ended": "2026-11-10"
  },
@@ -3830,7 +3830,7 @@
   "price": 3530.5,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-29",
-  "last_price": 3736.60009765625,
+  "last_price": 3894.5,
   "active": false,
   "ended": "2026-10-29"
  },
@@ -3869,7 +3869,7 @@
   "price": 635.0499877929688,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 524",
   "last_seen": "2026-11-06",
-  "last_price": 627.7000122070312,
+  "last_price": 599.0499877929688,
   "active": false,
   "ended": "2026-11-06"
  },
@@ -3881,8 +3881,8 @@
   "date": "2026-10-28",
   "price": 3049.0,
   "detail": "Cleared every entry rule \u00b7 rank 69",
-  "last_seen": "2026-12-08",
-  "last_price": 3438.39990234375,
+  "last_seen": "2026-12-09",
+  "last_price": 3452.300048828125,
   "active": true,
   "ended": null
  },
@@ -3921,7 +3921,7 @@
   "price": 870.3499755859375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-10-30",
-  "last_price": 1004.1500244140625,
+  "last_price": 1021.1500244140625,
   "active": false,
   "ended": "2026-10-30"
  },
@@ -3933,8 +3933,8 @@
   "date": "2026-10-28",
   "price": 3696.699951171875,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 3,655",
-  "last_seen": "2026-12-08",
-  "last_price": 4142.39990234375,
+  "last_seen": "2026-12-09",
+  "last_price": 4204.89990234375,
   "active": true,
   "ended": null
  },
@@ -3960,7 +3960,7 @@
   "price": 466.1499938964844,
   "detail": "Cleared every entry rule \u00b7 rank 26",
   "last_seen": "2026-10-31",
-  "last_price": 457.79998779296875,
+  "last_price": 478.1499938964844,
   "active": false,
   "ended": "2026-11-03"
  },
@@ -3986,7 +3986,7 @@
   "price": 536.0,
   "detail": "Cleared every entry rule \u00b7 rank 92",
   "last_seen": "2026-11-05",
-  "last_price": 615.6500244140625,
+  "last_price": 589.3499755859375,
   "active": false,
   "ended": "2026-11-06"
  },
@@ -4012,7 +4012,7 @@
   "price": 818.2000122070312,
   "detail": "Listed 16 Sep 2026 \u00b7 listing-day high Rs 671",
   "last_seen": "2026-11-24",
-  "last_price": 776.0,
+  "last_price": 781.1500244140625,
   "active": false,
   "ended": "2026-11-25"
  },
@@ -4025,7 +4025,7 @@
   "price": 1415.300048828125,
   "detail": "Cleared every entry rule \u00b7 rank 73",
   "last_seen": "2026-11-21",
-  "last_price": 1400.4000244140625,
+  "last_price": 1403.699951171875,
   "active": false,
   "ended": "2026-11-24"
  },
@@ -4051,7 +4051,7 @@
   "price": 782.0499877929688,
   "detail": "Cleared every entry rule \u00b7 rank 39",
   "last_seen": "2026-11-26",
-  "last_price": 812.8499755859375,
+  "last_price": 809.2000122070312,
   "active": false,
   "ended": "2026-11-27"
  },
@@ -4064,7 +4064,7 @@
   "price": 54.27000045776367,
   "detail": "Cleared every entry rule \u00b7 rank 56",
   "last_seen": "2026-11-04",
-  "last_price": 52.33000183105469,
+  "last_price": 53.16999816894531,
   "active": false,
   "ended": "2026-11-05"
  },
@@ -4077,7 +4077,7 @@
   "price": 698.25,
   "detail": "Monthly OBV above its 21-month EMA, crossed Sep 2026",
   "last_seen": "2026-11-03",
-  "last_price": 876.0999755859375,
+  "last_price": 859.5,
   "active": false,
   "ended": "2026-11-03"
  },
@@ -4090,7 +4090,7 @@
   "price": 245.97999572753906,
   "detail": "Cleared every entry rule \u00b7 rank 60",
   "last_seen": "2026-11-05",
-  "last_price": 234.97999572753906,
+  "last_price": 230.25999450683594,
   "active": false,
   "ended": "2026-11-06"
  },
@@ -4115,8 +4115,8 @@
   "date": "2026-11-03",
   "price": 1219.5,
   "detail": "Cleared every entry rule \u00b7 rank 98",
-  "last_seen": "2026-12-08",
-  "last_price": 1344.4000244140625,
+  "last_seen": "2026-12-09",
+  "last_price": 1353.9000244140625,
   "active": true,
   "ended": null
  },
@@ -4129,7 +4129,7 @@
   "price": 1025.5999755859375,
   "detail": "Listed 16 Sep 2026 \u00b7 listing-day high Rs 787",
   "last_seen": "2026-11-24",
-  "last_price": 1017.9000244140625,
+  "last_price": 1010.5,
   "active": false,
   "ended": "2026-11-25"
  },
@@ -4142,7 +4142,7 @@
   "price": 105.76000213623047,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 106",
   "last_seen": "2026-11-17",
-  "last_price": 10.920000076293945,
+  "last_price": 10.979999542236328,
   "active": false,
   "ended": "2026-11-17"
  },
@@ -4154,8 +4154,8 @@
   "date": "2026-11-04",
   "price": 664.2999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 12",
-  "last_seen": "2026-12-08",
-  "last_price": 736.2000122070312,
+  "last_seen": "2026-12-09",
+  "last_price": 748.5499877929688,
   "active": true,
   "ended": null
  },
@@ -4181,7 +4181,7 @@
   "price": 2029.4000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 121",
   "last_seen": "2026-11-18",
-  "last_price": 1991.0,
+  "last_price": 2006.5999755859375,
   "active": false,
   "ended": "2026-11-19"
  },
@@ -4207,7 +4207,7 @@
   "price": 8777.0,
   "detail": "Cleared every entry rule \u00b7 rank 151",
   "last_seen": "2026-11-12",
-  "last_price": 10699.0,
+  "last_price": 11049.0,
   "active": false,
   "ended": "2026-11-13"
  },
@@ -4219,8 +4219,8 @@
   "date": "2026-11-06",
   "price": 311.0,
   "detail": "Cleared every entry rule \u00b7 rank 95",
-  "last_seen": "2026-12-08",
-  "last_price": 345.0,
+  "last_seen": "2026-12-09",
+  "last_price": 336.8999938964844,
   "active": true,
   "ended": null
  },
@@ -4232,8 +4232,8 @@
   "date": "2026-11-06",
   "price": 1319.9000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 132",
-  "last_seen": "2026-12-08",
-  "last_price": 1509.4000244140625,
+  "last_seen": "2026-12-09",
+  "last_price": 1545.0,
   "active": true,
   "ended": null
  },
@@ -4245,8 +4245,8 @@
   "date": "2026-11-06",
   "price": 1808.800048828125,
   "detail": "Cleared every entry rule \u00b7 rank 114",
-  "last_seen": "2026-12-08",
-  "last_price": 2058.800048828125,
+  "last_seen": "2026-12-09",
+  "last_price": 2127.60009765625,
   "active": true,
   "ended": null
  },
@@ -4259,7 +4259,7 @@
   "price": 4525.0,
   "detail": "Cleared every entry rule \u00b7 rank 34",
   "last_seen": "2026-11-21",
-  "last_price": 4537.2998046875,
+  "last_price": 4491.60009765625,
   "active": false,
   "ended": "2026-11-24"
  },
@@ -4272,7 +4272,7 @@
   "price": 1772.0,
   "detail": "Cleared every entry rule \u00b7 rank 35",
   "last_seen": "2026-11-21",
-  "last_price": 1902.699951171875,
+  "last_price": 1952.0,
   "active": false,
   "ended": "2026-11-24"
  },
@@ -4284,7 +4284,7 @@
   "date": "2026-11-06",
   "price": 906.7000122070312,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 1050.0,
   "active": true,
   "ended": null
@@ -4298,7 +4298,7 @@
   "price": 1950.300048828125,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-11-13",
-  "last_price": 1735.199951171875,
+  "last_price": 1745.5999755859375,
   "active": false,
   "ended": "2026-11-13"
  },
@@ -4323,8 +4323,8 @@
   "date": "2026-11-06",
   "price": 1508.699951171875,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 1,500",
-  "last_seen": "2026-12-08",
-  "last_price": 1745.0,
+  "last_seen": "2026-12-09",
+  "last_price": 1733.5,
   "active": true,
   "ended": null
  },
@@ -4402,7 +4402,7 @@
   "price": 3979.39990234375,
   "detail": "Cleared every entry rule \u00b7 rank 37",
   "last_seen": "2026-11-17",
-  "last_price": 4606.89990234375,
+  "last_price": 4509.0,
   "active": false,
   "ended": "2026-11-18"
  },
@@ -4414,8 +4414,8 @@
   "date": "2026-11-06",
   "price": 4259.7001953125,
   "detail": "Cleared every entry rule \u00b7 rank 76",
-  "last_seen": "2026-12-08",
-  "last_price": 4336.2998046875,
+  "last_seen": "2026-12-09",
+  "last_price": 4503.89990234375,
   "active": true,
   "ended": null
  },
@@ -4453,7 +4453,7 @@
   "date": "2026-11-06",
   "price": 403.8999938964844,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 489.04998779296875,
   "active": true,
   "ended": null
@@ -4467,7 +4467,7 @@
   "price": 6859.0,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-12-01",
-  "last_price": 6588.5,
+  "last_price": 6573.5,
   "active": false,
   "ended": "2026-12-02"
  },
@@ -4480,7 +4480,7 @@
   "price": 345.3999938964844,
   "detail": "Listed 08 May 2026 \u00b7 listing-day high Rs 227",
   "last_seen": "2026-11-06",
-  "last_price": 322.3500061035156,
+  "last_price": 322.79998779296875,
   "active": false,
   "ended": "2026-11-07"
  },
@@ -4493,7 +4493,7 @@
   "price": 62.709999084472656,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 48",
   "last_seen": "2026-11-21",
-  "last_price": 54.9900016784668,
+  "last_price": 54.130001068115234,
   "active": false,
   "ended": "2026-11-24"
  },
@@ -4505,8 +4505,8 @@
   "date": "2026-11-06",
   "price": 163.7100067138672,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 146",
-  "last_seen": "2026-12-08",
-  "last_price": 187.85000610351562,
+  "last_seen": "2026-12-09",
+  "last_price": 184.85000610351562,
   "active": true,
   "ended": null
  },
@@ -4518,10 +4518,10 @@
   "date": "2026-11-06",
   "price": 670.0499877929688,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 607",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 799.75,
-  "active": false,
-  "ended": "2026-12-08"
+  "active": true,
+  "ended": null
  },
  {
   "type": "Entry",
@@ -4532,7 +4532,7 @@
   "price": 570.0499877929688,
   "detail": "Cleared every entry rule \u00b7 rank 61",
   "last_seen": "2026-11-21",
-  "last_price": 561.7999877929688,
+  "last_price": 600.25,
   "active": false,
   "ended": "2026-11-24"
  },
@@ -4558,7 +4558,7 @@
   "price": 511.75,
   "detail": "Listed 01 Jul 2026 \u00b7 listing-day high Rs 469",
   "last_seen": "2026-11-07",
-  "last_price": 495.20001220703125,
+  "last_price": 501.6000061035156,
   "active": false,
   "ended": "2026-11-10"
  },
@@ -4583,8 +4583,8 @@
   "date": "2026-11-10",
   "price": 2114.89990234375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 1768.5999755859375,
+  "last_seen": "2026-12-09",
+  "last_price": 1773.199951171875,
   "active": true,
   "ended": null
  },
@@ -4596,8 +4596,8 @@
   "date": "2026-11-10",
   "price": 3491.89990234375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 3736.60009765625,
+  "last_seen": "2026-12-09",
+  "last_price": 3894.5,
   "active": true,
   "ended": null
  },
@@ -4610,7 +4610,7 @@
   "price": 205.25999450683594,
   "detail": "Listed 08 Jul 2026 \u00b7 listing-day high Rs 192",
   "last_seen": "2026-12-02",
-  "last_price": 195.6300048828125,
+  "last_price": 192.32000732421875,
   "active": false,
   "ended": "2026-12-03"
  },
@@ -4623,7 +4623,7 @@
   "price": 1871.0,
   "detail": "Monthly OBV above its 21-month EMA, crossed Oct 2026",
   "last_seen": "2026-12-01",
-  "last_price": 1822.5999755859375,
+  "last_price": 1799.0,
   "active": false,
   "ended": "2026-12-01"
  },
@@ -4636,9 +4636,9 @@
   "price": 1207.0,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 821",
   "last_seen": "2026-12-08",
-  "last_price": 1255.5999755859375,
-  "active": true,
-  "ended": null
+  "last_price": 1209.9000244140625,
+  "active": false,
+  "ended": "2026-12-09"
  },
  {
   "type": "Entry",
@@ -4675,7 +4675,7 @@
   "price": 467.3500061035156,
   "detail": "Cleared every entry rule \u00b7 rank 36",
   "last_seen": "2026-11-17",
-  "last_price": 419.3999938964844,
+  "last_price": 419.75,
   "active": false,
   "ended": "2026-11-18"
  },
@@ -4687,8 +4687,8 @@
   "date": "2026-11-13",
   "price": 236.75999450683594,
   "detail": "Cleared every entry rule \u00b7 rank 191",
-  "last_seen": "2026-12-08",
-  "last_price": 244.1999969482422,
+  "last_seen": "2026-12-09",
+  "last_price": 243.05999755859375,
   "active": true,
   "ended": null
  },
@@ -4714,7 +4714,7 @@
   "price": 266.04998779296875,
   "detail": "Cleared every entry rule \u00b7 rank 20",
   "last_seen": "2026-11-13",
-  "last_price": 233.77999877929688,
+  "last_price": 231.25,
   "active": false,
   "ended": "2026-11-13"
  },
@@ -4753,7 +4753,7 @@
   "price": 114.83999633789062,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-11-14",
-  "last_price": 119.4000015258789,
+  "last_price": 119.04000091552734,
   "active": false,
   "ended": "2026-11-17"
  },
@@ -4765,7 +4765,7 @@
   "date": "2026-11-13",
   "price": 533.8499755859375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 512.3499755859375,
   "active": true,
   "ended": null
@@ -4779,7 +4779,7 @@
   "price": 90.94999694824219,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-11-13",
-  "last_price": 76.16000366210938,
+  "last_price": 75.55999755859375,
   "active": false,
   "ended": "2026-11-13"
  },
@@ -4817,8 +4817,8 @@
   "date": "2026-11-13",
   "price": 19872.0,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 22945.0,
+  "last_seen": "2026-12-09",
+  "last_price": 22720.0,
   "active": true,
   "ended": null
  },
@@ -4830,8 +4830,8 @@
   "date": "2026-11-13",
   "price": 1849.699951171875,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 1,553",
-  "last_seen": "2026-12-08",
-  "last_price": 2456.800048828125,
+  "last_seen": "2026-12-09",
+  "last_price": 2367.60009765625,
   "active": true,
   "ended": null
  },
@@ -4843,7 +4843,7 @@
   "date": "2026-11-13",
   "price": 997.9500122070312,
   "detail": "Cleared every entry rule \u00b7 rank 118",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 1134.5999755859375,
   "active": true,
   "ended": null
@@ -4857,7 +4857,7 @@
   "price": 757.7000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 175",
   "last_seen": "2026-12-02",
-  "last_price": 876.0999755859375,
+  "last_price": 859.5,
   "active": false,
   "ended": "2026-12-02"
  },
@@ -4883,7 +4883,7 @@
   "price": 550.7999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 202",
   "last_seen": "2026-12-01",
-  "last_price": 551.5,
+  "last_price": 560.7000122070312,
   "active": false,
   "ended": "2026-12-01"
  },
@@ -4896,7 +4896,7 @@
   "price": 1552.699951171875,
   "detail": "Cleared every entry rule \u00b7 rank 179",
   "last_seen": "2026-11-24",
-  "last_price": 1445.9000244140625,
+  "last_price": 1443.5,
   "active": false,
   "ended": "2026-11-25"
  },
@@ -4921,7 +4921,7 @@
   "date": "2026-11-13",
   "price": 666.2000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 58",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 707.6500244140625,
   "active": true,
   "ended": null
@@ -4935,7 +4935,7 @@
   "price": 289.07000732421875,
   "detail": "Cleared every entry rule \u00b7 rank 7",
   "last_seen": "2026-11-17",
-  "last_price": 301.3500061035156,
+  "last_price": 293.1499938964844,
   "active": false,
   "ended": "2026-11-18"
  },
@@ -4947,7 +4947,7 @@
   "date": "2026-11-13",
   "price": 245.07000732421875,
   "detail": "Cleared every entry rule \u00b7 rank 79",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 255.0800018310547,
   "active": true,
   "ended": null
@@ -4960,8 +4960,8 @@
   "date": "2026-11-13",
   "price": 1815.300048828125,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 1739.699951171875,
+  "last_seen": "2026-12-09",
+  "last_price": 1757.5,
   "active": true,
   "ended": null
  },
@@ -4973,8 +4973,8 @@
   "date": "2026-11-13",
   "price": 976.1500244140625,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 1004.1500244140625,
+  "last_seen": "2026-12-09",
+  "last_price": 1021.1500244140625,
   "active": true,
   "ended": null
  },
@@ -4987,7 +4987,7 @@
   "price": 2133.300048828125,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-11-24",
-  "last_price": 2044.5999755859375,
+  "last_price": 2022.4000244140625,
   "active": false,
   "ended": "2026-11-25"
  },
@@ -4999,7 +4999,7 @@
   "date": "2026-11-13",
   "price": 438.8999938964844,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 486.1499938964844,
   "active": true,
   "ended": null
@@ -5025,8 +5025,8 @@
   "date": "2026-11-13",
   "price": 570.9500122070312,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 589.0,
+  "last_seen": "2026-12-09",
+  "last_price": 604.7000122070312,
   "active": true,
   "ended": null
  },
@@ -5039,7 +5039,7 @@
   "price": 653.0,
   "detail": "Cleared every entry rule \u00b7 rank 134",
   "last_seen": "2026-11-14",
-  "last_price": 610.5999755859375,
+  "last_price": 618.5,
   "active": false,
   "ended": "2026-11-17"
  },
@@ -5052,7 +5052,7 @@
   "price": 153.49000549316406,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-12-01",
-  "last_price": 160.72999572753906,
+  "last_price": 166.3800048828125,
   "active": false,
   "ended": "2026-12-01"
  },
@@ -5065,7 +5065,7 @@
   "price": 1611.300048828125,
   "detail": "Listed 01 Sep 2026 \u00b7 listing-day high Rs 1,180",
   "last_seen": "2026-11-24",
-  "last_price": 1525.199951171875,
+  "last_price": 1530.4000244140625,
   "active": false,
   "ended": "2026-12-08"
  },
@@ -5078,7 +5078,7 @@
   "price": 125.16000366210938,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 108",
   "last_seen": "2026-12-01",
-  "last_price": 118.31999969482422,
+  "last_price": 120.87999725341797,
   "active": false,
   "ended": "2026-12-02"
  },
@@ -5130,7 +5130,7 @@
   "price": 506.8500061035156,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-11-20",
-  "last_price": 497.70001220703125,
+  "last_price": 493.6000061035156,
   "active": false,
   "ended": "2026-11-21"
  },
@@ -5143,7 +5143,7 @@
   "price": 425.20001220703125,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-11-18",
-  "last_price": 411.3500061035156,
+  "last_price": 415.6499938964844,
   "active": false,
   "ended": "2026-11-19"
  },
@@ -5195,7 +5195,7 @@
   "price": 1243.199951171875,
   "detail": "Cleared every entry rule \u00b7 rank 22",
   "last_seen": "2026-11-19",
-  "last_price": 1095.0,
+  "last_price": 1097.5999755859375,
   "active": false,
   "ended": "2026-11-20"
  },
@@ -5207,7 +5207,7 @@
   "date": "2026-11-19",
   "price": 517.7999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 133",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 542.4000244140625,
   "active": true,
   "ended": null
@@ -5220,7 +5220,7 @@
   "date": "2026-11-19",
   "price": 164.6699981689453,
   "detail": "Cleared every entry rule \u00b7 rank 56",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 171.4499969482422,
   "active": true,
   "ended": null
@@ -5246,7 +5246,7 @@
   "date": "2026-11-19",
   "price": 1751.5,
   "detail": "Cleared every entry rule \u00b7 rank 136",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 1982.300048828125,
   "active": true,
   "ended": null
@@ -5259,8 +5259,8 @@
   "date": "2026-11-19",
   "price": 1096.75,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 1063.9000244140625,
+  "last_seen": "2026-12-09",
+  "last_price": 1049.5,
   "active": true,
   "ended": null
  },
@@ -5273,7 +5273,7 @@
   "price": 616.4500122070312,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 524",
   "last_seen": "2026-11-20",
-  "last_price": 627.7000122070312,
+  "last_price": 599.0499877929688,
   "active": false,
   "ended": "2026-11-21"
  },
@@ -5285,8 +5285,8 @@
   "date": "2026-11-19",
   "price": 954.6500244140625,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 861",
-  "last_seen": "2026-12-08",
-  "last_price": 952.0,
+  "last_seen": "2026-12-09",
+  "last_price": 961.9500122070312,
   "active": true,
   "ended": null
  },
@@ -5298,8 +5298,8 @@
   "date": "2026-11-20",
   "price": 505.75,
   "detail": "Cleared every entry rule \u00b7 rank 8",
-  "last_seen": "2026-12-08",
-  "last_price": 494.6000061035156,
+  "last_seen": "2026-12-09",
+  "last_price": 511.95001220703125,
   "active": true,
   "ended": null
  },
@@ -5312,7 +5312,7 @@
   "price": 103.43000030517578,
   "detail": "Cleared every entry rule \u00b7 rank 3",
   "last_seen": "2026-11-21",
-  "last_price": 106.5999984741211,
+  "last_price": 106.2699966430664,
   "active": false,
   "ended": "2026-11-24"
  },
@@ -5325,7 +5325,7 @@
   "price": 1382.300048828125,
   "detail": "Cleared every entry rule \u00b7 rank 65",
   "last_seen": "2026-11-27",
-  "last_price": 1369.699951171875,
+  "last_price": 1360.0999755859375,
   "active": false,
   "ended": "2026-11-28"
  },
@@ -5337,8 +5337,8 @@
   "date": "2026-11-20",
   "price": 682.2000122070312,
   "detail": "Cleared every entry rule \u00b7 rank 123",
-  "last_seen": "2026-12-08",
-  "last_price": 725.5,
+  "last_seen": "2026-12-09",
+  "last_price": 740.75,
   "active": true,
   "ended": null
  },
@@ -5351,7 +5351,7 @@
   "price": 11110.0,
   "detail": "Cleared every entry rule \u00b7 rank 73",
   "last_seen": "2026-11-20",
-  "last_price": 10275.0,
+  "last_price": 10133.0,
   "active": false,
   "ended": "2026-11-21"
  },
@@ -5364,7 +5364,7 @@
   "price": 338.70001220703125,
   "detail": "Cleared every entry rule \u00b7 rank 58",
   "last_seen": "2026-11-26",
-  "last_price": 335.6499938964844,
+  "last_price": 336.3999938964844,
   "active": false,
   "ended": "2026-11-27"
  },
@@ -5376,8 +5376,8 @@
   "date": "2026-11-20",
   "price": 1480.5,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 1521.5,
+  "last_seen": "2026-12-09",
+  "last_price": 1512.0,
   "active": true,
   "ended": null
  },
@@ -5389,7 +5389,7 @@
   "date": "2026-11-20",
   "price": 338.29998779296875,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 384.5,
   "active": true,
   "ended": null
@@ -5402,8 +5402,8 @@
   "date": "2026-11-21",
   "price": 11930.0,
   "detail": "Cleared every entry rule \u00b7 rank 217",
-  "last_seen": "2026-12-08",
-  "last_price": 12164.0,
+  "last_seen": "2026-12-09",
+  "last_price": 12397.0,
   "active": true,
   "ended": null
  },
@@ -5429,7 +5429,7 @@
   "price": 2169.60009765625,
   "detail": "Cleared every entry rule \u00b7 rank 55",
   "last_seen": "2026-11-21",
-  "last_price": 2003.300048828125,
+  "last_price": 1962.699951171875,
   "active": false,
   "ended": "2026-11-24"
  },
@@ -5442,7 +5442,7 @@
   "price": 438.75,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-12-01",
-  "last_price": 405.29998779296875,
+  "last_price": 408.70001220703125,
   "active": false,
   "ended": "2026-12-01"
  },
@@ -5455,7 +5455,7 @@
   "price": 1111.0,
   "detail": "Monthly OBV above its 21-month EMA, crossed Oct 2026",
   "last_seen": "2026-12-01",
-  "last_price": 1332.0999755859375,
+  "last_price": 1384.800048828125,
   "active": false,
   "ended": "2026-12-01"
  },
@@ -5467,8 +5467,8 @@
   "date": "2026-11-21",
   "price": 425.1000061035156,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 417.3500061035156,
+  "last_seen": "2026-12-09",
+  "last_price": 420.0,
   "active": true,
   "ended": null
  },
@@ -5507,7 +5507,7 @@
   "price": 327.1000061035156,
   "detail": "Cleared every entry rule \u00b7 rank 98",
   "last_seen": "2026-11-24",
-  "last_price": 320.0,
+  "last_price": 319.45001220703125,
   "active": false,
   "ended": "2026-11-25"
  },
@@ -5533,7 +5533,7 @@
   "price": 2337.800048828125,
   "detail": "Cleared every entry rule \u00b7 rank 79",
   "last_seen": "2026-12-02",
-  "last_price": 2210.60009765625,
+  "last_price": 2231.199951171875,
   "active": false,
   "ended": "2026-12-02"
  },
@@ -5559,9 +5559,9 @@
   "price": 10077.0,
   "detail": "Cleared every entry rule \u00b7 rank 238",
   "last_seen": "2026-12-08",
-  "last_price": 10699.0,
-  "active": true,
-  "ended": null
+  "last_price": 11049.0,
+  "active": false,
+  "ended": "2026-12-09"
  },
  {
   "type": "Entry",
@@ -5585,7 +5585,7 @@
   "price": 524.7999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 78",
   "last_seen": "2026-12-01",
-  "last_price": 439.95001220703125,
+  "last_price": 432.0,
   "active": false,
   "ended": "2026-12-01"
  },
@@ -5598,7 +5598,7 @@
   "price": 317.3999938964844,
   "detail": "Monthly OBV above its 21-month EMA, crossed Oct 2026",
   "last_seen": "2026-12-01",
-  "last_price": 324.25,
+  "last_price": 314.70001220703125,
   "active": false,
   "ended": "2026-12-01"
  },
@@ -5610,7 +5610,7 @@
   "date": "2026-11-24",
   "price": 323.6499938964844,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 182",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 329.3999938964844,
   "active": true,
   "ended": null
@@ -5623,8 +5623,8 @@
   "date": "2026-11-24",
   "price": 195.13999938964844,
   "detail": "Cleared every entry rule \u00b7 rank 147",
-  "last_seen": "2026-12-08",
-  "last_price": 194.94000244140625,
+  "last_seen": "2026-12-09",
+  "last_price": 194.72000122070312,
   "active": true,
   "ended": null
  },
@@ -5636,7 +5636,7 @@
   "date": "2026-11-24",
   "price": 492.20001220703125,
   "detail": "Listed 14 Aug 2026 \u00b7 listing-day high Rs 334",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 567.7999877929688,
   "active": true,
   "ended": null
@@ -5649,7 +5649,7 @@
   "date": "2026-11-25",
   "price": 1016.7999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 51",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 1050.0,
   "active": true,
   "ended": null
@@ -5675,8 +5675,8 @@
   "date": "2026-11-25",
   "price": 144.4199981689453,
   "detail": "Cleared every entry rule \u00b7 rank 70",
-  "last_seen": "2026-12-08",
-  "last_price": 148.7899932861328,
+  "last_seen": "2026-12-09",
+  "last_price": 152.75999450683594,
   "active": true,
   "ended": null
  },
@@ -5688,8 +5688,8 @@
   "date": "2026-11-25",
   "price": 4604.0,
   "detail": "Cleared every entry rule \u00b7 rank 102",
-  "last_seen": "2026-12-08",
-  "last_price": 4606.89990234375,
+  "last_seen": "2026-12-09",
+  "last_price": 4509.0,
   "active": true,
   "ended": null
  },
@@ -5702,7 +5702,7 @@
   "price": 2787.699951171875,
   "detail": "Cleared every entry rule \u00b7 rank 126",
   "last_seen": "2026-12-02",
-  "last_price": 2910.89990234375,
+  "last_price": 3025.0,
   "active": false,
   "ended": "2026-12-02"
  },
@@ -5715,9 +5715,9 @@
   "price": 657.5999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 91",
   "last_seen": "2026-12-08",
-  "last_price": 615.6500244140625,
-  "active": true,
-  "ended": null
+  "last_price": 589.3499755859375,
+  "active": false,
+  "ended": "2026-12-09"
  },
  {
   "type": "OBV",
@@ -5728,7 +5728,7 @@
   "price": 85.62999725341797,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-12-02",
-  "last_price": 79.18000030517578,
+  "last_price": 77.76000213623047,
   "active": false,
   "ended": "2026-12-03"
  },
@@ -5740,8 +5740,8 @@
   "date": "2026-11-25",
   "price": 112.19000244140625,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 119.4000015258789,
+  "last_seen": "2026-12-09",
+  "last_price": 119.04000091552734,
   "active": true,
   "ended": null
  },
@@ -5766,8 +5766,8 @@
   "date": "2026-11-27",
   "price": 1009.5999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 52",
-  "last_seen": "2026-12-08",
-  "last_price": 1004.1500244140625,
+  "last_seen": "2026-12-09",
+  "last_price": 1021.1500244140625,
   "active": true,
   "ended": null
  },
@@ -5793,7 +5793,7 @@
   "price": 1627.699951171875,
   "detail": "Cleared every entry rule \u00b7 rank 151",
   "last_seen": "2026-11-27",
-  "last_price": 1632.5,
+  "last_price": 1634.699951171875,
   "active": false,
   "ended": "2026-11-28"
  },
@@ -5805,8 +5805,8 @@
   "date": "2026-11-27",
   "price": 589.7000122070312,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 602.25,
+  "last_seen": "2026-12-09",
+  "last_price": 605.3499755859375,
   "active": true,
   "ended": null
  },
@@ -5819,7 +5819,7 @@
   "price": 437.3500061035156,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-12-01",
-  "last_price": 411.3500061035156,
+  "last_price": 415.6499938964844,
   "active": false,
   "ended": "2026-12-02"
  },
@@ -5831,7 +5831,7 @@
   "date": "2026-11-28",
   "price": 358.0,
   "detail": "Cleared every entry rule \u00b7 rank 205",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 384.5,
   "active": true,
   "ended": null
@@ -5844,7 +5844,7 @@
   "date": "2026-11-28",
   "price": 1189.8499755859375,
   "detail": "Cleared every entry rule \u00b7 rank 200",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 1185.4000244140625,
   "active": true,
   "ended": null
@@ -5910,9 +5910,9 @@
   "price": 27300.0,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-12-08",
-  "last_price": 27760.0,
-  "active": true,
-  "ended": null
+  "last_price": 27575.0,
+  "active": false,
+  "ended": "2026-12-09"
  },
  {
   "type": "IPO",
@@ -5922,7 +5922,7 @@
   "date": "2026-11-28",
   "price": 873.9000244140625,
   "detail": "Listed 29 Oct 2026 \u00b7 listing-day high Rs 785",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 886.0499877929688,
   "active": true,
   "ended": null
@@ -5935,7 +5935,7 @@
   "date": "2026-11-28",
   "price": 1424.9000244140625,
   "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 1,310",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 1515.5,
   "active": true,
   "ended": null
@@ -5948,7 +5948,7 @@
   "date": "2026-12-01",
   "price": 2647.5,
   "detail": "Cleared every entry rule \u00b7 rank 50",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 2910.699951171875,
   "active": true,
   "ended": null
@@ -5974,8 +5974,8 @@
   "date": "2026-12-01",
   "price": 1848.9000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 74",
-  "last_seen": "2026-12-08",
-  "last_price": 1902.699951171875,
+  "last_seen": "2026-12-09",
+  "last_price": 1952.0,
   "active": true,
   "ended": null
  },
@@ -5987,8 +5987,8 @@
   "date": "2026-12-01",
   "price": 100.25,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 106.5999984741211,
+  "last_seen": "2026-12-09",
+  "last_price": 106.2699966430664,
   "active": true,
   "ended": null
  },
@@ -6000,7 +6000,7 @@
   "date": "2026-12-01",
   "price": 317.1499938964844,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 344.8500061035156,
   "active": true,
   "ended": null
@@ -6014,7 +6014,7 @@
   "price": 1028.050048828125,
   "detail": "Listed 16 Sep 2026 \u00b7 listing-day high Rs 787",
   "last_seen": "2026-12-05",
-  "last_price": 1017.9000244140625,
+  "last_price": 1010.5,
   "active": false,
   "ended": "2026-12-08"
  },
@@ -6026,7 +6026,7 @@
   "date": "2026-12-01",
   "price": 4138.89990234375,
   "detail": "Cleared every entry rule \u00b7 rank 77",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 4337.0,
   "active": true,
   "ended": null
@@ -6040,7 +6040,7 @@
   "price": 1207.699951171875,
   "detail": "Cleared every entry rule \u00b7 rank 125",
   "last_seen": "2026-12-02",
-  "last_price": 1332.0999755859375,
+  "last_price": 1384.800048828125,
   "active": false,
   "ended": "2026-12-03"
  },
@@ -6053,7 +6053,7 @@
   "price": 14587.0,
   "detail": "Cleared every entry rule \u00b7 rank 194",
   "last_seen": "2026-12-01",
-  "last_price": 14707.0,
+  "last_price": 14454.0,
   "active": false,
   "ended": "2026-12-02"
  },
@@ -6066,7 +6066,7 @@
   "price": 21725.0,
   "detail": "Cleared every entry rule \u00b7 rank 247",
   "last_seen": "2026-12-01",
-  "last_price": 22945.0,
+  "last_price": 22720.0,
   "active": false,
   "ended": "2026-12-02"
  },
@@ -6079,7 +6079,7 @@
   "price": 2286.0,
   "detail": "Cleared every entry rule \u00b7 rank 60",
   "last_seen": "2026-12-01",
-  "last_price": 2501.39990234375,
+  "last_price": 2626.199951171875,
   "active": false,
   "ended": "2026-12-01"
  },
@@ -6105,9 +6105,9 @@
   "price": 871.8499755859375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-12-08",
-  "last_price": 867.5499877929688,
-  "active": true,
-  "ended": null
+  "last_price": 859.7999877929688,
+  "active": false,
+  "ended": "2026-12-09"
  },
  {
   "type": "OBV",
@@ -6117,7 +6117,7 @@
   "date": "2026-12-01",
   "price": 205.0,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 196.99000549316406,
   "active": true,
   "ended": null
@@ -6130,8 +6130,8 @@
   "date": "2026-12-01",
   "price": 497.95001220703125,
   "detail": "Listed 01 Jul 2026 \u00b7 listing-day high Rs 469",
-  "last_seen": "2026-12-08",
-  "last_price": 495.20001220703125,
+  "last_seen": "2026-12-09",
+  "last_price": 501.6000061035156,
   "active": true,
   "ended": null
  },
@@ -6144,7 +6144,7 @@
   "price": 104.19999694824219,
   "detail": "Cleared every entry rule \u00b7 rank 3",
   "last_seen": "2026-12-02",
-  "last_price": 106.5999984741211,
+  "last_price": 106.2699966430664,
   "active": false,
   "ended": "2026-12-03"
  },
@@ -6156,10 +6156,10 @@
   "date": "2026-12-01",
   "price": 782.75,
   "detail": "Listed 16 Sep 2026 \u00b7 listing-day high Rs 671",
-  "last_seen": "2026-12-05",
-  "last_price": 776.0,
-  "active": false,
-  "ended": "2026-12-08"
+  "last_seen": "2026-12-09",
+  "last_price": 781.1500244140625,
+  "active": true,
+  "ended": null
  },
  {
   "type": "Entry",
@@ -6169,8 +6169,8 @@
   "date": "2026-12-02",
   "price": 1343.4000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 105",
-  "last_seen": "2026-12-08",
-  "last_price": 1320.699951171875,
+  "last_seen": "2026-12-09",
+  "last_price": 1343.300048828125,
   "active": true,
   "ended": null
  },
@@ -6183,7 +6183,7 @@
   "price": 156.75999450683594,
   "detail": "Cleared every entry rule \u00b7 rank 23",
   "last_seen": "2026-12-02",
-  "last_price": 151.4499969482422,
+  "last_price": 146.85000610351562,
   "active": false,
   "ended": "2026-12-03"
  },
@@ -6195,7 +6195,7 @@
   "date": "2026-12-02",
   "price": 198.64999389648438,
   "detail": "Cleared every entry rule \u00b7 rank 238",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 196.99000549316406,
   "active": true,
   "ended": null
@@ -6208,7 +6208,7 @@
   "date": "2026-12-02",
   "price": 618.4000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 141",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 631.2000122070312,
   "active": true,
   "ended": null
@@ -6221,8 +6221,8 @@
   "date": "2026-12-02",
   "price": 354.1000061035156,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 357.5,
+  "last_seen": "2026-12-09",
+  "last_price": 351.75,
   "active": true,
   "ended": null
  },
@@ -6235,7 +6235,7 @@
   "price": 1236.5,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-12-05",
-  "last_price": 1207.199951171875,
+  "last_price": 1203.0,
   "active": false,
   "ended": "2026-12-08"
  },
@@ -6247,8 +6247,8 @@
   "date": "2026-12-02",
   "price": 1127.0999755859375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Dec 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 1140.0999755859375,
+  "last_seen": "2026-12-09",
+  "last_price": 1192.699951171875,
   "active": true,
   "ended": null
  },
@@ -6261,7 +6261,7 @@
   "price": 214.25999450683594,
   "detail": "Cleared every entry rule \u00b7 rank 181",
   "last_seen": "2026-12-02",
-  "last_price": 205.72999572753906,
+  "last_price": 201.9199981689453,
   "active": false,
   "ended": "2026-12-03"
  },
@@ -6286,7 +6286,7 @@
   "date": "2026-12-03",
   "price": 156.9499969482422,
   "detail": "Cleared every entry rule \u00b7 rank 34",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 160.9600067138672,
   "active": true,
   "ended": null
@@ -6299,7 +6299,7 @@
   "date": "2026-12-03",
   "price": 41.900001525878906,
   "detail": "Cleared every entry rule \u00b7 rank 32",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 43.20000076293945,
   "active": true,
   "ended": null
@@ -6313,9 +6313,9 @@
   "price": 5989.5,
   "detail": "Cleared every entry rule \u00b7 rank 168",
   "last_seen": "2026-12-08",
-  "last_price": 6109.0,
-  "active": true,
-  "ended": null
+  "last_price": 6310.5,
+  "active": false,
+  "ended": "2026-12-09"
  },
  {
   "type": "Entry",
@@ -6325,8 +6325,8 @@
   "date": "2026-12-03",
   "price": 220.30999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 102",
-  "last_seen": "2026-12-08",
-  "last_price": 218.7100067138672,
+  "last_seen": "2026-12-09",
+  "last_price": 219.83999633789062,
   "active": true,
   "ended": null
  },
@@ -6338,7 +6338,7 @@
   "date": "2026-12-03",
   "price": 817.75,
   "detail": "Cleared every entry rule \u00b7 rank 175",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 820.25,
   "active": true,
   "ended": null
@@ -6390,8 +6390,8 @@
   "date": "2026-12-03",
   "price": 1341.9000244140625,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
-  "last_price": 1338.0,
+  "last_seen": "2026-12-09",
+  "last_price": 1331.199951171875,
   "active": true,
   "ended": null
  },
@@ -6404,7 +6404,7 @@
   "price": 781.7999877929688,
   "detail": "Monthly OBV above its 21-month EMA, crossed Dec 2026",
   "last_seen": "2026-12-05",
-  "last_price": 769.7999877929688,
+  "last_price": 762.9000244140625,
   "active": false,
   "ended": "2026-12-08"
  },
@@ -6416,7 +6416,7 @@
   "date": "2026-12-03",
   "price": 293.70001220703125,
   "detail": "Listed 03 Nov 2026 \u00b7 listing-day high Rs 285",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 303.3500061035156,
   "active": true,
   "ended": null
@@ -6429,8 +6429,8 @@
   "date": "2026-12-08",
   "price": 876.0999755859375,
   "detail": "Cleared every entry rule \u00b7 rank 201",
-  "last_seen": "2026-12-08",
-  "last_price": 876.0999755859375,
+  "last_seen": "2026-12-09",
+  "last_price": 859.5,
   "active": true,
   "ended": null
  },
@@ -6442,8 +6442,8 @@
   "date": "2026-12-08",
   "price": 1386.5,
   "detail": "Cleared every entry rule \u00b7 rank 100",
-  "last_seen": "2026-12-08",
-  "last_price": 1386.5,
+  "last_seen": "2026-12-09",
+  "last_price": 1394.9000244140625,
   "active": true,
   "ended": null
  },
@@ -6455,7 +6455,7 @@
   "date": "2026-12-08",
   "price": 5180.2998046875,
   "detail": "Cleared every entry rule \u00b7 rank 256",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 5397.39990234375,
   "active": true,
   "ended": null
@@ -6468,7 +6468,7 @@
   "date": "2026-12-08",
   "price": 1683.699951171875,
   "detail": "Cleared every entry rule \u00b7 rank 197",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 1722.699951171875,
   "active": true,
   "ended": null
@@ -6481,7 +6481,7 @@
   "date": "2026-12-08",
   "price": 2310.199951171875,
   "detail": "Cleared every entry rule \u00b7 rank 163",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 2319.10009765625,
   "active": true,
   "ended": null
@@ -6495,9 +6495,9 @@
   "price": 2910.89990234375,
   "detail": "Cleared every entry rule \u00b7 rank 174",
   "last_seen": "2026-12-08",
-  "last_price": 2910.89990234375,
-  "active": true,
-  "ended": null
+  "last_price": 3025.0,
+  "active": false,
+  "ended": "2026-12-09"
  },
  {
   "type": "Entry",
@@ -6507,7 +6507,7 @@
   "date": "2026-12-08",
   "price": 27625.0,
   "detail": "Cleared every entry rule \u00b7 rank 226",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 26610.0,
   "active": true,
   "ended": null
@@ -6520,8 +6520,8 @@
   "date": "2026-12-08",
   "price": 1712.4000244140625,
   "detail": "Cleared every entry rule \u00b7 rank 176",
-  "last_seen": "2026-12-08",
-  "last_price": 1712.4000244140625,
+  "last_seen": "2026-12-09",
+  "last_price": 1722.0999755859375,
   "active": true,
   "ended": null
  },
@@ -6534,9 +6534,9 @@
   "price": 812.8499755859375,
   "detail": "Cleared every entry rule \u00b7 rank 117",
   "last_seen": "2026-12-08",
-  "last_price": 812.8499755859375,
-  "active": true,
-  "ended": null
+  "last_price": 809.2000122070312,
+  "active": false,
+  "ended": "2026-12-09"
  },
  {
   "type": "Entry",
@@ -6546,8 +6546,8 @@
   "date": "2026-12-08",
   "price": 1632.5,
   "detail": "Cleared every entry rule \u00b7 rank 192",
-  "last_seen": "2026-12-08",
-  "last_price": 1632.5,
+  "last_seen": "2026-12-09",
+  "last_price": 1634.699951171875,
   "active": true,
   "ended": null
  },
@@ -6559,8 +6559,8 @@
   "date": "2026-12-08",
   "price": 283.8999938964844,
   "detail": "Cleared every entry rule \u00b7 rank 158",
-  "last_seen": "2026-12-08",
-  "last_price": 283.8999938964844,
+  "last_seen": "2026-12-09",
+  "last_price": 284.95001220703125,
   "active": true,
   "ended": null
  },
@@ -6585,7 +6585,7 @@
   "date": "2026-12-08",
   "price": 734.5999755859375,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 727.7999877929688,
   "active": true,
   "ended": null
@@ -6598,7 +6598,7 @@
   "date": "2026-12-08",
   "price": 45.099998474121094,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 47.099998474121094,
   "active": true,
   "ended": null
@@ -6611,7 +6611,7 @@
   "date": "2026-12-08",
   "price": 1105.300048828125,
   "detail": "Cleared every entry rule \u00b7 rank 41",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 1105.300048828125,
   "active": true,
   "ended": null
@@ -6624,7 +6624,7 @@
   "date": "2026-12-08",
   "price": 696.5499877929688,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 696.5499877929688,
   "active": true,
   "ended": null
@@ -6637,7 +6637,7 @@
   "date": "2026-12-08",
   "price": 1015.5499877929688,
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 1015.5499877929688,
   "active": true,
   "ended": null
@@ -6650,7 +6650,7 @@
   "date": "2026-12-08",
   "price": 96.12000274658203,
   "detail": "Listed 14 Aug 2026 \u00b7 listing-day high Rs 43",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 96.12000274658203,
   "active": true,
   "ended": null
@@ -6663,9 +6663,87 @@
   "date": "2026-12-08",
   "price": 529.2999877929688,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 410",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "last_price": 529.2999877929688,
-  "active": false,
-  "ended": "2026-12-08"
+  "active": true,
+  "ended": null
+ },
+ {
+  "type": "Entry",
+  "symbol": "FORCEMOT",
+  "name": "FORCE MOTORS LIMITED",
+  "sector": "Consumer Cyclical",
+  "date": "2026-12-09",
+  "price": 22720.0,
+  "detail": "Cleared every entry rule \u00b7 rank 250",
+  "last_seen": "2026-12-09",
+  "last_price": 22720.0,
+  "active": true,
+  "ended": null
+ },
+ {
+  "type": "Entry",
+  "symbol": "JYOTICNC",
+  "name": "JYOTI CNC AUTOMATION LTD",
+  "sector": "Industrials",
+  "date": "2026-12-09",
+  "price": 1183.5,
+  "detail": "Cleared every entry rule \u00b7 rank 172",
+  "last_seen": "2026-12-09",
+  "last_price": 1183.5,
+  "active": true,
+  "ended": null
+ },
+ {
+  "type": "Entry",
+  "symbol": "PRIVISCL",
+  "name": "PRIVI SPECIALITY CHE LTD",
+  "sector": "Basic Materials",
+  "date": "2026-12-09",
+  "price": 3894.5,
+  "detail": "Cleared every entry rule \u00b7 rank 148",
+  "last_seen": "2026-12-09",
+  "last_price": 3894.5,
+  "active": true,
+  "ended": null
+ },
+ {
+  "type": "Entry",
+  "symbol": "SANATHAN",
+  "name": "SANATHAN TEXTILES LIMITED",
+  "sector": "Consumer Cyclical",
+  "date": "2026-12-09",
+  "price": 600.25,
+  "detail": "Cleared every entry rule \u00b7 rank 64",
+  "last_seen": "2026-12-09",
+  "last_price": 600.25,
+  "active": true,
+  "ended": null
+ },
+ {
+  "type": "OBV",
+  "symbol": "DODLA",
+  "name": "DODLA DAIRY LIMITED",
+  "sector": "Consumer Defensive",
+  "date": "2026-12-09",
+  "price": 1123.5,
+  "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
+  "last_seen": "2026-12-09",
+  "last_price": 1123.5,
+  "active": true,
+  "ended": null
+ },
+ {
+  "type": "OBV",
+  "symbol": "MPHASIS",
+  "name": "MPHASIS LIMITED",
+  "sector": "Technology",
+  "date": "2026-12-09",
+  "price": 2480.0,
+  "detail": "Monthly OBV above its 21-month EMA, crossed Dec 2026",
+  "last_seen": "2026-12-09",
+  "last_price": 2480.0,
+  "active": true,
+  "ended": null
  }
 ]
