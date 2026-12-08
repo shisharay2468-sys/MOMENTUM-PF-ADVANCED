@@ -31442,7 +31442,7 @@
     "sector": "Financial Services",
     "price": 43.2,
     "mcap": 1705,
-    "rank": 27,
+    "rank": 28,
     "rs": 91
    },
    {
@@ -31450,7 +31450,7 @@
     "name": "SHARDA MOTOR INDS LTD",
     "sector": "Consumer Cyclical",
     "price": 1105.3,
-    "mcap": 6404,
+    "mcap": 6345,
     "rank": 41,
     "rs": 82
    },
@@ -31469,7 +31469,7 @@
     "sector": "Industrials",
     "price": 2910.7,
     "mcap": 1679,
-    "rank": 46,
+    "rank": 47,
     "rs": 94
    },
    {
@@ -31478,7 +31478,7 @@
     "sector": "Healthcare",
     "price": 707.65,
     "mcap": 17042,
-    "rank": 51,
+    "rank": 49,
     "rs": 84
    },
    {
@@ -31487,17 +31487,8 @@
     "sector": "Industrials",
     "price": 1004.15,
     "mcap": 1668,
-    "rank": 53,
+    "rank": 51,
     "rs": 88
-   },
-   {
-    "symbol": "APLLTD",
-    "name": "ALEMBIC PHARMA LTD",
-    "sector": "Healthcare",
-    "price": 1050.0,
-    "mcap": 20639,
-    "rank": 60,
-    "rs": 85
    },
    {
     "symbol": "SAMBHV",
@@ -31505,8 +31496,17 @@
     "sector": "Basic Materials",
     "price": 184.16,
     "mcap": 5427,
-    "rank": 61,
+    "rank": 60,
     "rs": 95
+   },
+   {
+    "symbol": "APLLTD",
+    "name": "ALEMBIC PHARMA LTD",
+    "sector": "Healthcare",
+    "price": 1050.0,
+    "mcap": 20639,
+    "rank": 61,
+    "rs": 85
    },
    {
     "symbol": "UNIMECH",
@@ -31514,7 +31514,7 @@
     "sector": "Industrials",
     "price": 1902.7,
     "mcap": 9936,
-    "rank": 72,
+    "rank": 70,
     "rs": 95
    },
    {
@@ -31523,7 +31523,7 @@
     "sector": "Healthcare",
     "price": 255.08,
     "mcap": 33826,
-    "rank": 76,
+    "rank": 77,
     "rs": 87
    },
    {
@@ -31551,7 +31551,7 @@
     "price": 4337.0,
     "mcap": 35508,
     "rank": 93,
-    "rs": 95
+    "rs": 96
    },
    {
     "symbol": "ACE",
@@ -31568,7 +31568,7 @@
     "sector": "Basic Materials",
     "price": 1386.5,
     "mcap": 15881,
-    "rank": 99,
+    "rank": 100,
     "rs": 67
    },
    {
@@ -31576,8 +31576,8 @@
     "name": "SAREGAMA INDIA LIMITED",
     "sector": "Communication Services",
     "price": 615.65,
-    "mcap": 11652,
-    "rank": 106,
+    "mcap": 11313,
+    "rank": 103,
     "rs": 90
    },
    {
@@ -31585,8 +31585,8 @@
     "name": "TIPS MUSIC LIMITED",
     "sector": "Communication Services",
     "price": 812.85,
-    "mcap": 9864,
-    "rank": 111,
+    "mcap": 10290,
+    "rank": 114,
     "rs": 87
    },
    {
@@ -31603,8 +31603,8 @@
     "name": "SAI LIFE SCIENCES LIMITED",
     "sector": "Healthcare",
     "price": 1982.3,
-    "mcap": 39065,
-    "rank": 120,
+    "mcap": 42118,
+    "rank": 129,
     "rs": 95
    },
    {
@@ -31613,7 +31613,7 @@
     "sector": "Consumer Cyclical",
     "price": 736.2,
     "mcap": 4208,
-    "rank": 135,
+    "rank": 133,
     "rs": 94
    },
    {
@@ -31622,7 +31622,7 @@
     "sector": "Healthcare",
     "price": 1134.6,
     "mcap": 10289,
-    "rank": 137,
+    "rank": 135,
     "rs": 92
    },
    {
@@ -31631,17 +31631,8 @@
     "sector": "Healthcare",
     "price": 631.2,
     "mcap": 13099,
-    "rank": 145,
+    "rank": 143,
     "rs": 76
-   },
-   {
-    "symbol": "SANGAMIND",
-    "name": "SANGAM (INDIA) LTD",
-    "sector": "Consumer Cyclical",
-    "price": 725.5,
-    "mcap": 3493,
-    "rank": 148,
-    "rs": 88
    },
    {
     "symbol": "HONASA",
@@ -31649,7 +31640,7 @@
     "sector": "Consumer Defensive",
     "price": 542.4,
     "mcap": 17697,
-    "rank": 149,
+    "rank": 148,
     "rs": 90
    },
    {
@@ -31662,12 +31653,21 @@
     "rs": 79
    },
    {
+    "symbol": "SANGAMIND",
+    "name": "SANGAM (INDIA) LTD",
+    "sector": "Consumer Cyclical",
+    "price": 725.5,
+    "mcap": 3653,
+    "rank": 152,
+    "rs": 88
+   },
+   {
     "symbol": "WELSPUNLIV",
     "name": "WELSPUN LIVING LIMITED",
     "sector": "Consumer Cyclical",
     "price": 283.9,
-    "mcap": 27151,
-    "rank": 154,
+    "mcap": 26826,
+    "rank": 153,
     "rs": 97
    },
    {
@@ -31676,7 +31676,7 @@
     "sector": "Consumer Cyclical",
     "price": 179.69,
     "mcap": 3196,
-    "rank": 156,
+    "rank": 157,
     "rs": 92
    },
    {
@@ -31694,7 +31694,7 @@
     "sector": "Industrials",
     "price": 820.25,
     "mcap": 15221,
-    "rank": 167,
+    "rank": 166,
     "rs": 86
    },
    {
@@ -31703,7 +31703,7 @@
     "sector": "Basic Materials",
     "price": 6109.0,
     "mcap": 19348,
-    "rank": 168,
+    "rank": 167,
     "rs": 81
    },
    {
@@ -31712,7 +31712,7 @@
     "sector": "Basic Materials",
     "price": 2910.9,
     "mcap": 9088,
-    "rank": 173,
+    "rank": 171,
     "rs": 96
    },
    {
@@ -31721,7 +31721,7 @@
     "sector": "Basic Materials",
     "price": 194.94,
     "mcap": 8531,
-    "rank": 176,
+    "rank": 173,
     "rs": 96
    },
    {
@@ -31738,8 +31738,8 @@
     "name": "VIJAYA DIAGNOSTIC CEN LTD",
     "sector": "Healthcare",
     "price": 1632.5,
-    "mcap": 16162,
-    "rank": 188,
+    "mcap": 16838,
+    "rank": 192,
     "rs": 86
    },
    {
@@ -31758,7 +31758,7 @@
     "price": 876.1,
     "mcap": 24041,
     "rank": 198,
-    "rs": 91
+    "rs": 92
    },
    {
     "symbol": "GESHIP",
@@ -31775,8 +31775,17 @@
     "sector": "Basic Materials",
     "price": 2058.8,
     "mcap": 9770,
-    "rank": 212,
+    "rank": 209,
     "rs": 97
+   },
+   {
+    "symbol": "THELEELA",
+    "name": "LEELA PALACES HOTEL LTD",
+    "sector": "Consumer Cyclical",
+    "price": 703.85,
+    "mcap": 23506,
+    "rank": 212,
+    "rs": 91
    },
    {
     "symbol": "PGIL",
@@ -31784,24 +31793,15 @@
     "sector": "Consumer Cyclical",
     "price": 1509.4,
     "mcap": 14293,
-    "rank": 214,
-    "rs": 94
-   },
-   {
-    "symbol": "THELEELA",
-    "name": "LEELA PALACES HOTEL LTD",
-    "sector": "Consumer Cyclical",
-    "price": 703.85,
-    "mcap": 23906,
     "rank": 215,
-    "rs": 91
+    "rs": 94
    },
    {
     "symbol": "SHYAMMETL",
     "name": "SHYAM METALICS AND ENGY L",
     "sector": "Basic Materials",
     "price": 1344.4,
-    "mcap": 37226,
+    "mcap": 37691,
     "rank": 226,
     "rs": 89
    },
@@ -31811,7 +31811,7 @@
     "sector": "Industrials",
     "price": 26610.0,
     "mcap": 42186,
-    "rank": 229,
+    "rank": 228,
     "rs": 86
    },
    {
@@ -31820,7 +31820,7 @@
     "sector": "Consumer Cyclical",
     "price": 1185.4,
     "mcap": 30219,
-    "rank": 230,
+    "rank": 229,
     "rs": 80
    },
    {
@@ -31829,7 +31829,7 @@
     "sector": "Consumer Cyclical",
     "price": 196.99,
     "mcap": 41039,
-    "rank": 232,
+    "rank": 231,
     "rs": 73
    },
    {
@@ -31838,7 +31838,7 @@
     "sector": "Financial Services",
     "price": 2440.0,
     "mcap": 40514,
-    "rank": 236,
+    "rank": 234,
     "rs": 88
    },
    {
@@ -31847,7 +31847,7 @@
     "sector": "Consumer Cyclical",
     "price": 12164.0,
     "mcap": 32424,
-    "rank": 240,
+    "rank": 239,
     "rs": 87
    },
    {
@@ -31856,17 +31856,8 @@
     "sector": "Financial Services",
     "price": 384.5,
     "mcap": 35195,
-    "rank": 241,
+    "rank": 240,
     "rs": 88
-   },
-   {
-    "symbol": "SONACOMS",
-    "name": "SONA BLW PRECISION FRGS L",
-    "sector": "Consumer Cyclical",
-    "price": 979.0,
-    "mcap": 57815,
-    "rank": 248,
-    "rs": 93
    },
    {
     "symbol": "GLAND",
@@ -31874,7 +31865,7 @@
     "sector": "Healthcare",
     "price": 3438.4,
     "mcap": 56968,
-    "rank": 252,
+    "rank": 250,
     "rs": 93
    },
    {
@@ -31883,7 +31874,7 @@
     "sector": "Energy",
     "price": 345.0,
     "mcap": 50535,
-    "rank": 253,
+    "rank": 251,
     "rs": 79
    },
    {
@@ -31892,7 +31883,7 @@
     "sector": "Basic Materials",
     "price": 5397.4,
     "mcap": 59290,
-    "rank": 255,
+    "rank": 254,
     "rs": 88
    },
    {
@@ -31901,7 +31892,7 @@
     "sector": "Basic Materials",
     "price": 10699.0,
     "mcap": 56716,
-    "rank": 257,
+    "rank": 256,
     "rs": 91
    }
   ],
@@ -31911,7 +31902,7 @@
     "name": "TTK HEALTHCARE LIMITED",
     "sector": "Healthcare",
     "price": 1063.9,
-    "mcap": 1499,
+    "mcap": 1483,
     "rank": 1,
     "rs": 60
    },
@@ -31922,7 +31913,7 @@
     "price": 106.6,
     "mcap": 1618,
     "rank": 3,
-    "rs": 89
+    "rs": 90
    },
    {
     "symbol": "BAJAJHCARE",
@@ -31948,7 +31939,7 @@
     "sector": "Industrials",
     "price": 1004.15,
     "mcap": 1668,
-    "rank": 53,
+    "rank": 51,
     "rs": 88
    },
    {
@@ -31957,7 +31948,7 @@
     "sector": "Healthcare",
     "price": 1050.0,
     "mcap": 20639,
-    "rank": 60,
+    "rank": 61,
     "rs": 85
    },
    {
@@ -31966,7 +31957,7 @@
     "sector": "Healthcare",
     "price": 1768.6,
     "mcap": 7725,
-    "rank": 65,
+    "rank": 66,
     "rs": 87
    },
    {
@@ -31975,7 +31966,7 @@
     "sector": "Real Estate",
     "price": 344.85,
     "mcap": 4668,
-    "rank": 70,
+    "rank": 71,
     "rs": 72
    },
    {
@@ -31983,8 +31974,8 @@
     "name": "SIGNATUREGLOBAL INDIA LTD",
     "sector": "Real Estate",
     "price": 867.55,
-    "mcap": 12266,
-    "rank": 77,
+    "mcap": 12096,
+    "rank": 78,
     "rs": 53
    },
    {
@@ -32001,8 +31992,8 @@
     "name": "TEXMACO RAIL & ENG. LTD.",
     "sector": "Industrials",
     "price": 119.4,
-    "mcap": 5146,
-    "rank": 110,
+    "mcap": 4843,
+    "rank": 108,
     "rs": 64
    },
    {
@@ -32029,7 +32020,7 @@
     "sector": "Basic Materials",
     "price": 3736.6,
     "mcap": 15213,
-    "rank": 133,
+    "rank": 132,
     "rs": 74
    },
    {
@@ -32038,7 +32029,7 @@
     "sector": "Healthcare",
     "price": 1338.0,
     "mcap": 13467,
-    "rank": 147,
+    "rank": 146,
     "rs": 51
    },
    {
@@ -32047,7 +32038,7 @@
     "sector": "Basic Materials",
     "price": 486.15,
     "mcap": 21009,
-    "rank": 153,
+    "rank": 154,
     "rs": 90
    },
    {
@@ -32073,7 +32064,7 @@
     "name": "SAGILITY LIMITED",
     "sector": "Healthcare",
     "price": 47.1,
-    "mcap": 21356,
+    "mcap": 22049,
     "rank": 177,
     "rs": 63
    },
@@ -32083,7 +32074,7 @@
     "sector": "Healthcare",
     "price": 1015.55,
     "mcap": 16085,
-    "rank": 183,
+    "rank": 184,
     "rs": 65
    },
    {
@@ -32100,8 +32091,8 @@
     "name": "STAR HEALTH & AL INS CO L",
     "sector": "Financial Services",
     "price": 589.0,
-    "mcap": 33857,
-    "rank": 221,
+    "mcap": 35581,
+    "rank": 222,
     "rs": 71
    },
    {
@@ -32119,7 +32110,7 @@
     "sector": "Consumer Cyclical",
     "price": 196.99,
     "mcap": 41039,
-    "rank": 232,
+    "rank": 231,
     "rs": 73
    },
    {
@@ -32128,7 +32119,7 @@
     "sector": "Financial Services",
     "price": 384.5,
     "mcap": 35195,
-    "rank": 241,
+    "rank": 240,
     "rs": 88
    },
    {
@@ -32137,7 +32128,7 @@
     "sector": "Consumer Defensive",
     "price": 417.35,
     "mcap": 18026,
-    "rank": 245,
+    "rank": 244,
     "rs": 55
    },
    {
@@ -32146,8 +32137,8 @@
     "sector": "Consumer Cyclical",
     "price": 22945.0,
     "mcap": 29936,
-    "rank": 249,
-    "rs": 79
+    "rank": 247,
+    "rs": 80
    },
    {
     "symbol": "ABBOTINDIA",
@@ -32155,7 +32146,7 @@
     "sector": "Healthcare",
     "price": 27760.0,
     "mcap": 58595,
-    "rank": 254,
+    "rank": 252,
     "rs": 61
    }
   ],
@@ -32166,15 +32157,6 @@
     "sector": "Industrials",
     "price": 303.35,
     "mcap": 1882,
-    "rank": null,
-    "rs": null
-   },
-   {
-    "symbol": "BONFIG",
-    "name": "BONFIGLIOLI TRANS LIMITED",
-    "sector": "Industrials",
-    "price": 797.6,
-    "mcap": 14995,
     "rank": null,
     "rs": null
    },
@@ -32269,20 +32251,11 @@
     "rs": 99
    },
    {
-    "symbol": "SMT",
-    "name": "SAHAJANAND MEDICAL TECH L",
-    "sector": "Healthcare",
-    "price": 529.3,
-    "mcap": 5234,
-    "rank": null,
-    "rs": null
-   },
-   {
     "symbol": "TECHNOCRAF",
     "name": "TECHNOCRAFT VENTURES LTD",
     "sector": "Industrials",
     "price": 567.8,
-    "mcap": 2037,
+    "mcap": 2249,
     "rank": null,
     "rs": 95
    },
@@ -32291,7 +32264,7 @@
     "name": "VIRTUOSO OPTOELECTRONIC L",
     "sector": "Technology",
     "price": 495.2,
-    "mcap": 1810,
+    "mcap": 1803,
     "rank": null,
     "rs": 61
    }

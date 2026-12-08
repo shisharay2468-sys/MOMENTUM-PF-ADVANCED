@@ -1620,7 +1620,7 @@
   "price": 132.92999267578125,
   "detail": "Cleared every entry rule \u00b7 rank 1",
   "last_seen": "2026-09-29",
-  "last_price": 110.01000213623047,
+  "last_price": 112.55000305175781,
   "active": false,
   "ended": "2026-09-30"
  },
@@ -2725,7 +2725,7 @@
   "price": 126.02999877929688,
   "detail": "Cleared every entry rule \u00b7 rank 1",
   "last_seen": "2026-10-07",
-  "last_price": 110.01000213623047,
+  "last_price": 112.55000305175781,
   "active": false,
   "ended": "2026-10-08"
  },
@@ -4519,9 +4519,9 @@
   "price": 670.0499877929688,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 607",
   "last_seen": "2026-12-08",
-  "last_price": 797.5999755859375,
-  "active": true,
-  "ended": null
+  "last_price": 799.75,
+  "active": false,
+  "ended": "2026-12-08"
  },
  {
   "type": "Entry",
@@ -5065,9 +5065,9 @@
   "price": 1611.300048828125,
   "detail": "Listed 01 Sep 2026 \u00b7 listing-day high Rs 1,180",
   "last_seen": "2026-11-24",
-  "last_price": 1598.5999755859375,
-  "active": true,
-  "ended": null
+  "last_price": 1525.199951171875,
+  "active": false,
+  "ended": "2026-12-08"
  },
  {
   "type": "IPO",
@@ -6665,7 +6665,7 @@
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 410",
   "last_seen": "2026-12-08",
   "last_price": 529.2999877929688,
-  "active": true,
-  "ended": null
+  "active": false,
+  "ended": "2026-12-08"
  }
 ]
