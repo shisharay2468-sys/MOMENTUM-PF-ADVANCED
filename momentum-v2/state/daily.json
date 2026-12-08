@@ -31451,7 +31451,7 @@
     "sector": "Consumer Defensive",
     "price": 405.1,
     "mcap": 1559,
-    "rank": 37,
+    "rank": 36,
     "rs": 95
    },
    {
@@ -31460,7 +31460,7 @@
     "sector": "Healthcare",
     "price": 681.85,
     "mcap": 17042,
-    "rank": 42,
+    "rank": 41,
     "rs": 81
    },
    {
@@ -31478,7 +31478,7 @@
     "sector": "Healthcare",
     "price": 1033.2,
     "mcap": 20639,
-    "rank": 58,
+    "rank": 57,
     "rs": 83
    },
    {
@@ -31487,7 +31487,7 @@
     "sector": "Basic Materials",
     "price": 178.64,
     "mcap": 5427,
-    "rank": 59,
+    "rank": 58,
     "rs": 94
    },
    {
@@ -31496,7 +31496,7 @@
     "sector": "Industrials",
     "price": 2877.8,
     "mcap": 1679,
-    "rank": 67,
+    "rank": 65,
     "rs": 94
    },
    {
@@ -31514,7 +31514,7 @@
     "sector": "Industrials",
     "price": 1902.7,
     "mcap": 9936,
-    "rank": 75,
+    "rank": 78,
     "rs": 95
    },
    {
@@ -31527,12 +31527,21 @@
     "rs": 95
    },
    {
+    "symbol": "HINDOILEXP",
+    "name": "HINDUSTAN OIL EXPLORATION",
+    "sector": "Energy",
+    "price": 218.71,
+    "mcap": 2907,
+    "rank": 90,
+    "rs": 89
+   },
+   {
     "symbol": "GHCLTEXTIL",
     "name": "GHCL TEXTILES LIMITED",
     "sector": "Consumer Cyclical",
     "price": 148.79,
-    "mcap": 1479,
-    "rank": 91,
+    "mcap": 1460,
+    "rank": 92,
     "rs": 92
    },
    {
@@ -31541,17 +31550,8 @@
     "sector": "Industrials",
     "price": 1320.7,
     "mcap": 15990,
-    "rank": 97,
-    "rs": 86
-   },
-   {
-    "symbol": "HINDOILEXP",
-    "name": "HINDUSTAN OIL EXPLORATION",
-    "sector": "Energy",
-    "price": 218.71,
-    "mcap": 3093,
     "rank": 98,
-    "rs": 89
+    "rs": 86
    },
    {
     "symbol": "ANURAS",
@@ -31586,7 +31586,7 @@
     "sector": "Communication Services",
     "price": 812.85,
     "mcap": 9864,
-    "rank": 117,
+    "rank": 116,
     "rs": 86
    },
    {
@@ -31631,7 +31631,7 @@
     "sector": "Consumer Cyclical",
     "price": 736.2,
     "mcap": 4208,
-    "rank": 135,
+    "rank": 134,
     "rs": 94
    },
    {
@@ -31658,7 +31658,7 @@
     "sector": "Technology",
     "price": 4336.3,
     "mcap": 46210,
-    "rank": 150,
+    "rank": 149,
     "rs": 79
    },
    {
@@ -31667,7 +31667,7 @@
     "sector": "Consumer Defensive",
     "price": 554.7,
     "mcap": 17697,
-    "rank": 151,
+    "rank": 150,
     "rs": 91
    },
    {
@@ -31676,7 +31676,7 @@
     "sector": "Consumer Cyclical",
     "price": 725.5,
     "mcap": 3493,
-    "rank": 152,
+    "rank": 151,
     "rs": 88
    },
    {
@@ -31685,7 +31685,7 @@
     "sector": "Consumer Cyclical",
     "price": 283.9,
     "mcap": 27151,
-    "rank": 158,
+    "rank": 156,
     "rs": 97
    },
    {
@@ -31694,7 +31694,7 @@
     "sector": "Consumer Cyclical",
     "price": 179.69,
     "mcap": 3196,
-    "rank": 161,
+    "rank": 159,
     "rs": 93
    },
    {
@@ -31702,8 +31702,8 @@
     "name": "INOX INDIA LIMITED",
     "sector": "Industrials",
     "price": 2310.2,
-    "mcap": 20173,
-    "rank": 163,
+    "mcap": 21096,
+    "rank": 162,
     "rs": 93
    },
    {
@@ -31711,8 +31711,8 @@
     "name": "FINE ORGANIC IND. LTD.",
     "sector": "Basic Materials",
     "price": 6109.0,
-    "mcap": 17792,
-    "rank": 165,
+    "mcap": 19348,
+    "rank": 167,
     "rs": 81
    },
    {
@@ -31721,7 +31721,7 @@
     "sector": "Basic Materials",
     "price": 2910.9,
     "mcap": 8809,
-    "rank": 174,
+    "rank": 173,
     "rs": 96
    },
    {
@@ -31730,8 +31730,17 @@
     "sector": "Industrials",
     "price": 1712.4,
     "mcap": 13082,
-    "rank": 176,
+    "rank": 175,
     "rs": 94
+   },
+   {
+    "symbol": "GRWRHITECH",
+    "name": "GARWARE HI-TECH FILMS LTD",
+    "sector": "Basic Materials",
+    "price": 7504.5,
+    "mcap": 16189,
+    "rank": 183,
+    "rs": 90
    },
    {
     "symbol": "MBAPL",
@@ -31739,17 +31748,8 @@
     "sector": "Basic Materials",
     "price": 194.94,
     "mcap": 8504,
-    "rank": 186,
+    "rank": 185,
     "rs": 96
-   },
-   {
-    "symbol": "GRWRHITECH",
-    "name": "GARWARE HI-TECH FILMS LTD",
-    "sector": "Basic Materials",
-    "price": 7504.5,
-    "mcap": 17549,
-    "rank": 188,
-    "rs": 90
    },
    {
     "symbol": "VIJAYA",
@@ -31757,26 +31757,26 @@
     "sector": "Healthcare",
     "price": 1632.5,
     "mcap": 16162,
-    "rank": 192,
+    "rank": 191,
     "rs": 86
-   },
-   {
-    "symbol": "GESHIP",
-    "name": "THE GE SHPG.LTD",
-    "sector": "Industrials",
-    "price": 1683.7,
-    "mcap": 20889,
-    "rank": 197,
-    "rs": 85
    },
    {
     "symbol": "KRISHANA",
     "name": "KRISHANA PHOSCHEM LIMITED",
     "sector": "Basic Materials",
     "price": 244.2,
-    "mcap": 7433,
-    "rank": 198,
+    "mcap": 7514,
+    "rank": 196,
     "rs": 97
+   },
+   {
+    "symbol": "GESHIP",
+    "name": "THE GE SHPG.LTD",
+    "sector": "Industrials",
+    "price": 1683.7,
+    "mcap": 23069,
+    "rank": 198,
+    "rs": 85
    },
    {
     "symbol": "ABDL",
@@ -31784,7 +31784,7 @@
     "sector": "Consumer Defensive",
     "price": 876.1,
     "mcap": 24041,
-    "rank": 201,
+    "rank": 200,
     "rs": 92
    },
    {
@@ -31793,7 +31793,7 @@
     "sector": "Basic Materials",
     "price": 2058.8,
     "mcap": 9271,
-    "rank": 210,
+    "rank": 209,
     "rs": 97
    },
    {
@@ -31802,7 +31802,7 @@
     "sector": "Consumer Cyclical",
     "price": 1509.4,
     "mcap": 13858,
-    "rank": 213,
+    "rank": 212,
     "rs": 94
    },
    {
@@ -31811,7 +31811,7 @@
     "sector": "Consumer Cyclical",
     "price": 690.6,
     "mcap": 23906,
-    "rank": 216,
+    "rank": 215,
     "rs": 90
    },
    {
@@ -31829,7 +31829,7 @@
     "sector": "Industrials",
     "price": 27625.0,
     "mcap": 40649,
-    "rank": 226,
+    "rank": 225,
     "rs": 88
    },
    {
@@ -31838,7 +31838,7 @@
     "sector": "Basic Materials",
     "price": 1344.4,
     "mcap": 37226,
-    "rank": 230,
+    "rank": 228,
     "rs": 89
    },
    {
@@ -31847,7 +31847,7 @@
     "sector": "Consumer Cyclical",
     "price": 2339.3,
     "mcap": 16384,
-    "rank": 233,
+    "rank": 232,
     "rs": 85
    },
    {
@@ -31864,7 +31864,7 @@
     "name": "ITC HOTELS LIMITED",
     "sector": "Consumer Cyclical",
     "price": 198.64,
-    "mcap": 40881,
+    "mcap": 41039,
     "rank": 237,
     "rs": 73
    },
@@ -31910,7 +31910,7 @@
     "sector": "Consumer Cyclical",
     "price": 958.5,
     "mcap": 57815,
-    "rank": 251,
+    "rank": 250,
     "rs": 92
    },
    {
@@ -31918,7 +31918,7 @@
     "name": "GLAND PHARMA LIMITED",
     "sector": "Healthcare",
     "price": 3438.4,
-    "mcap": 57240,
+    "mcap": 56968,
     "rank": 254,
     "rs": 93
    },
@@ -31927,7 +31927,7 @@
     "name": "GUJARAT FLUOROCHEM LTD",
     "sector": "Basic Materials",
     "price": 5180.3,
-    "mcap": 54065,
+    "mcap": 59290,
     "rank": 256,
     "rs": 85
    },
@@ -31984,8 +31984,8 @@
     "sector": "Basic Materials",
     "price": 55.62,
     "mcap": 1328,
-    "rank": 30,
-    "rs": 44
+    "rank": 29,
+    "rs": 43
    },
    {
     "symbol": "ALICON",
@@ -32002,7 +32002,7 @@
     "sector": "Healthcare",
     "price": 1033.2,
     "mcap": 20639,
-    "rank": 58,
+    "rank": 57,
     "rs": 83
    },
    {
@@ -32011,7 +32011,7 @@
     "sector": "Real Estate",
     "price": 322.5,
     "mcap": 4668,
-    "rank": 65,
+    "rank": 64,
     "rs": 63
    },
    {
@@ -32019,8 +32019,8 @@
     "name": "ENTERO HEALTHCARE SOLU L",
     "sector": "Healthcare",
     "price": 1768.6,
-    "mcap": 8011,
-    "rank": 72,
+    "mcap": 7725,
+    "rank": 69,
     "rs": 87
    },
    {
@@ -32029,7 +32029,7 @@
     "sector": "Real Estate",
     "price": 867.55,
     "mcap": 12266,
-    "rank": 77,
+    "rank": 79,
     "rs": 53
    },
    {
@@ -32056,7 +32056,7 @@
     "sector": "Industrials",
     "price": 119.4,
     "mcap": 5146,
-    "rank": 115,
+    "rank": 113,
     "rs": 64
    },
    {
@@ -32083,7 +32083,7 @@
     "sector": "Healthcare",
     "price": 1338.0,
     "mcap": 12813,
-    "rank": 142,
+    "rank": 143,
     "rs": 51
    },
    {
@@ -32091,8 +32091,8 @@
     "name": "INTL GEMOLOGICAL INST LTD",
     "sector": "Basic Materials",
     "price": 500.15,
-    "mcap": 20350,
-    "rank": 153,
+    "mcap": 21009,
+    "rank": 155,
     "rs": 91
    },
    {
@@ -32101,7 +32101,7 @@
     "sector": "Real Estate",
     "price": 602.25,
     "mcap": 19744,
-    "rank": 166,
+    "rank": 163,
     "rs": 58
    },
    {
@@ -32128,17 +32128,8 @@
     "sector": "Industrials",
     "price": 519.1,
     "mcap": 6220,
-    "rank": 217,
+    "rank": 216,
     "rs": 44
-   },
-   {
-    "symbol": "HATSUN",
-    "name": "HATSUN AGRO PRODUCT LTD.",
-    "sector": "Consumer Defensive",
-    "price": 1140.1,
-    "mcap": 24170,
-    "rank": 223,
-    "rs": 69
    },
    {
     "symbol": "STARHEALTH",
@@ -32146,15 +32137,24 @@
     "sector": "Financial Services",
     "price": 589.0,
     "mcap": 33857,
-    "rank": 224,
+    "rank": 223,
     "rs": 71
+   },
+   {
+    "symbol": "HATSUN",
+    "name": "HATSUN AGRO PRODUCT LTD.",
+    "sector": "Consumer Defensive",
+    "price": 1140.1,
+    "mcap": 26567,
+    "rank": 230,
+    "rs": 69
    },
    {
     "symbol": "ITCHOTELS",
     "name": "ITC HOTELS LIMITED",
     "sector": "Consumer Cyclical",
     "price": 198.64,
-    "mcap": 40881,
+    "mcap": 41039,
     "rank": 237,
     "rs": 73
    },
@@ -32172,7 +32172,7 @@
     "name": "EMAMI LIMITED",
     "sector": "Consumer Defensive",
     "price": 417.35,
-    "mcap": 18035,
+    "mcap": 18026,
     "rank": 247,
     "rs": 55
    },
@@ -32181,8 +32181,8 @@
     "name": "FORCE MOTORS LIMITED",
     "sector": "Consumer Cyclical",
     "price": 22945.0,
-    "mcap": 27851,
-    "rank": 250,
+    "mcap": 29936,
+    "rank": 251,
     "rs": 80
    },
    {
@@ -32206,6 +32206,15 @@
     "rs": null
    },
    {
+    "symbol": "BONFIG",
+    "name": "BONFIGLIOLI TRANS LIMITED",
+    "sector": "Industrials",
+    "price": 797.6,
+    "mcap": 14995,
+    "rank": null,
+    "rs": null
+   },
+   {
     "symbol": "BPLPHARMA",
     "name": "BHARAT PARENTERALS LTD.",
     "sector": "Healthcare",
@@ -32219,7 +32228,7 @@
     "name": "FREDUN PHARMACEUTICALS L",
     "sector": "Healthcare",
     "price": 1745.0,
-    "mcap": 2904,
+    "mcap": 2969,
     "rank": null,
     "rs": 75
    },
@@ -32228,7 +32237,7 @@
     "name": "FRONTIER SPRINGS LTD.",
     "sector": "Industrials",
     "price": 1527.6,
-    "mcap": 1789,
+    "mcap": 1791,
     "rank": null,
     "rs": 76
    },
@@ -32237,7 +32246,7 @@
     "name": "JYOTI RESINS & ADHESIVE L",
     "sector": "Basic Materials",
     "price": 952.0,
-    "mcap": 1181,
+    "mcap": 1155,
     "rank": null,
     "rs": 69
    },
@@ -32246,7 +32255,7 @@
     "name": "K M C SPECIALITY HOSP I L",
     "sector": "Healthcare",
     "price": 187.85,
-    "mcap": 3056,
+    "mcap": 3015,
     "rank": null,
     "rs": 86
    },
@@ -32255,7 +32264,7 @@
     "name": "KWALITY PHARMACEUTICALS L",
     "sector": "Healthcare",
     "price": 4142.4,
-    "mcap": 4312,
+    "mcap": 4363,
     "rank": null,
     "rs": 75
    },
