@@ -32776,7 +32776,7 @@
     "price": 1757.5,
     "mcap": 2656,
     "rank": 12,
-    "rs": 56
+    "rs": 55
    },
    {
     "symbol": "ALICON",
@@ -32997,6 +32997,15 @@
     "rs": null
    },
    {
+    "symbol": "BONFIG",
+    "name": "BONFIGLIOLI TRANS LIMITED",
+    "sector": "Industrials",
+    "price": 799.75,
+    "mcap": 14995,
+    "rank": null,
+    "rs": null
+   },
+   {
     "symbol": "BPLPHARMA",
     "name": "BHARAT PARENTERALS LTD.",
     "sector": "Healthcare",
@@ -33085,6 +33094,15 @@
     "mcap": 3773,
     "rank": null,
     "rs": 99
+   },
+   {
+    "symbol": "SMT",
+    "name": "SAHAJANAND MEDICAL TECH L",
+    "sector": "Healthcare",
+    "price": 529.3,
+    "mcap": 5234,
+    "rank": null,
+    "rs": null
    },
    {
     "symbol": "TECHNOCRAF",
