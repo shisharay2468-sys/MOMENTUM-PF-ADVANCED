@@ -32296,7 +32296,7 @@
     "sector": "Financial Services",
     "price": 43.2,
     "mcap": 1705,
-    "rank": 25,
+    "rank": 24,
     "rs": 91
    },
    {
@@ -32386,7 +32386,7 @@
     "sector": "Healthcare",
     "price": 255.08,
     "mcap": 33826,
-    "rank": 75,
+    "rank": 76,
     "rs": 87
    },
    {
@@ -32395,7 +32395,7 @@
     "sector": "Energy",
     "price": 219.84,
     "mcap": 2907,
-    "rank": 83,
+    "rank": 84,
     "rs": 89
    },
    {
@@ -32404,7 +32404,7 @@
     "sector": "Basic Materials",
     "price": 4337.0,
     "mcap": 35508,
-    "rank": 91,
+    "rank": 90,
     "rs": 96
    },
    {
@@ -32413,7 +32413,7 @@
     "sector": "Consumer Cyclical",
     "price": 152.76,
     "mcap": 1460,
-    "rank": 92,
+    "rank": 91,
     "rs": 93
    },
    {
@@ -32431,7 +32431,7 @@
     "sector": "Industrials",
     "price": 1343.3,
     "mcap": 15990,
-    "rank": 95,
+    "rank": 96,
     "rs": 87
    },
    {
@@ -32450,7 +32450,7 @@
     "price": 1982.3,
     "mcap": 42118,
     "rank": 133,
-    "rs": 96
+    "rs": 95
    },
    {
     "symbol": "AARTIPHARM",
@@ -32458,7 +32458,7 @@
     "sector": "Healthcare",
     "price": 1134.6,
     "mcap": 10289,
-    "rank": 136,
+    "rank": 135,
     "rs": 92
    },
    {
@@ -32476,7 +32476,7 @@
     "sector": "Technology",
     "price": 4503.9,
     "mcap": 47784,
-    "rank": 141,
+    "rank": 142,
     "rs": 82
    },
    {
@@ -32566,7 +32566,7 @@
     "sector": "Industrials",
     "price": 1183.5,
     "mcap": 26916,
-    "rank": 172,
+    "rank": 173,
     "rs": 88
    },
    {
@@ -32575,7 +32575,7 @@
     "sector": "Industrials",
     "price": 1722.1,
     "mcap": 14185,
-    "rank": 184,
+    "rank": 183,
     "rs": 95
    },
    {
@@ -32665,7 +32665,7 @@
     "sector": "Consumer Cyclical",
     "price": 1185.4,
     "mcap": 30219,
-    "rank": 233,
+    "rank": 234,
     "rs": 80
    },
    {
@@ -32806,21 +32806,12 @@
     "rs": 87
    },
    {
-    "symbol": "KAPSTON",
-    "name": "KAPSTON SERVICES LIMITED",
-    "sector": "Industrials",
-    "price": 696.55,
-    "mcap": 2120,
-    "rank": 87,
-    "rs": 95
-   },
-   {
     "symbol": "TEXRAIL",
     "name": "TEXMACO RAIL & ENG. LTD.",
     "sector": "Industrials",
     "price": 119.04,
     "mcap": 4843,
-    "rank": 108,
+    "rank": 107,
     "rs": 63
    },
    {
@@ -32847,7 +32838,7 @@
     "sector": "Real Estate",
     "price": 344.85,
     "mcap": 4668,
-    "rank": 130,
+    "rank": 131,
     "rs": 72
    },
    {
@@ -32856,7 +32847,7 @@
     "sector": "Healthcare",
     "price": 1331.2,
     "mcap": 13467,
-    "rank": 143,
+    "rank": 144,
     "rs": 51
    },
    {
@@ -32955,7 +32946,7 @@
     "sector": "Consumer Defensive",
     "price": 1192.7,
     "mcap": 26567,
-    "rank": 231,
+    "rank": 232,
     "rs": 74
    },
    {
@@ -33002,15 +32993,6 @@
     "sector": "Industrials",
     "price": 303.35,
     "mcap": 1882,
-    "rank": null,
-    "rs": null
-   },
-   {
-    "symbol": "BONFIG",
-    "name": "BONFIGLIOLI TRANS LIMITED",
-    "sector": "Industrials",
-    "price": 799.75,
-    "mcap": 14995,
     "rank": null,
     "rs": null
    },
@@ -33082,7 +33064,7 @@
     "name": "PARAS HEALTHCARE LIMITED",
     "sector": "Healthcare",
     "price": 886.05,
-    "mcap": 9424,
+    "mcap": 9695,
     "rank": null,
     "rs": null
    },
@@ -33103,15 +33085,6 @@
     "mcap": 3773,
     "rank": null,
     "rs": 99
-   },
-   {
-    "symbol": "SMT",
-    "name": "SAHAJANAND MEDICAL TECH L",
-    "sector": "Healthcare",
-    "price": 529.3,
-    "mcap": 5234,
-    "rank": null,
-    "rs": null
    },
    {
     "symbol": "TECHNOCRAF",
