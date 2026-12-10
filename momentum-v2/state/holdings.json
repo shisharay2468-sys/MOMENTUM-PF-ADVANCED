@@ -35,11 +35,6 @@
       "entry_date": "2026-11-04",
       "weight": 0.0475
     },
-    "KROSS.NS": {
-      "entry_price": 291.0,
-      "entry_date": "2026-11-06",
-      "weight": 0.07916666666666666
-    },
     "EIMCOELECO.NS": {
       "entry_price": 2431.10009765625,
       "entry_date": "2026-11-06",
@@ -99,9 +94,14 @@
       "entry_price": 538.0499877929688,
       "entry_date": "2026-12-02",
       "weight": 0.0475
+    },
+    "DBOL.NS": {
+      "entry_price": 161.49000549316406,
+      "entry_date": "2026-12-10",
+      "weight": 0.0475
     }
   },
-  "last_rebalance": "2026-12-02",
+  "last_rebalance": "2026-12-10",
   "history": [
     {
       "date": "2026-09-27",
@@ -251,6 +251,15 @@
       "sold": [
         "SSWL"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "bought": [
+        "DBOL"
+      ],
+      "sold": [
+        "KROSS"
+      ]
     }
   ],
   "buyable": [
@@ -259,12 +268,14 @@
     "ABDL.NS",
     "ACE.NS",
     "ACUTAAS.NS",
+    "AETHER.NS",
     "ALICON.NS",
     "ANANDRATHI.NS",
     "ANGELONE.NS",
     "ANURAS.NS",
     "APLLTD.NS",
     "ASAHIINDIA.NS",
+    "BEML.NS",
     "CRAFTSMAN.NS",
     "DBOL.NS",
     "DHANBANK.NS",
@@ -287,6 +298,7 @@
     "MANAKCOAT.NS",
     "MBAPL.NS",
     "METROPOLIS.NS",
+    "MMFL.NS",
     "NITINSPIN.NS",
     "ORIENTHOT.NS",
     "PARAGMILK.NS",
@@ -307,6 +319,7 @@
     "THELEELA.NS",
     "UNIMECH.NS",
     "VIJAYA.NS",
-    "WOCKPHARMA.NS"
+    "WOCKPHARMA.NS",
+    "ZENSARTECH.NS"
   ]
 }
