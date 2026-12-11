@@ -274,6 +274,7 @@
   "buyable": [
     "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
+    "ABDL.NS",
     "ACE.NS",
     "ACUTAAS.NS",
     "AETHER.NS",
@@ -285,7 +286,6 @@
     "BEML.NS",
     "DBOL.NS",
     "EIMCOELECO.NS",
-    "FLUOROCHEM.NS",
     "GHCLTEXTIL.NS",
     "GLAND.NS",
     "HINDOILEXP.NS",
@@ -295,7 +295,6 @@
     "ITCHOTELS.NS",
     "JYOTICNC.NS",
     "KDDL.NS",
-    "KMEW.NS",
     "KRISHANA.NS",
     "LTTS.NS",
     "LUMAXTECH.NS",
@@ -312,7 +311,7 @@
     "PPLPHARMA.NS",
     "PRIVISCL.NS",
     "PVRINOX.NS",
-    "RACLGEAR.NS",
+    "QPOWER.NS",
     "RKFORGE.NS",
     "RPEL.NS",
     "SAILIFE.NS",
@@ -324,7 +323,8 @@
     "SHYAMMETL.NS",
     "SYNCOMF.NS",
     "THELEELA.NS",
-    "VIJAYA.NS",
-    "WELSPUNLIV.NS"
+    "UNIMECH.NS",
+    "URBANCO.NS",
+    "VIJAYA.NS"
   ]
 }
