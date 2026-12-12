@@ -35011,7 +35011,7 @@
     "sector": "Industrials",
     "price": 2757.6,
     "mcap": 1679,
-    "rank": 41,
+    "rank": 42,
     "rs": 92
    },
    {
@@ -35029,7 +35029,7 @@
     "sector": "Basic Materials",
     "price": 183.01,
     "mcap": 5427,
-    "rank": 54,
+    "rank": 55,
     "rs": 94
    },
    {
@@ -35209,7 +35209,7 @@
     "sector": "Consumer Defensive",
     "price": 545.45,
     "mcap": 17697,
-    "rank": 145,
+    "rank": 144,
     "rs": 92
    },
    {
@@ -35218,7 +35218,7 @@
     "sector": "Basic Materials",
     "price": 192.96,
     "mcap": 8531,
-    "rank": 153,
+    "rank": 152,
     "rs": 96
    },
    {
@@ -35227,7 +35227,7 @@
     "sector": "Industrials",
     "price": 825.4,
     "mcap": 15221,
-    "rank": 156,
+    "rank": 155,
     "rs": 88
    },
    {
@@ -35236,7 +35236,7 @@
     "sector": "Consumer Cyclical",
     "price": 179.94,
     "mcap": 3196,
-    "rank": 158,
+    "rank": 157,
     "rs": 93
    },
    {
@@ -35245,8 +35245,8 @@
     "sector": "Industrials",
     "price": 2303.3,
     "mcap": 21096,
-    "rank": 166,
-    "rs": 91
+    "rank": 165,
+    "rs": 92
    },
    {
     "symbol": "IGIL",
@@ -35254,7 +35254,7 @@
     "sector": "Basic Materials",
     "price": 462.7,
     "mcap": 21009,
-    "rank": 167,
+    "rank": 166,
     "rs": 89
    },
    {
@@ -35263,7 +35263,7 @@
     "sector": "Industrials",
     "price": 1873.8,
     "mcap": 9936,
-    "rank": 168,
+    "rank": 167,
     "rs": 95
    },
    {
@@ -35272,7 +35272,7 @@
     "sector": "Industrials",
     "price": 1165.3,
     "mcap": 26916,
-    "rank": 178,
+    "rank": 177,
     "rs": 86
    },
    {
@@ -35281,7 +35281,7 @@
     "sector": "Consumer Cyclical",
     "price": 1550.7,
     "mcap": 14293,
-    "rank": 204,
+    "rank": 203,
     "rs": 96
    },
    {
@@ -35290,7 +35290,7 @@
     "sector": "Consumer Defensive",
     "price": 829.55,
     "mcap": 24041,
-    "rank": 205,
+    "rank": 204,
     "rs": 91
    },
    {
@@ -35299,7 +35299,7 @@
     "sector": "Basic Materials",
     "price": 2107.1,
     "mcap": 9770,
-    "rank": 214,
+    "rank": 213,
     "rs": 98
    },
    {
@@ -35308,7 +35308,7 @@
     "sector": "Consumer Cyclical",
     "price": 729.15,
     "mcap": 23506,
-    "rank": 216,
+    "rank": 215,
     "rs": 93
    },
    {
@@ -35317,7 +35317,7 @@
     "sector": "Basic Materials",
     "price": 1347.7,
     "mcap": 37691,
-    "rank": 226,
+    "rank": 225,
     "rs": 90
    },
    {
@@ -35326,7 +35326,7 @@
     "sector": "Consumer Cyclical",
     "price": 2335.1,
     "mcap": 15669,
-    "rank": 231,
+    "rank": 230,
     "rs": 88
    },
    {
@@ -35335,7 +35335,7 @@
     "sector": "Consumer Cyclical",
     "price": 202.65,
     "mcap": 41039,
-    "rank": 237,
+    "rank": 236,
     "rs": 79
    },
    {
@@ -35344,7 +35344,7 @@
     "sector": "Consumer Cyclical",
     "price": 1208.4,
     "mcap": 30219,
-    "rank": 242,
+    "rank": 241,
     "rs": 83
    },
    {
@@ -35353,7 +35353,7 @@
     "sector": "Financial Services",
     "price": 386.5,
     "mcap": 35195,
-    "rank": 243,
+    "rank": 242,
     "rs": 87
    },
    {
@@ -35362,7 +35362,7 @@
     "sector": "Consumer Cyclical",
     "price": 12739.0,
     "mcap": 32424,
-    "rank": 248,
+    "rank": 247,
     "rs": 90
    },
    {
@@ -35371,7 +35371,7 @@
     "sector": "Healthcare",
     "price": 2376.4,
     "mcap": 40662,
-    "rank": 251,
+    "rank": 250,
     "rs": 87
    },
    {
@@ -35380,8 +35380,8 @@
     "sector": "Healthcare",
     "price": 3368.4,
     "mcap": 56968,
-    "rank": 258,
-    "rs": 92
+    "rank": 257,
+    "rs": 93
    },
    {
     "symbol": "PETRONET",
@@ -35389,7 +35389,7 @@
     "sector": "Energy",
     "price": 345.5,
     "mcap": 50535,
-    "rank": 259,
+    "rank": 258,
     "rs": 81
    },
    {
@@ -35398,7 +35398,7 @@
     "sector": "Basic Materials",
     "price": 5536.8,
     "mcap": 59290,
-    "rank": 262,
+    "rank": 261,
     "rs": 91
    }
   ],
@@ -35455,7 +35455,7 @@
     "price": 2135.1,
     "mcap": 5323,
     "rank": 51,
-    "rs": 52
+    "rs": 53
    },
    {
     "symbol": "ENTERO",
@@ -35571,7 +35571,7 @@
     "sector": "Technology",
     "price": 734.5,
     "mcap": 18097,
-    "rank": 164,
+    "rank": 163,
     "rs": 58
    },
    {
@@ -35580,7 +35580,7 @@
     "sector": "Consumer Cyclical",
     "price": 594.5,
     "mcap": 8547,
-    "rank": 173,
+    "rank": 172,
     "rs": 57
    },
    {
@@ -35589,7 +35589,7 @@
     "sector": "Consumer Defensive",
     "price": 416.55,
     "mcap": 14192,
-    "rank": 181,
+    "rank": 180,
     "rs": 57
    },
    {
@@ -35598,7 +35598,7 @@
     "sector": "Consumer Defensive",
     "price": 1087.0,
     "mcap": 6778,
-    "rank": 186,
+    "rank": 185,
     "rs": 48
    },
    {
@@ -35607,7 +35607,7 @@
     "sector": "Financial Services",
     "price": 615.9,
     "mcap": 35581,
-    "rank": 212,
+    "rank": 211,
     "rs": 76
    },
    {
@@ -35616,8 +35616,8 @@
     "sector": "Industrials",
     "price": 503.85,
     "mcap": 6220,
-    "rank": 221,
-    "rs": 46
+    "rank": 220,
+    "rs": 47
    },
    {
     "symbol": "MPHASIS",
@@ -35625,7 +35625,7 @@
     "sector": "Technology",
     "price": 2459.0,
     "mcap": 47374,
-    "rank": 227,
+    "rank": 226,
     "rs": 58
    },
    {
@@ -35634,7 +35634,7 @@
     "sector": "Real Estate",
     "price": 603.1,
     "mcap": 19744,
-    "rank": 232,
+    "rank": 231,
     "rs": 58
    },
    {
@@ -35643,7 +35643,7 @@
     "sector": "Consumer Cyclical",
     "price": 435.7,
     "mcap": 26293,
-    "rank": 234,
+    "rank": 233,
     "rs": 55
    },
    {
@@ -35652,7 +35652,7 @@
     "sector": "Consumer Cyclical",
     "price": 202.65,
     "mcap": 41039,
-    "rank": 237,
+    "rank": 236,
     "rs": 79
    },
    {
@@ -35661,7 +35661,7 @@
     "sector": "Consumer Defensive",
     "price": 1136.2,
     "mcap": 26567,
-    "rank": 240,
+    "rank": 239,
     "rs": 70
    },
    {
@@ -35670,7 +35670,7 @@
     "sector": "Financial Services",
     "price": 386.5,
     "mcap": 35195,
-    "rank": 243,
+    "rank": 242,
     "rs": 87
    },
    {
@@ -35679,7 +35679,7 @@
     "sector": "Consumer Defensive",
     "price": 405.85,
     "mcap": 18026,
-    "rank": 253,
+    "rank": 252,
     "rs": 52
    },
    {
@@ -35688,7 +35688,7 @@
     "sector": "Consumer Cyclical",
     "price": 24215.0,
     "mcap": 29936,
-    "rank": 255,
+    "rank": 254,
     "rs": 84
    }
   ],
