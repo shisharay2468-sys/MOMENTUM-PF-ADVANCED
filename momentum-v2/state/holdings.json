@@ -15,11 +15,6 @@
       "entry_date": "2026-10-08",
       "weight": 0.0475
     },
-    "BHAGERIA.NS": {
-      "entry_price": 344.54998779296875,
-      "entry_date": "2026-10-22",
-      "weight": 0.0475
-    },
     "RATNAVEER.NS": {
       "entry_price": 330.70001220703125,
       "entry_date": "2026-10-23",
@@ -99,9 +94,14 @@
       "entry_price": 1144.0999755859375,
       "entry_date": "2026-12-11",
       "weight": 0.0475
+    },
+    "SUBEXLTD.NS": {
+      "entry_price": 21.389999389648438,
+      "entry_date": "2026-12-16",
+      "weight": 0.0475
     }
   },
-  "last_rebalance": "2026-12-11",
+  "last_rebalance": "2026-12-16",
   "history": [
     {
       "date": "2026-09-27",
@@ -269,55 +269,58 @@
       "sold": [
         "AJMERA"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "bought": [
+        "SUBEXLTD"
+      ],
+      "sold": [
+        "BHAGERIA"
+      ]
     }
   ],
   "buyable": [
     "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
     "ACE.NS",
+    "AETHER.NS",
     "AGARWALEYE.NS",
-    "AJAXENGG.NS",
-    "AKUMS.NS",
     "ALICON.NS",
     "ANGELONE.NS",
     "ANTHEM.NS",
     "ANURAS.NS",
     "APLLTD.NS",
     "ASAHIINDIA.NS",
-    "BANCOINDIA.NS",
+    "AVTNPL.NS",
     "BEML.NS",
     "CRAFTSMAN.NS",
     "CYIENT.NS",
-    "DBOL.NS",
     "EIHOTEL.NS",
     "EIMCOELECO.NS",
     "FINEORG.NS",
     "GLAND.NS",
-    "IGIL.NS",
+    "HMAAGRO.NS",
     "INDGN.NS",
     "INOXINDIA.NS",
     "ITCHOTELS.NS",
-    "JYOTICNC.NS",
     "KDDL.NS",
     "KMEW.NS",
+    "KOPRAN.NS",
     "LMW.NS",
     "LTTS.NS",
     "LUMAXTECH.NS",
     "MBAPL.NS",
     "MINDACORP.NS",
     "MMFL.NS",
-    "NEULANDLAB.NS",
     "NITINSPIN.NS",
-    "ORCHPHARMA.NS",
-    "ORIENTHOT.NS",
     "PARAGMILK.NS",
     "PDSL.NS",
     "PETRONET.NS",
     "PGIL.NS",
     "PPLPHARMA.NS",
     "PRIVISCL.NS",
-    "PVRINOX.NS",
-    "RACLGEAR.NS",
+    "RKFORGE.NS",
     "ROTO.NS",
     "RPEL.NS",
     "SAILIFE.NS",
@@ -327,6 +330,7 @@
     "SHARDAMOTR.NS",
     "SHYAMMETL.NS",
     "SUBEXLTD.NS",
-    "THELEELA.NS"
+    "THELEELA.NS",
+    "URBANCO.NS"
   ]
 }
