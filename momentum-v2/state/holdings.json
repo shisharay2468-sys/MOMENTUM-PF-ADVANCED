@@ -281,7 +281,6 @@
     }
   ],
   "buyable": [
-    "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
     "ACE.NS",
     "AETHER.NS",
@@ -307,7 +306,6 @@
     "KDDL.NS",
     "KMEW.NS",
     "KOPRAN.NS",
-    "LMW.NS",
     "LTTS.NS",
     "LUMAXTECH.NS",
     "MBAPL.NS",
@@ -315,6 +313,7 @@
     "MMFL.NS",
     "NITINSPIN.NS",
     "PARAGMILK.NS",
+    "PARAS.NS",
     "PDSL.NS",
     "PETRONET.NS",
     "PGIL.NS",
@@ -331,6 +330,7 @@
     "SHYAMMETL.NS",
     "SUBEXLTD.NS",
     "THELEELA.NS",
-    "URBANCO.NS"
+    "URBANCO.NS",
+    "WELSPUNLIV.NS"
   ]
 }
