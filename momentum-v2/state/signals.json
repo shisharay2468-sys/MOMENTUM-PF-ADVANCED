@@ -7289,8 +7289,8 @@
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 410",
   "last_seen": "2026-12-17",
   "last_price": 536.5,
-  "active": true,
-  "ended": null
+  "active": false,
+  "ended": "2026-12-17"
  },
  {
   "type": "OBV",
