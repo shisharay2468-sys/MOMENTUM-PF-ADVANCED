@@ -1880,7 +1880,7 @@
   "price": 732.0499877929688,
   "detail": "Listed 23 Apr 2026 \u00b7 listing-day high Rs 348",
   "last_seen": "2026-10-13",
-  "last_price": 768.75,
+  "last_price": 720.2000122070312,
   "active": false,
   "ended": "2026-10-27"
  },
@@ -4519,7 +4519,7 @@
   "price": 670.0499877929688,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 607",
   "last_seen": "2026-12-09",
-  "last_price": 687.5499877929688,
+  "last_price": 721.2000122070312,
   "active": false,
   "ended": "2026-12-10"
  },
@@ -5481,7 +5481,7 @@
   "price": 539.0499877929688,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 410",
   "last_seen": "2026-12-02",
-  "last_price": 641.9500122070312,
+  "last_price": 576.7999877929688,
   "active": false,
   "ended": "2026-12-02"
  },
@@ -6664,7 +6664,7 @@
   "price": 529.2999877929688,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 410",
   "last_seen": "2026-12-10",
-  "last_price": 641.9500122070312,
+  "last_price": 576.7999877929688,
   "active": false,
   "ended": "2026-12-10"
  },
@@ -7288,9 +7288,9 @@
   "price": 525.7000122070312,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 410",
   "last_seen": "2026-12-23",
-  "last_price": 641.9500122070312,
-  "active": false,
-  "ended": "2026-12-23"
+  "last_price": 576.7999877929688,
+  "active": true,
+  "ended": null
  },
  {
   "type": "OBV",
