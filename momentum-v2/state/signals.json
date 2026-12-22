@@ -1022,7 +1022,7 @@
   "price": 8584.5,
   "detail": "Cleared every entry rule \u00b7 rank 167",
   "last_seen": "2026-09-28",
-  "last_price": 11776.0,
+  "last_price": 11736.0,
   "active": false,
   "ended": "2026-09-29"
  },
@@ -2673,7 +2673,7 @@
   "price": 8536.0,
   "detail": "Cleared every entry rule \u00b7 rank 191",
   "last_seen": "2026-10-15",
-  "last_price": 11776.0,
+  "last_price": 11736.0,
   "active": false,
   "ended": "2026-10-15"
  },
@@ -4207,7 +4207,7 @@
   "price": 8777.0,
   "detail": "Cleared every entry rule \u00b7 rank 151",
   "last_seen": "2026-11-12",
-  "last_price": 11776.0,
+  "last_price": 11736.0,
   "active": false,
   "ended": "2026-11-13"
  },
@@ -4519,7 +4519,7 @@
   "price": 670.0499877929688,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 607",
   "last_seen": "2026-12-09",
-  "last_price": 721.2000122070312,
+  "last_price": 687.5499877929688,
   "active": false,
   "ended": "2026-12-10"
  },
@@ -5481,7 +5481,7 @@
   "price": 539.0499877929688,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 410",
   "last_seen": "2026-12-02",
-  "last_price": 576.7999877929688,
+  "last_price": 641.9500122070312,
   "active": false,
   "ended": "2026-12-02"
  },
@@ -5559,7 +5559,7 @@
   "price": 10077.0,
   "detail": "Cleared every entry rule \u00b7 rank 238",
   "last_seen": "2026-12-08",
-  "last_price": 11776.0,
+  "last_price": 11736.0,
   "active": false,
   "ended": "2026-12-09"
  },
@@ -6664,7 +6664,7 @@
   "price": 529.2999877929688,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 410",
   "last_seen": "2026-12-10",
-  "last_price": 576.7999877929688,
+  "last_price": 641.9500122070312,
   "active": false,
   "ended": "2026-12-10"
  },
@@ -7288,9 +7288,9 @@
   "price": 525.7000122070312,
   "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 410",
   "last_seen": "2026-12-23",
-  "last_price": 576.7999877929688,
-  "active": true,
-  "ended": null
+  "last_price": 641.9500122070312,
+  "active": false,
+  "ended": "2026-12-23"
  },
  {
   "type": "OBV",
@@ -7692,6 +7692,19 @@
   "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
   "last_seen": "2026-12-23",
   "last_price": 1342.800048828125,
+  "active": true,
+  "ended": null
+ },
+ {
+  "type": "Entry",
+  "symbol": "NAVINFLUOR",
+  "name": "NAVIN FLUORINE INT. LTD",
+  "sector": "Basic Materials",
+  "date": "2026-12-23",
+  "price": 11736.0,
+  "detail": "Cleared every entry rule \u00b7 rank 231",
+  "last_seen": "2026-12-23",
+  "last_price": 11736.0,
   "active": true,
   "ended": null
  }
