@@ -95,13 +95,13 @@
       "entry_date": "2026-12-11",
       "weight": 0.0475
     },
-    "SUBEXLTD.NS": {
-      "entry_price": 21.389999389648438,
-      "entry_date": "2026-12-16",
+    "HMAAGRO.NS": {
+      "entry_price": 37.560001373291016,
+      "entry_date": "2026-12-22",
       "weight": 0.0475
     }
   },
-  "last_rebalance": "2026-12-16",
+  "last_rebalance": "2026-12-22",
   "history": [
     {
       "date": "2026-09-27",
@@ -278,53 +278,62 @@
       "sold": [
         "BHAGERIA"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "bought": [
+        "HMAAGRO"
+      ],
+      "sold": [
+        "SUBEXLTD"
+      ]
     }
   ],
   "buyable": [
     "AARTIDRUGS.NS",
-    "ACE.NS",
+    "AARTIPHARM.NS",
     "AETHER.NS",
-    "AGARWALEYE.NS",
+    "AKUMS.NS",
     "ALICON.NS",
     "ANANDRATHI.NS",
-    "ANGELONE.NS",
     "ANTHEM.NS",
-    "ANURAS.NS",
     "APLLTD.NS",
     "ASAHIINDIA.NS",
+    "BBOX.NS",
     "BEML.NS",
     "CRAFTSMAN.NS",
     "CYIENT.NS",
-    "DOMS.NS",
-    "EIHOTEL.NS",
+    "DBOL.NS",
     "EIMCOELECO.NS",
-    "EMCURE.NS",
     "FINEORG.NS",
+    "GCSL.NS",
     "GLAND.NS",
     "GMMPFAUDLR.NS",
+    "GOKEX.NS",
     "HMAAGRO.NS",
     "HONASA.NS",
+    "ICIL.NS",
     "IGIL.NS",
     "INDGN.NS",
-    "ITCHOTELS.NS",
     "JYOTICNC.NS",
     "KDDL.NS",
     "KMEW.NS",
-    "KRISHANA.NS",
+    "KRISHNADEF.NS",
+    "LTTS.NS",
     "LUMAXTECH.NS",
     "MBAPL.NS",
-    "MEDANTA.NS",
     "METROPOLIS.NS",
-    "MMFL.NS",
+    "MINDACORP.NS",
     "NITINSPIN.NS",
-    "ORCHPHARMA.NS",
-    "PARAGMILK.NS",
+    "ONEPOINT.NS",
     "PDSL.NS",
     "PETRONET.NS",
     "PGIL.NS",
     "PPLPHARMA.NS",
     "PRIVISCL.NS",
     "PTCIL.NS",
+    "PVRINOX.NS",
+    "RKFORGE.NS",
     "ROTO.NS",
     "SAILIFE.NS",
     "SAMBHV.NS",
@@ -335,6 +344,6 @@
     "STARHEALTH.NS",
     "THELEELA.NS",
     "UNIMECH.NS",
-    "URBANCO.NS"
+    "VSSL.NS"
   ]
 }
