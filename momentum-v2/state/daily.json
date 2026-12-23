@@ -40636,722 +40636,677 @@
     "symbol": "AARTIDRUGS",
     "name": "AARTI DRUGS LTD.",
     "sector": "Healthcare",
-    "price": 533.45,
+    "price": 534.3,
     "mcap": 4877,
     "rank": 4,
-    "rs": 86
+    "rs": 87
    },
    {
-    "symbol": "ARIS",
-    "name": "ARISINFRA SOLUTIONS LTD",
-    "sector": "Industrials",
-    "price": 207.43,
-    "mcap": 1721,
-    "rank": 5,
-    "rs": 95
+    "symbol": "DBOL",
+    "name": "DHAMPUR BIO ORGANICS LTD",
+    "sector": "Consumer Defensive",
+    "price": 158.9,
+    "mcap": 1043,
+    "rank": 7,
+    "rs": 92
    },
    {
     "symbol": "ROTO",
     "name": "ROTO PUMPS LIMITED",
     "sector": "Industrials",
-    "price": 79.3,
+    "price": 80.03,
     "mcap": 1512,
-    "rank": 7,
-    "rs": 82
+    "rank": 9,
+    "rs": 83
    },
    {
     "symbol": "EIMCOELECO",
     "name": "EIMCO ELECON (INDIA) LTD",
     "sector": "Industrials",
-    "price": 2864.6,
+    "price": 2744.7,
     "mcap": 1583,
-    "rank": 20,
+    "rank": 21,
     "rs": 93
    },
    {
-    "symbol": "GALAPREC",
-    "name": "GALA PRECISION ENG LTD",
+    "symbol": "ALICON",
+    "name": "ALICON CASTALLOY LIMITED",
     "sector": "Industrials",
-    "price": 1358.4,
-    "mcap": 1792,
-    "rank": 25,
-    "rs": 90
+    "price": 1007.0,
+    "mcap": 1645,
+    "rank": 24,
+    "rs": 88
    },
    {
     "symbol": "SHARDAMOTR",
     "name": "SHARDA MOTOR INDS LTD",
     "sector": "Consumer Cyclical",
-    "price": 1145.4,
+    "price": 1120.3,
     "mcap": 6431,
-    "rank": 32,
-    "rs": 84
-   },
-   {
-    "symbol": "SAMBHV",
-    "name": "SAMBHV STEEL TUBES LTD",
-    "sector": "Basic Materials",
-    "price": 186.14,
-    "mcap": 5440,
-    "rank": 41,
-    "rs": 94
-   },
-   {
-    "symbol": "KRISHNADEF",
-    "name": "KRISHNA DEF AND ALD IND L",
-    "sector": "Industrials",
-    "price": 1543.3,
-    "mcap": 2362,
-    "rank": 42,
-    "rs": 93
+    "rank": 31,
+    "rs": 82
    },
    {
     "symbol": "INDGN",
     "name": "INDEGENE LIMITED",
     "sector": "Healthcare",
-    "price": 724.65,
+    "price": 712.15,
     "mcap": 17155,
-    "rank": 43,
+    "rank": 41,
     "rs": 86
+   },
+   {
+    "symbol": "KRISHNADEF",
+    "name": "KRISHNA DEF AND ALD IND L",
+    "sector": "Industrials",
+    "price": 1581.5,
+    "mcap": 2362,
+    "rank": 43,
+    "rs": 94
+   },
+   {
+    "symbol": "SAMBHV",
+    "name": "SAMBHV STEEL TUBES LTD",
+    "sector": "Basic Materials",
+    "price": 184.6,
+    "mcap": 5440,
+    "rank": 44,
+    "rs": 94
    },
    {
     "symbol": "HMAAGRO",
     "name": "HMA AGRO INDUSTRIES LTD",
     "sector": "Consumer Defensive",
-    "price": 38.24,
+    "price": 37.56,
     "mcap": 1881,
-    "rank": 46,
-    "rs": 93
-   },
-   {
-    "symbol": "MACPOWER",
-    "name": "MACPOWER CNC MACHINES LTD",
-    "sector": "Industrials",
-    "price": 2440.9,
-    "mcap": 2385,
-    "rank": 47,
-    "rs": 98
+    "rank": 49,
+    "rs": 92
    },
    {
     "symbol": "UNIMECH",
     "name": "UNIMECH AEROSPACE N MFG L",
     "sector": "Industrials",
-    "price": 2038.4,
+    "price": 2053.6,
     "mcap": 10453,
-    "rank": 52,
-    "rs": 96
-   },
-   {
-    "symbol": "DATAPATTNS",
-    "name": "DATA PATTERNS INDIA LTD",
-    "sector": "Industrials",
-    "price": 5217.6,
-    "mcap": 29504,
-    "rank": 56,
-    "rs": 88
+    "rank": 54,
+    "rs": 97
    },
    {
     "symbol": "KMEW",
     "name": "KNOWLEDGE MARINE & EN W L",
     "sector": "Industrials",
-    "price": 749.85,
+    "price": 728.45,
     "mcap": 9238,
-    "rank": 58,
+    "rank": 56,
     "rs": 96
-   },
-   {
-    "symbol": "GOKEX",
-    "name": "GOKALDAS EXPORTS LTD.",
-    "sector": "Consumer Cyclical",
-    "price": 928.95,
-    "mcap": 6770,
-    "rank": 61,
-    "rs": 84
    },
    {
     "symbol": "APLLTD",
     "name": "ALEMBIC PHARMA LTD",
     "sector": "Healthcare",
-    "price": 1198.9,
+    "price": 1167.3,
     "mcap": 22945,
-    "rank": 62,
-    "rs": 92
+    "rank": 58,
+    "rs": 91
    },
    {
     "symbol": "PPLPHARMA",
     "name": "PIRAMAL PHARMA LIMITED",
     "sector": "Healthcare",
-    "price": 271.09,
+    "price": 273.51,
     "mcap": 36270,
-    "rank": 63,
+    "rank": 60,
     "rs": 93
+   },
+   {
+    "symbol": "SASKEN",
+    "name": "SASKEN TECHNOLOGIES LTD",
+    "sector": "Technology",
+    "price": 2235.8,
+    "mcap": 3397,
+    "rank": 62,
+    "rs": 92
+   },
+   {
+    "symbol": "GOKEX",
+    "name": "GOKALDAS EXPORTS LTD.",
+    "sector": "Consumer Cyclical",
+    "price": 923.85,
+    "mcap": 6770,
+    "rank": 68,
+    "rs": 82
+   },
+   {
+    "symbol": "SAILIFE",
+    "name": "SAI LIFE SCIENCES LIMITED",
+    "sector": "Healthcare",
+    "price": 2118.1,
+    "mcap": 45027,
+    "rank": 71,
+    "rs": 97
    },
    {
     "symbol": "SHAILY",
     "name": "SHAILY ENG PLASTICS LTD",
     "sector": "Basic Materials",
-    "price": 3854.2,
+    "price": 3829.9,
     "mcap": 17616,
-    "rank": 71,
-    "rs": 89
+    "rank": 76,
+    "rs": 91
    },
    {
     "symbol": "PVRINOX",
     "name": "PVR INOX LIMITED",
     "sector": "Communication Services",
-    "price": 1675.6,
+    "price": 1640.8,
     "mcap": 15791,
-    "rank": 72,
+    "rank": 79,
     "rs": 91
+   },
+   {
+    "symbol": "KDDL",
+    "name": "KDDL LIMITED",
+    "sector": "Consumer Cyclical",
+    "price": 4421.6,
+    "mcap": 5438,
+    "rank": 83,
+    "rs": 92
    },
    {
     "symbol": "MINDACORP",
     "name": "MINDA CORPORATION LTD",
     "sector": "Consumer Cyclical",
-    "price": 814.4,
+    "price": 815.5,
     "mcap": 19818,
-    "rank": 80,
+    "rank": 86,
     "rs": 85
    },
    {
     "symbol": "PDSL",
     "name": "PDS LIMITED",
     "sector": "Industrials",
-    "price": 452.05,
+    "price": 451.0,
     "mcap": 6371,
-    "rank": 92,
-    "rs": 86
+    "rank": 91,
+    "rs": 87
    },
    {
     "symbol": "AETHER",
     "name": "AETHER INDUSTRIES LIMITED",
     "sector": "Basic Materials",
-    "price": 2014.5,
+    "price": 1987.0,
     "mcap": 26380,
-    "rank": 98,
-    "rs": 95
-   },
-   {
-    "symbol": "NITINSPIN",
-    "name": "NITIN SPINNERS LIMITED",
-    "sector": "Consumer Cyclical",
-    "price": 752.2,
-    "mcap": 4265,
     "rank": 99,
-    "rs": 94
+    "rs": 95
    },
    {
     "symbol": "BEML",
     "name": "BEML LIMITED",
     "sector": "Industrials",
-    "price": 2428.7,
+    "price": 2442.9,
     "mcap": 20347,
     "rank": 100,
-    "rs": 85
+    "rs": 86
+   },
+   {
+    "symbol": "NITINSPIN",
+    "name": "NITIN SPINNERS LIMITED",
+    "sector": "Consumer Cyclical",
+    "price": 758.55,
+    "mcap": 4265,
+    "rank": 102,
+    "rs": 95
    },
    {
     "symbol": "ICIL",
     "name": "INDO COUNT INDUSTRIES LTD",
     "sector": "Consumer Cyclical",
-    "price": 681.2,
+    "price": 672.45,
     "mcap": 13318,
-    "rank": 106,
+    "rank": 103,
     "rs": 99
    },
    {
     "symbol": "VSSL",
     "name": "VARDHMAN SPC STEEL LTD",
     "sector": "Basic Materials",
-    "price": 425.5,
+    "price": 419.7,
     "mcap": 4058,
-    "rank": 107,
-    "rs": 88
+    "rank": 108,
+    "rs": 87
+   },
+   {
+    "symbol": "ONEPOINT",
+    "name": "ONE POINT ONE SOL LTD",
+    "sector": "Industrials",
+    "price": 91.69,
+    "mcap": 2412,
+    "rank": 109,
+    "rs": 95
    },
    {
     "symbol": "MBAPL",
     "name": "MADHYA BHARAT AGRO P. LTD",
     "sector": "Basic Materials",
-    "price": 193.15,
+    "price": 192.93,
     "mcap": 8453,
-    "rank": 108,
+    "rank": 113,
     "rs": 96
-   },
-   {
-    "symbol": "GCSL",
-    "name": "GRETEX CORPORATE SERVICES",
-    "sector": "Financial Services",
-    "price": 855.0,
-    "mcap": 2107,
-    "rank": 110,
-    "rs": 98
-   },
-   {
-    "symbol": "IGIL",
-    "name": "INTL GEMOLOGICAL INST LTD",
-    "sector": "Basic Materials",
-    "price": 474.45,
-    "mcap": 20517,
-    "rank": 112,
-    "rs": 90
    },
    {
     "symbol": "SANATHAN",
     "name": "SANATHAN TEXTILES LIMITED",
     "sector": "Consumer Cyclical",
-    "price": 637.95,
+    "price": 619.25,
     "mcap": 5227,
-    "rank": 113,
-    "rs": 89
+    "rank": 115,
+    "rs": 88
    },
    {
     "symbol": "HONASA",
     "name": "HONASA CONSUMER LIMITED",
     "sector": "Consumer Defensive",
-    "price": 576.35,
+    "price": 569.45,
     "mcap": 18580,
-    "rank": 115,
+    "rank": 116,
     "rs": 94
+   },
+   {
+    "symbol": "IGIL",
+    "name": "INTL GEMOLOGICAL INST LTD",
+    "sector": "Basic Materials",
+    "price": 474.75,
+    "mcap": 20517,
+    "rank": 117,
+    "rs": 90
    },
    {
     "symbol": "AARTIPHARM",
     "name": "AARTI PHARMALABS LIMITED",
     "sector": "Healthcare",
-    "price": 1191.6,
+    "price": 1186.0,
     "mcap": 10755,
-    "rank": 117,
+    "rank": 120,
     "rs": 94
    },
    {
     "symbol": "LTTS",
     "name": "L&T TECHNOLOGY SER. LTD.",
     "sector": "Technology",
-    "price": 4694.1,
+    "price": 4709.8,
     "mcap": 49972,
-    "rank": 120,
-    "rs": 85
+    "rank": 123,
+    "rs": 86
    },
    {
-    "symbol": "PRIVISCL",
-    "name": "PRIVI SPECIALITY CHE LTD",
-    "sector": "Basic Materials",
-    "price": 4154.4,
-    "mcap": 16245,
-    "rank": 121,
-    "rs": 82
+    "symbol": "GCSL",
+    "name": "GRETEX CORPORATE SERVICES",
+    "sector": "Financial Services",
+    "price": 842.5,
+    "mcap": 2107,
+    "rank": 126,
+    "rs": 98
    },
    {
     "symbol": "AKUMS",
     "name": "AKUMS DRUGS AND PHARMA L",
     "sector": "Healthcare",
-    "price": 963.85,
+    "price": 956.35,
     "mcap": 14642,
-    "rank": 122,
+    "rank": 127,
     "rs": 95
    },
    {
-    "symbol": "WELSPUNLIV",
-    "name": "WELSPUN LIVING LIMITED",
-    "sector": "Consumer Cyclical",
-    "price": 272.65,
-    "mcap": 24591,
-    "rank": 123,
-    "rs": 96
+    "symbol": "PRIVISCL",
+    "name": "PRIVI SPECIALITY CHE LTD",
+    "sector": "Basic Materials",
+    "price": 4158.8,
+    "mcap": 16245,
+    "rank": 131,
+    "rs": 83
    },
    {
     "symbol": "METROPOLIS",
     "name": "METROPOLIS HEALTHCARE LTD",
     "sector": "Healthcare",
-    "price": 662.0,
+    "price": 657.65,
     "mcap": 13652,
-    "rank": 127,
+    "rank": 134,
     "rs": 81
    },
    {
     "symbol": "GMMPFAUDLR",
     "name": "GMM PFAUDLER LIMITED",
     "sector": "Industrials",
-    "price": 1628.7,
+    "price": 1566.5,
     "mcap": 7043,
-    "rank": 133,
+    "rank": 138,
     "rs": 91
    },
    {
-    "symbol": "RKFORGE",
-    "name": "RAMKRISHNA FORGINGS LTD",
+    "symbol": "CYIENT",
+    "name": "CYIENT LIMITED",
     "sector": "Industrials",
-    "price": 888.3,
-    "mcap": 16369,
-    "rank": 139,
-    "rs": 90
+    "price": 1494.8,
+    "mcap": 15584,
+    "rank": 141,
+    "rs": 92
    },
    {
     "symbol": "BBOX",
     "name": "BLACK BOX LIMITED",
     "sector": "Technology",
-    "price": 1083.6,
+    "price": 1120.1,
     "mcap": 19893,
-    "rank": 144,
-    "rs": 93
-   },
-   {
-    "symbol": "URBANCO",
-    "name": "URBAN COMPANY LIMITED",
-    "sector": "Technology",
-    "price": 206.8,
-    "mcap": 32628,
-    "rank": 147,
-    "rs": 91
+    "rank": 145,
+    "rs": 95
    },
    {
     "symbol": "FINEORG",
     "name": "FINE ORGANIC IND. LTD.",
     "sector": "Basic Materials",
-    "price": 6609.0,
+    "price": 6351.5,
     "mcap": 19474,
-    "rank": 149,
-    "rs": 87
+    "rank": 148,
+    "rs": 84
    },
    {
-    "symbol": "SUNTECK",
-    "name": "SUNTECK REALTY LIMITED",
-    "sector": "Real Estate",
-    "price": 351.6,
-    "mcap": 5092,
+    "symbol": "RKFORGE",
+    "name": "RAMKRISHNA FORGINGS LTD",
+    "sector": "Industrials",
+    "price": 882.1,
+    "mcap": 16369,
     "rank": 151,
-    "rs": 71
+    "rs": 90
    },
    {
     "symbol": "STARHEALTH",
     "name": "STAR HEALTH & AL INS CO L",
     "sector": "Financial Services",
-    "price": 635.9,
+    "price": 636.65,
     "mcap": 37461,
-    "rank": 161,
-    "rs": 80
-   },
-   {
-    "symbol": "MEDANTA",
-    "name": "GLOBAL HEALTH LIMITED",
-    "sector": "Healthcare",
-    "price": 1582.1,
-    "mcap": 41789,
-    "rank": 164,
+    "rank": 165,
     "rs": 81
-   },
-   {
-    "symbol": "NEULANDLAB",
-    "name": "NEULAND LAB LTD.",
-    "sector": "Healthcare",
-    "price": 23865.0,
-    "mcap": 29156,
-    "rank": 173,
-    "rs": 87
-   },
-   {
-    "symbol": "AGARWALEYE",
-    "name": "DR AGARWALS HEALTH CARE L",
-    "sector": "Healthcare",
-    "price": 582.55,
-    "mcap": 19153,
-    "rank": 176,
-    "rs": 80
    },
    {
     "symbol": "THELEELA",
     "name": "LEELA PALACES HOTEL LTD",
     "sector": "Consumer Cyclical",
-    "price": 764.35,
+    "price": 778.9,
     "mcap": 26012,
-    "rank": 177,
+    "rank": 178,
     "rs": 94
    },
    {
-    "symbol": "LUMAXTECH",
-    "name": "LUMAX AUTO TECH LTD",
-    "sector": "Consumer Cyclical",
-    "price": 2580.5,
-    "mcap": 16620,
-    "rank": 181,
-    "rs": 91
-   },
-   {
-    "symbol": "ITCHOTELS",
-    "name": "ITC HOTELS LIMITED",
-    "sector": "Consumer Cyclical",
-    "price": 197.52,
-    "mcap": 40937,
-    "rank": 185,
-    "rs": 78
+    "symbol": "PTCIL",
+    "name": "PTC INDUSTRIES LIMITED",
+    "sector": "Industrials",
+    "price": 27240.0,
+    "mcap": 43185,
+    "rank": 188,
+    "rs": 88
    },
    {
     "symbol": "PGIL",
     "name": "PEARL GLOBAL IND LIMITED",
     "sector": "Consumer Cyclical",
-    "price": 1725.9,
+    "price": 1683.3,
     "mcap": 15573,
-    "rank": 186,
+    "rank": 189,
     "rs": 97
+   },
+   {
+    "symbol": "LUMAXTECH",
+    "name": "LUMAX AUTO TECH LTD",
+    "sector": "Consumer Cyclical",
+    "price": 2438.4,
+    "mcap": 16620,
+    "rank": 191,
+    "rs": 89
    },
    {
     "symbol": "ASAHIINDIA",
     "name": "ASAHI INDIA GLASS LIMITED",
     "sector": "Consumer Cyclical",
-    "price": 1169.8,
+    "price": 1170.7,
     "mcap": 29844,
-    "rank": 193,
+    "rank": 197,
     "rs": 82
    },
    {
     "symbol": "CRAFTSMAN",
     "name": "CRAFTSMAN AUTOMATION LTD",
     "sector": "Consumer Cyclical",
-    "price": 13280.0,
+    "price": 13170.0,
     "mcap": 34445,
-    "rank": 201,
-    "rs": 92
+    "rank": 207,
+    "rs": 91
    },
    {
     "symbol": "ANANDRATHI",
     "name": "ANAND RATHI WEALTH LTD",
     "sector": "Financial Services",
-    "price": 2502.0,
+    "price": 2487.9,
     "mcap": 41309,
-    "rank": 204,
+    "rank": 209,
     "rs": 87
    },
    {
     "symbol": "JYOTICNC",
     "name": "JYOTI CNC AUTOMATION LTD",
     "sector": "Industrials",
-    "price": 1188.9,
+    "price": 1173.8,
     "mcap": 26695,
-    "rank": 205,
-    "rs": 84
-   },
-   {
-    "symbol": "ABDL",
-    "name": "ALLIED BLEND N DISTILS L",
-    "sector": "Consumer Defensive",
-    "price": 841.3,
-    "mcap": 22545,
-    "rank": 209,
-    "rs": 90
+    "rank": 210,
+    "rs": 86
    },
    {
     "symbol": "GLAND",
     "name": "GLAND PHARMA LIMITED",
     "sector": "Healthcare",
-    "price": 3355.4,
+    "price": 3328.2,
     "mcap": 54920,
-    "rank": 208,
+    "rank": 213,
     "rs": 93
    },
    {
     "symbol": "PETRONET",
     "name": "PETRONET LNG LIMITED",
     "sector": "Energy",
-    "price": 339.35,
+    "price": 337.5,
     "mcap": 50625,
-    "rank": 211,
-    "rs": 80
+    "rank": 215,
+    "rs": 79
    },
    {
     "symbol": "ANTHEM",
     "name": "ANTHEM BIOSCIENCES LTD",
     "sector": "Healthcare",
-    "price": 1071.0,
+    "price": 1041.4,
     "mcap": 58709,
-    "rank": 213,
-    "rs": 88
+    "rank": 217,
+    "rs": 85
    },
    {
     "symbol": "NAVINFLUOR",
     "name": "NAVIN FLUORINE INT. LTD",
     "sector": "Basic Materials",
-    "price": 11778.0,
+    "price": 11636.0,
     "mcap": 59729,
-    "rank": 214,
+    "rank": 219,
     "rs": 94
    }
   ],
   "OBV": [
    {
+    "symbol": "ALICON",
+    "name": "ALICON CASTALLOY LIMITED",
+    "sector": "Industrials",
+    "price": 1007.0,
+    "mcap": 1645,
+    "rank": 24,
+    "rs": 88
+   },
+   {
     "symbol": "BAJAJHCARE",
     "name": "BAJAJ HEALTHCARE LIMITED",
     "sector": "Healthcare",
-    "price": 474.4,
+    "price": 477.0,
     "mcap": 1607,
-    "rank": 30,
-    "rs": 89
-   },
-   {
-    "symbol": "ERIS",
-    "name": "ERIS LIFESCIENCES LIMITED",
-    "sector": "Healthcare",
-    "price": 1332.8,
-    "mcap": 18067,
-    "rank": 54,
-    "rs": 51
+    "rank": 34,
+    "rs": 90
    },
    {
     "symbol": "APLLTD",
     "name": "ALEMBIC PHARMA LTD",
     "sector": "Healthcare",
-    "price": 1198.9,
+    "price": 1167.3,
     "mcap": 22945,
-    "rank": 62,
-    "rs": 92
+    "rank": 58,
+    "rs": 91
    },
    {
     "symbol": "GHCL",
     "name": "GHCL LIMITED",
     "sector": "Basic Materials",
-    "price": 455.15,
+    "price": 450.8,
     "mcap": 4153,
-    "rank": 67,
-    "rs": 58
+    "rank": 73,
+    "rs": 55
    },
    {
     "symbol": "JUBLPHARMA",
     "name": "JUBILANT PHARMOVA LTD",
     "sector": "Healthcare",
-    "price": 1182.7,
+    "price": 1176.45,
     "mcap": 18636,
     "rank": 88,
-    "rs": 78
+    "rs": 77
    },
    {
     "symbol": "PDSL",
     "name": "PDS LIMITED",
     "sector": "Industrials",
-    "price": 452.05,
+    "price": 451.0,
     "mcap": 6371,
-    "rank": 92,
-    "rs": 86
+    "rank": 91,
+    "rs": 87
    },
    {
     "symbol": "ACI",
     "name": "ARCHEAN CHEMICAL IND LTD",
     "sector": "Basic Materials",
-    "price": 564.45,
+    "price": 565.25,
     "mcap": 6979,
-    "rank": 94,
-    "rs": 74
+    "rank": 96,
+    "rs": 72
    },
    {
     "symbol": "DEEPAKFERT",
     "name": "DEEPAK FERTILIZERS & PETR",
     "sector": "Basic Materials",
-    "price": 1349.6,
+    "price": 1366.8,
     "mcap": 17272,
-    "rank": 104,
-    "rs": 69
+    "rank": 101,
+    "rs": 70
    },
    {
     "symbol": "TRIDENT",
     "name": "TRIDENT LIMITED",
     "sector": "Consumer Cyclical",
-    "price": 24.69,
+    "price": 24.45,
     "mcap": 12459,
-    "rank": 105,
-    "rs": 61
+    "rank": 106,
+    "rs": 58
    },
    {
     "symbol": "SANOFI",
     "name": "SANOFI INDIA LIMITED",
     "sector": "Healthcare",
-    "price": 3349.9,
+    "price": 3293.5,
     "mcap": 7585,
-    "rank": 109,
-    "rs": 58
+    "rank": 112,
+    "rs": 55
    },
    {
     "symbol": "IGIL",
     "name": "INTL GEMOLOGICAL INST LTD",
     "sector": "Basic Materials",
-    "price": 474.45,
+    "price": 474.75,
     "mcap": 20517,
-    "rank": 112,
+    "rank": 117,
     "rs": 90
-   },
-   {
-    "symbol": "PRIVISCL",
-    "name": "PRIVI SPECIALITY CHE LTD",
-    "sector": "Basic Materials",
-    "price": 4154.4,
-    "mcap": 16245,
-    "rank": 121,
-    "rs": 82
    },
    {
     "symbol": "BLS",
     "name": "BLS INTL SERVS LTD",
     "sector": "Industrials",
-    "price": 284.31,
+    "price": 277.44,
     "mcap": 11418,
     "rank": 124,
-    "rs": 73
+    "rs": 70
    },
    {
-    "symbol": "CAMS",
-    "name": "COMPUTER AGE MNGT SER LTD",
-    "sector": "Technology",
-    "price": 733.35,
-    "mcap": 17910,
-    "rank": 148,
-    "rs": 61
+    "symbol": "PRIVISCL",
+    "name": "PRIVI SPECIALITY CHE LTD",
+    "sector": "Basic Materials",
+    "price": 4158.8,
+    "mcap": 16245,
+    "rank": 131,
+    "rs": 83
    },
    {
     "symbol": "DODLA",
     "name": "DODLA DAIRY LIMITED",
     "sector": "Consumer Defensive",
-    "price": 1090.0,
+    "price": 1075.8,
     "mcap": 6490,
-    "rank": 152,
-    "rs": 56
+    "rank": 160,
+    "rs": 52
    },
    {
     "symbol": "STARHEALTH",
     "name": "STAR HEALTH & AL INS CO L",
     "sector": "Financial Services",
-    "price": 635.9,
+    "price": 636.65,
     "mcap": 37461,
-    "rank": 161,
-    "rs": 80
+    "rank": 165,
+    "rs": 81
    },
    {
-    "symbol": "PRUDENT",
-    "name": "PRUDENT CORP ADV SER LTD",
-    "sector": "Financial Services",
-    "price": 2923.5,
-    "mcap": 12026,
-    "rank": 162,
-    "rs": 57
+    "symbol": "LTFOODS",
+    "name": "LT FOODS LIMITED",
+    "sector": "Consumer Defensive",
+    "price": 415.1,
+    "mcap": 14414,
+    "rank": 170,
+    "rs": 63
    },
    {
     "symbol": "ITCHOTELS",
     "name": "ITC HOTELS LIMITED",
     "sector": "Consumer Cyclical",
-    "price": 197.52,
+    "price": 196.5,
     "mcap": 40937,
-    "rank": 185,
-    "rs": 78
+    "rank": 190,
+    "rs": 77
    },
    {
     "symbol": "APOLLOTYRE",
     "name": "APOLLO TYRES LTD",
     "sector": "Consumer Cyclical",
-    "price": 439.6,
+    "price": 431.1,
     "mcap": 27271,
-    "rank": 191,
-    "rs": 60
+    "rank": 196,
+    "rs": 56
    },
    {
     "symbol": "FORCEMOT",
     "name": "FORCE MOTORS LIMITED",
     "sector": "Consumer Cyclical",
-    "price": 26720.0,
+    "price": 26320.0,
     "mcap": 34680,
-    "rank": 207,
+    "rank": 212,
     "rs": 90
    }
   ],
@@ -41360,7 +41315,7 @@
     "symbol": "BLSPOLY",
     "name": "BLS POLYMERS LIMITED",
     "sector": "Industrials",
-    "price": 310.1,
+    "price": 315.95,
     "mcap": 1960,
     "rank": null,
     "rs": null
@@ -41369,28 +41324,37 @@
     "symbol": "BPLPHARMA",
     "name": "BHARAT PARENTERALS LTD.",
     "sector": "Healthcare",
-    "price": 2514.8,
+    "price": 2483.7,
     "mcap": 1938,
     "rank": null,
     "rs": 97
    },
    {
+    "symbol": "FREDUN",
+    "name": "FREDUN PHARMACEUTICALS L",
+    "sector": "Healthcare",
+    "price": 1744.6,
+    "mcap": 3031,
+    "rank": null,
+    "rs": 81
+   },
+   {
     "symbol": "GRANDOAK",
     "name": "GRAND OAK CANYONS DIST L",
     "sector": "Financial Services",
-    "price": 68.51,
+    "price": 65.25,
     "mcap": 3386,
     "rank": null,
-    "rs": 97
+    "rs": 96
    },
    {
     "symbol": "INVPRECQ",
     "name": "INVESTMENT & PREC CAST L",
     "sector": "Basic Materials",
-    "price": 1536.7,
+    "price": 1510.0,
     "mcap": 1510,
     "rank": null,
-    "rs": 77
+    "rs": 75
    },
    {
     "symbol": "PANORAMA",
@@ -41399,13 +41363,22 @@
     "price": 64.12,
     "mcap": 1671,
     "rank": null,
-    "rs": 83
+    "rs": 84
+   },
+   {
+    "symbol": "PARASHLTH",
+    "name": "PARAS HEALTHCARE LIMITED",
+    "sector": "Healthcare",
+    "price": 898.55,
+    "mcap": 9634,
+    "rank": null,
+    "rs": null
    },
    {
     "symbol": "SHUKRAMED",
     "name": "SHUKRA MEDTECH LIMITED",
     "sector": "Healthcare",
-    "price": 107.63,
+    "price": 99.64,
     "mcap": 4873,
     "rank": null,
     "rs": 99
@@ -41414,7 +41387,7 @@
     "symbol": "SMT",
     "name": "SAHAJANAND MEDICAL TECH L",
     "sector": "Healthcare",
-    "price": 656.95,
+    "price": 641.95,
     "mcap": 5395,
     "rank": null,
     "rs": null
