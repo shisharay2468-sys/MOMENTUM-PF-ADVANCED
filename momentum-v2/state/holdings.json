@@ -15,11 +15,6 @@
       "entry_date": "2026-10-08",
       "weight": 0.0475
     },
-    "RATNAVEER.NS": {
-      "entry_price": 330.70001220703125,
-      "entry_date": "2026-10-23",
-      "weight": 0.0475
-    },
     "ORIENTHOT.NS": {
       "entry_price": 160.86000061035156,
       "entry_date": "2026-10-30",
@@ -99,9 +94,14 @@
       "entry_price": 37.560001373291016,
       "entry_date": "2026-12-22",
       "weight": 0.0475
+    },
+    "SHAILY.NS": {
+      "entry_price": 3854.199951171875,
+      "entry_date": "2026-12-23",
+      "weight": 0.0475
     }
   },
-  "last_rebalance": "2026-12-22",
+  "last_rebalance": "2026-12-23",
   "history": [
     {
       "date": "2026-09-27",
@@ -287,65 +287,73 @@
       "sold": [
         "SUBEXLTD"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "bought": [
+        "SHAILY"
+      ],
+      "sold": [
+        "RATNAVEER"
+      ]
     }
   ],
   "buyable": [
     "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
+    "ABDL.NS",
     "AETHER.NS",
     "AGARWALEYE.NS",
     "AKUMS.NS",
-    "ALICON.NS",
     "ANANDRATHI.NS",
-    "ANGELONE.NS",
     "ANTHEM.NS",
-    "ANURAS.NS",
     "APLLTD.NS",
-    "ARFIN.NS",
+    "ARIS.NS",
     "ASAHIINDIA.NS",
-    "ASTRAMICRO.NS",
+    "BBOX.NS",
     "BEML.NS",
-    "BOROLTD.NS",
     "CRAFTSMAN.NS",
-    "CYIENT.NS",
-    "DBOL.NS",
+    "DATAPATTNS.NS",
+    "EIMCOELECO.NS",
     "FINEORG.NS",
+    "GALAPREC.NS",
+    "GCSL.NS",
     "GLAND.NS",
     "GMMPFAUDLR.NS",
+    "GOKEX.NS",
+    "HMAAGRO.NS",
     "HONASA.NS",
+    "ICIL.NS",
     "IGIL.NS",
     "INDGN.NS",
     "ITCHOTELS.NS",
     "JYOTICNC.NS",
-    "KDDL.NS",
     "KMEW.NS",
-    "KRISHANA.NS",
     "KRISHNADEF.NS",
+    "LTTS.NS",
     "LUMAXTECH.NS",
     "MACPOWER.NS",
     "MBAPL.NS",
+    "MEDANTA.NS",
     "METROPOLIS.NS",
     "MINDACORP.NS",
-    "MMFL.NS",
     "NAVINFLUOR.NS",
+    "NEULANDLAB.NS",
     "NITINSPIN.NS",
-    "PARAGMILK.NS",
-    "PARAS.NS",
     "PDSL.NS",
     "PETRONET.NS",
+    "PGIL.NS",
     "PPLPHARMA.NS",
     "PRIVISCL.NS",
     "PVRINOX.NS",
     "RKFORGE.NS",
     "ROTO.NS",
-    "SAILIFE.NS",
     "SAMBHV.NS",
     "SANATHAN.NS",
     "SHAILY.NS",
     "SHARDAMOTR.NS",
-    "SHYAMMETL.NS",
     "STARHEALTH.NS",
-    "SYNCOMF.NS",
+    "SUNTECK.NS",
     "THELEELA.NS",
     "UNIMECH.NS",
     "URBANCO.NS",
