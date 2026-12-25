@@ -1,5 +1,5 @@
 {
-  "stamp": "25 December 2026",
+  "stamp": "26 December 2026",
   "universe_n": 2459,
   "eligible_n": 209,
   "entry_n": 59,
@@ -20,7 +20,7 @@
       "name": "SYNCOM FORMU (I) LTD",
       "sector": "Healthcare",
       "rank": 17,
-      "composite": 2.5539965327435565,
+      "composite": 2.5539965329603183,
       "r12m": 1.0798197815356145,
       "r6m": 1.1857502703413982,
       "r3m": 0.5152423462275246,
@@ -56,16 +56,16 @@
       "name": "ROSSELL TECHSYS LIMITED",
       "sector": "Industrials",
       "rank": 16,
-      "composite": 2.596228380563772,
+      "composite": 2.5962283810552704,
       "r12m": 1.6394822027671183,
       "r6m": 0.7982925783995678,
       "r3m": 0.15353839708162886,
       "ann_vol": 0.599968123675704,
       "price": 1672.4000244140625,
       "quality_score": 3.0,
-      "weekly_rsi": 71.81670260879082,
+      "weekly_rsi": 71.81670257116902,
       "ext20": 0.02620114860845124,
-      "ema21w": 1407.4865795455808,
+      "ema21w": 1407.4865795469686,
       "rs_days": 2,
       "stop": 1262.4299560546876,
       "catalyst": "Volume pivot 08 Dec 2026 (9% on 4.2x volume) | Sunrise theme: aerospace",
@@ -92,16 +92,16 @@
       "name": "KOPRAN LTD",
       "sector": "Healthcare",
       "rank": 3,
-      "composite": 2.9720928395428237,
+      "composite": 2.972092839543569,
       "r12m": 1.1814461570268389,
       "r6m": 0.44386604599301727,
       "r3m": -0.004903104892019283,
       "ann_vol": 0.5484082146119531,
       "price": 278.04998779296875,
       "quality_score": 2.0,
-      "weekly_rsi": 57.75243244719666,
+      "weekly_rsi": 57.752432449611334,
       "ext20": -0.04148953256026722,
-      "ema21w": 255.27748029492633,
+      "ema21w": 255.27748029004533,
       "rs_days": 6,
       "stop": 228.87000274658203,
       "catalyst": "Volume pivot 25 Nov 2026 (9% on 8.9x volume)",
@@ -135,9 +135,9 @@
       "ann_vol": 0.4667017411493504,
       "price": 173.97000122070312,
       "quality_score": 2.0,
-      "weekly_rsi": 66.39152882255266,
+      "weekly_rsi": 66.39152882293753,
       "ext20": -0.029504790076481435,
-      "ema21w": 158.42448092710382,
+      "ema21w": 158.42448092711746,
       "rs_days": 9,
       "stop": 144.7740005493164,
       "catalyst": "",
@@ -164,16 +164,16 @@
       "name": "NITIN SPINNERS LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 105,
-      "composite": 1.6159292329511938,
+      "composite": 1.6159292330640476,
       "r12m": 1.321152697104695,
       "r6m": 0.30419072707840455,
       "r3m": 0.19205248746917003,
       "ann_vol": 0.3803349875327341,
       "price": 736.4500122070312,
       "quality_score": 3.0,
-      "weekly_rsi": 69.7696647412518,
+      "weekly_rsi": 69.7696647412711,
       "ext20": -0.0053013510625949944,
-      "ema21w": 652.9638486015895,
+      "ema21w": 652.9638486015893,
       "rs_days": 3,
       "stop": 597.8699890136719,
       "catalyst": "",
@@ -200,16 +200,16 @@
       "name": "EIMCO ELECON (INDIA) LTD",
       "sector": "Industrials",
       "rank": 18,
-      "composite": 2.5313521430569326,
+      "composite": 2.531352142652322,
       "r12m": 0.8566888708620637,
       "r6m": 0.6184136747576152,
       "r3m": 0.26455735461132845,
       "ann_vol": 0.4659637925509252,
       "price": 2905.699951171875,
       "quality_score": 2.0,
-      "weekly_rsi": 68.96986733265365,
+      "weekly_rsi": 68.9698673323955,
       "ext20": 0.03359345669848701,
-      "ema21w": 2419.00523660981,
+      "ema21w": 2419.005236609841,
       "rs_days": 0,
       "stop": 2187.990087890625,
       "catalyst": "Volume pivot 14 Oct 2026 (10% on 4.9x volume)",
@@ -236,7 +236,7 @@
       "name": "UNIMECH AEROSPACE N MFG L",
       "sector": "Industrials",
       "rank": 47,
-      "composite": 2.1794341626338882,
+      "composite": 2.179434162564415,
       "r12m": 1.1791954469254606,
       "r6m": 0.7447809554777729,
       "r3m": 0.1664238562141016,
@@ -279,9 +279,9 @@
       "ann_vol": 0.5572888546125456,
       "price": 353.6000061035156,
       "quality_score": 2.0,
-      "weekly_rsi": 56.118796580521696,
+      "weekly_rsi": 56.11879658127488,
       "ext20": -0.08939319207206664,
-      "ema21w": 333.5498075818388,
+      "ema21w": 333.5498075818765,
       "rs_days": 44,
       "stop": 337.2300109863281,
       "catalyst": "Volume pivot 12 Oct 2026 (13% on 7.9x volume)",
@@ -308,16 +308,16 @@
       "name": "INDEGENE LIMITED",
       "sector": "Healthcare",
       "rank": 42,
-      "composite": 2.2285441620796775,
+      "composite": 2.2285441609637076,
       "r12m": 0.33619160581201823,
       "r6m": 0.34531574023190537,
       "r3m": 0.18006349532740407,
       "ann_vol": 0.3008730828986018,
       "price": 706.1500244140625,
       "quality_score": 2.0,
-      "weekly_rsi": 73.76279877808983,
+      "weekly_rsi": 73.76279879550088,
       "ext20": 0.01708223513926499,
-      "ema21w": 624.592600151301,
+      "ema21w": 624.5926001500419,
       "rs_days": 1,
       "stop": 599.5800109863281,
       "catalyst": "Volume pivot 12 Nov 2026 (8% on 4.7x volume)",
@@ -351,9 +351,9 @@
       "ann_vol": 0.42156883863589717,
       "price": 105.30999755859375,
       "quality_score": 4.0,
-      "weekly_rsi": 61.94056852802283,
+      "weekly_rsi": 61.94056852766308,
       "ext20": -0.003043617899835316,
-      "ema21w": 94.37891770433114,
+      "ema21w": 94.3789177042444,
       "rs_days": 3,
       "stop": 93.08700027465821,
       "catalyst": "Volume pivot 09 Oct 2026 (11% on 15.2x volume) | Sunrise theme: specialty chemicals",
@@ -380,16 +380,16 @@
       "name": "AARTI DRUGS LTD.",
       "sector": "Healthcare",
       "rank": 4,
-      "composite": 2.8454393668592095,
+      "composite": 2.8454393657413934,
       "r12m": 0.40863650354985115,
       "r6m": 0.4485165319315705,
       "r3m": 0.236676217765043,
       "ann_vol": 0.34391659669958635,
       "price": 539.5,
       "quality_score": 3.0,
-      "weekly_rsi": 69.05272785620326,
+      "weekly_rsi": 69.05272786186143,
       "ext20": 0.03274342574299083,
-      "ema21w": 462.69304127103385,
+      "ema21w": 462.69304127117755,
       "rs_days": 8,
       "stop": 455.175,
       "catalyst": "Volume pivot 09 Nov 2026 (12% on 24.0x volume)",
@@ -416,7 +416,7 @@
       "name": "SAMBHV STEEL TUBES LTD",
       "sector": "Basic Materials",
       "rank": 41,
-      "composite": 2.2624358037909262,
+      "composite": 2.262435803352406,
       "r12m": 0.9377378489994403,
       "r6m": 0.6249446106350827,
       "r3m": 0.1585766410334699,
@@ -459,9 +459,9 @@
       "ann_vol": 0.496712924875366,
       "price": 1262.0999755859375,
       "quality_score": 4.0,
-      "weekly_rsi": 57.036504992099886,
+      "weekly_rsi": 57.0365049971576,
       "ext20": -0.035501004810543635,
-      "ema21w": 1184.5619451651992,
+      "ema21w": 1184.5619451553043,
       "rs_days": 30,
       "stop": 1216.5299560546875,
       "catalyst": "Volume pivot 29 Oct 2026 (11% on 8.2x volume)",
@@ -492,12 +492,12 @@
       "r12m": 0.23372394333860202,
       "r6m": 0.6198624292339547,
       "r3m": 0.4023408991712085,
-      "ann_vol": 0.46632322588900704,
+      "ann_vol": 0.46632319806555944,
       "price": 1036.4000244140625,
       "quality_score": 2.0,
-      "weekly_rsi": 68.47086077117427,
+      "weekly_rsi": 68.470860333871,
       "ext20": 0.0164621083707841,
-      "ema21w": 888.0814242393808,
+      "ema21w": 888.08142410984,
       "rs_days": 23,
       "stop": 908.6399780273438,
       "catalyst": "Volume pivot 30 Sep 2026 (20% on 15.0x volume)",
@@ -524,16 +524,16 @@
       "name": "KDDL LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 77,
-      "composite": 1.8601229709001221,
+      "composite": 1.860122970587634,
       "r12m": 0.8622579005847733,
       "r6m": 0.3422881106080007,
       "r3m": 0.01587525613262719,
       "ann_vol": 0.49780929666803975,
       "price": 4319.39990234375,
       "quality_score": 3.0,
-      "weekly_rsi": 62.81513414577615,
+      "weekly_rsi": 62.815134141900764,
       "ext20": -0.04191007852728146,
-      "ema21w": 4002.817989945285,
+      "ema21w": 4002.8179898920775,
       "rs_days": 25,
       "stop": 4224.86982421875,
       "catalyst": "Volume pivot 17 Nov 2026 (17% on 18.9x volume)",
@@ -560,7 +560,7 @@
       "name": "HONASA CONSUMER LIMITED",
       "sector": "Consumer Defensive",
       "rank": 108,
-      "composite": 1.5614013753004397,
+      "composite": 1.561401375510513,
       "r12m": 1.227518718745968,
       "r6m": 0.39183102303603823,
       "r3m": 0.18653327042268897,
@@ -596,16 +596,16 @@
       "name": "DHAMPUR BIO ORGANICS LTD",
       "sector": "Consumer Defensive",
       "rank": 9,
-      "composite": 2.7223271765617634,
+      "composite": 2.7223271762393773,
       "r12m": 1.065547075838996,
       "r6m": 0.43145426129045883,
       "r3m": 0.3684164964629182,
       "ann_vol": 0.5104891738641288,
       "price": 158.22999572753906,
       "quality_score": 2.0,
-      "weekly_rsi": 65.52429048520645,
+      "weekly_rsi": 65.52429048511902,
       "ext20": 0.003255814297731918,
-      "ema21w": 136.61667321126748,
+      "ema21w": 136.61667321126794,
       "rs_days": 16,
       "stop": 145.34100494384765,
       "catalyst": "Volume pivot 06 Oct 2026 (10% on 3.9x volume)",
@@ -632,16 +632,16 @@
       "name": "SHARDA MOTOR INDS LTD",
       "sector": "Consumer Cyclical",
       "rank": 34,
-      "composite": 2.3232113723636894,
+      "composite": 2.3232113708931053,
       "r12m": 0.22817055091724314,
       "r6m": 0.3547802079798523,
       "r3m": 0.15563101692605374,
       "ann_vol": 0.37478334122159984,
       "price": 1123.0999755859375,
       "quality_score": 3.0,
-      "weekly_rsi": 66.69135053295375,
+      "weekly_rsi": 66.69135053276513,
       "ext20": -0.0008207435097362659,
-      "ema21w": 969.4838774811049,
+      "ema21w": 969.4838774811387,
       "rs_days": 7,
       "stop": 1029.6899780273438,
       "catalyst": "Volume pivot 01 Dec 2026 (8% on 3.4x volume)",
@@ -668,16 +668,16 @@
       "name": "HMA AGRO INDUSTRIES LTD",
       "sector": "Consumer Defensive",
       "rank": 46,
-      "composite": 2.202033633490747,
+      "composite": 2.2020336330625563,
       "r12m": 0.3175257611680997,
       "r6m": 0.7293640063440634,
       "r3m": 0.6238881474563838,
       "ann_vol": 0.5377845843357557,
       "price": 38.34000015258789,
       "quality_score": 3.0,
-      "weekly_rsi": 67.95995507232429,
+      "weekly_rsi": 67.95995507160126,
       "ext20": -0.04378297327342462,
-      "ema21w": 30.68945499427176,
+      "ema21w": 30.68945499426421,
       "rs_days": 20,
       "stop": 33.80400123596191,
       "catalyst": "Volume pivot 23 Nov 2026 (18% on 15.4x volume)",
@@ -704,16 +704,16 @@
       "name": "SHAILY ENG PLASTICS LTD",
       "sector": "Basic Materials",
       "rank": 71,
-      "composite": 1.9413651040283657,
+      "composite": 1.9413651031321337,
       "r12m": 0.6256176391165422,
       "r6m": 0.37637157807476496,
       "r3m": 0.2047026000710448,
       "ann_vol": 0.5101440698854943,
       "price": 3868.300048828125,
       "quality_score": 3.0,
-      "weekly_rsi": 73.0471826769014,
+      "weekly_rsi": 73.0471827961636,
       "ext20": 0.08749464722502687,
-      "ema21w": 3256.3055591257257,
+      "ema21w": 3256.3055591048055,
       "rs_days": 0,
       "stop": 3468.779956054688,
       "catalyst": "Volume pivot 26 Nov 2026 (16% on 13.5x volume) | Sunrise theme: specialty chemicals",
@@ -736,208 +736,7 @@
     }
   ],
   "sells": [],
-  "new_signals": [
-    {
-      "symbol": "ENGINERSIN",
-      "sector": "Industrials",
-      "rank": 40,
-      "composite": 2.27218338265144,
-      "r12m": 0.7528353198214466,
-      "weekly_rsi": 65.72101226678996,
-      "ext20": 0.07814227202359358,
-      "rs_days": 0,
-      "eps_growth": 1.349,
-      "sales_growth": -0.105,
-      "eps_qoq": 0.2452597827724936,
-      "sales_qoq": 0.0053127296935922,
-      "quarter": "Sep 2026",
-      "catalyst": "Volume pivot 02 Nov 2026 (15% on 5.5x volume) | Sunrise theme: engineering & construction",
-      "rs_rating": 88,
-      "r6m": 0.33265857575158453,
-      "r3m": 0.10412204615945186,
-      "market_cap_cr": 18418.1293056
-    },
-    {
-      "symbol": "CARRARO",
-      "sector": "Consumer Cyclical",
-      "rank": 44,
-      "composite": 2.2202093925476367,
-      "r12m": 0.22435685098995228,
-      "weekly_rsi": 66.0538713428177,
-      "ext20": 0.07223058118479764,
-      "rs_days": 12,
-      "eps_growth": 0.106,
-      "sales_growth": 0.188,
-      "eps_qoq": 0.11700229416263075,
-      "sales_qoq": 0.2786524981548868,
-      "quarter": "Sep 2026",
-      "catalyst": "Volume pivot 07 Dec 2026 (13% on 18.1x volume)",
-      "rs_rating": 81,
-      "r6m": 0.13323148197296875,
-      "r3m": 0.15362426245514538,
-      "market_cap_cr": 3516.5515776
-    },
-    {
-      "symbol": "FAZE3Q",
-      "sector": "Consumer Cyclical",
-      "rank": 50,
-      "composite": 2.1710737218276295,
-      "r12m": 0.5118953517900044,
-      "weekly_rsi": 67.05915992827649,
-      "ext20": 0.09466141180037146,
-      "rs_days": 2,
-      "eps_growth": null,
-      "sales_growth": 0.278,
-      "eps_qoq": 0.603734439834025,
-      "sales_qoq": 0.15340686167662065,
-      "quarter": "Sep 2026",
-      "catalyst": "Volume pivot 04 Nov 2026 (20% on 24.0x volume)",
-      "rs_rating": 91,
-      "r6m": 0.08294304417068399,
-      "r3m": 0.5305331146907815,
-      "market_cap_cr": 1655.2768512
-    },
-    {
-      "symbol": "BLSE",
-      "sector": "Industrials",
-      "rank": 69,
-      "composite": 1.9602667659938617,
-      "r12m": 0.7660475966943523,
-      "weekly_rsi": 69.916880227677,
-      "ext20": 0.10605845057177987,
-      "rs_days": 3,
-      "eps_growth": 0.129,
-      "sales_growth": 0.573,
-      "eps_qoq": 0.13435508643508376,
-      "sales_qoq": 0.39578014892237956,
-      "quarter": "Sep 2026",
-      "catalyst": "Volume pivot 18 Dec 2026 (7% on 17.9x volume)",
-      "rs_rating": 94,
-      "r6m": 0.6207637417795031,
-      "r3m": 0.12997355111781683,
-      "market_cap_cr": 3381.1787776
-    },
-    {
-      "symbol": "JUBLPHARMA",
-      "sector": "Healthcare",
-      "rank": 87,
-      "composite": 1.782838466102326,
-      "r12m": 0.12744908987305625,
-      "weekly_rsi": 68.78175404143958,
-      "ext20": 0.10165431416488002,
-      "rs_days": 0,
-      "eps_growth": -0.741,
-      "sales_growth": 0.205,
-      "eps_qoq": -0.44778761061946903,
-      "sales_qoq": 0.05867049430339999,
-      "quarter": "Sep 2026",
-      "catalyst": "Volume pivot 10 Dec 2026 (8% on 5.5x volume)",
-      "rs_rating": 78,
-      "r6m": 0.2124018353375252,
-      "r3m": 0.10902644195268185,
-      "market_cap_cr": 18635.9758848
-    },
-    {
-      "symbol": "ONEPOINT",
-      "sector": "Industrials",
-      "rank": 107,
-      "composite": 1.561714531843214,
-      "r12m": 0.8138379602335306,
-      "weekly_rsi": 72.10000075975606,
-      "ext20": 0.09157623925291758,
-      "rs_days": 1,
-      "eps_growth": 0.892,
-      "sales_growth": 1.469,
-      "eps_qoq": null,
-      "sales_qoq": null,
-      "quarter": null,
-      "catalyst": "",
-      "rs_rating": 96,
-      "r6m": 0.6356428951592727,
-      "r3m": 0.387224038089647,
-      "market_cap_cr": 2412.2038272
-    },
-    {
-      "symbol": "TCPLPACK",
-      "sector": "Consumer Cyclical",
-      "rank": 116,
-      "composite": 1.486142891287586,
-      "r12m": 0.608163474075794,
-      "weekly_rsi": 65.44775949693306,
-      "ext20": 0.10437039247380886,
-      "rs_days": 0,
-      "eps_growth": 0.577,
-      "sales_growth": 0.218,
-      "eps_qoq": null,
-      "sales_qoq": null,
-      "quarter": null,
-      "catalyst": "",
-      "rs_rating": 93,
-      "r6m": 0.6715985452051172,
-      "r3m": 0.2080689238930178,
-      "market_cap_cr": 4010.5816064
-    },
-    {
-      "symbol": "CYIENT",
-      "sector": "Industrials",
-      "rank": 144,
-      "composite": 1.3070333596243777,
-      "r12m": 0.30779415970543944,
-      "weekly_rsi": 78.70080374781205,
-      "ext20": 0.06001499012391576,
-      "rs_days": 1,
-      "eps_growth": -0.001,
-      "sales_growth": 0.255,
-      "eps_qoq": null,
-      "sales_qoq": null,
-      "quarter": null,
-      "catalyst": "Volume pivot 23 Oct 2026 (8% on 13.4x volume)",
-      "rs_rating": 91,
-      "r6m": 0.6659948644689246,
-      "r3m": 0.3890283670519301,
-      "market_cap_cr": 15584.0151552
-    },
-    {
-      "symbol": "INOXINDIA",
-      "sector": "Industrials",
-      "rank": 155,
-      "composite": 1.2075909897474233,
-      "r12m": 1.376352715147203,
-      "weekly_rsi": 78.53160133510156,
-      "ext20": 0.1097641496824131,
-      "rs_days": 1,
-      "eps_growth": 0.094,
-      "sales_growth": 0.274,
-      "eps_qoq": null,
-      "sales_qoq": null,
-      "quarter": null,
-      "catalyst": "Volume pivot 17 Dec 2026 (13% on 12.9x volume)",
-      "rs_rating": 96,
-      "r6m": 0.35130512641272915,
-      "r3m": 0.23878471566379034,
-      "market_cap_cr": 24634.5875456
-    },
-    {
-      "symbol": "ASTRAMICRO",
-      "sector": "Technology",
-      "rank": 193,
-      "composite": 0.5879142088829419,
-      "r12m": 1.1249993660650293,
-      "weekly_rsi": 67.93630455517017,
-      "ext20": 0.0746765278316146,
-      "rs_days": 0,
-      "eps_growth": 1.12,
-      "sales_growth": 0.225,
-      "eps_qoq": null,
-      "sales_qoq": null,
-      "quarter": null,
-      "catalyst": "",
-      "rs_rating": 92,
-      "r6m": 0.1398896605372275,
-      "r3m": 0.1812621115032813,
-      "market_cap_cr": 17215.0521856
-    }
-  ],
+  "new_signals": [],
   "first_run": false,
   "alerts": [],
   "sectors": [
@@ -986,9 +785,9 @@
     {
       "sector": "Basic Materials",
       "rank": 7,
-      "breadth": 0.35658914728682173,
-      "median_r6m": -0.1077239143594989,
-      "members": 129
+      "breadth": 0.359375,
+      "median_r6m": -0.10000282743583033,
+      "members": 128
     },
     {
       "sector": "Industrials",
@@ -1024,7 +823,7 @@
       "symbol": "BBL",
       "sector": "Industrials",
       "rank": 1,
-      "composite": 3.1058697416332937,
+      "composite": 3.1058697397766704,
       "buyable": false,
       "blocked": "weekly RSI outside 65-80, extended from the 20-day",
       "catalyst": "Volume pivot 27 Oct 2026 (15% on 16.5x volume) | Sunrise theme: electrical equipment"
@@ -1033,7 +832,7 @@
       "symbol": "TINNARUBR",
       "sector": "Basic Materials",
       "rank": 2,
-      "composite": 3.0712160809707747,
+      "composite": 3.071216079211216,
       "buyable": false,
       "blocked": "weekly RSI outside 65-80, no fresh 50-day relative strength high",
       "catalyst": "Volume pivot 19 Nov 2026 (20% on 29.6x volume) | Sunrise theme: specialty chemicals"
@@ -1042,7 +841,7 @@
       "symbol": "ARIS",
       "sector": "Industrials",
       "rank": 5,
-      "composite": 2.8323126110510466,
+      "composite": 2.832312610549886,
       "buyable": true,
       "blocked": "",
       "catalyst": "Volume pivot 25 Nov 2026 (14% on 7.2x volume) | Sunrise theme: engineering & construction"
@@ -1051,7 +850,7 @@
       "symbol": "ROTO",
       "sector": "Industrials",
       "rank": 6,
-      "composite": 2.7671804476838195,
+      "composite": 2.767180445864625,
       "buyable": true,
       "blocked": "",
       "catalyst": "Volume pivot 12 Nov 2026 (14% on 28.1x volume)"
@@ -1060,7 +859,7 @@
       "symbol": "SIGACHI",
       "sector": "Healthcare",
       "rank": 7,
-      "composite": 2.764104506348242,
+      "composite": 2.7641045044147354,
       "buyable": false,
       "blocked": "weekly RSI outside 65-80, no fresh 50-day relative strength high",
       "catalyst": "Volume pivot 20 Nov 2026 (11% on 4.3x volume)"
@@ -1069,7 +868,7 @@
       "symbol": "CENTUM",
       "sector": "Technology",
       "rank": 8,
-      "composite": 2.7260848208873387,
+      "composite": 2.7260848209538135,
       "buyable": false,
       "blocked": "extended from the 20-day",
       "catalyst": "Volume pivot 08 Dec 2026 (13% on 15.6x volume) | Sunrise theme: electronic components"
@@ -1078,7 +877,7 @@
       "symbol": "DHANBANK",
       "sector": "Financial Services",
       "rank": 10,
-      "composite": 2.7212195350948827,
+      "composite": 2.721219534311559,
       "buyable": false,
       "blocked": "weekly RSI outside 65-80",
       "catalyst": "Volume pivot 13 Nov 2026 (15% on 26.2x volume)"
@@ -1087,7 +886,7 @@
       "symbol": "YASHO",
       "sector": "Basic Materials",
       "rank": 11,
-      "composite": 2.717455701480281,
+      "composite": 2.7174557013566867,
       "buyable": false,
       "blocked": "weekly RSI outside 65-80, no fresh 50-day relative strength high",
       "catalyst": "Volume pivot 26 Oct 2026 (13% on 3.7x volume) | Sunrise theme: specialty chemicals"
@@ -1096,7 +895,7 @@
       "symbol": "MARINE",
       "sector": "Industrials",
       "rank": 12,
-      "composite": 2.700706657398824,
+      "composite": 2.7007066572167995,
       "buyable": false,
       "blocked": "weekly RSI outside 65-80, no fresh 50-day relative strength high",
       "catalyst": "Volume pivot 05 Oct 2026 (7% on 3.2x volume) | Sunrise theme: electrical equipment"
@@ -1105,7 +904,7 @@
       "symbol": "INDIGOPNTS",
       "sector": "Basic Materials",
       "rank": 13,
-      "composite": 2.684854896613138,
+      "composite": 2.6848548941301855,
       "buyable": false,
       "blocked": "weekly RSI outside 65-80, no fresh 50-day relative strength high",
       "catalyst": "Volume pivot 04 Dec 2026 (8% on 25.8x volume) | Sunrise theme: specialty chemicals"
@@ -1117,14 +916,14 @@
       "name": "BHARAT BIJLEE LTD",
       "sector": "Industrials",
       "rank": 1,
-      "composite": 3.1058697416332937,
+      "composite": 3.1058697397766704,
       "r12m": 0.03662631100605407,
       "r6m": -0.001764580297061058,
       "r3m": 0.2617094154391062,
       "ann_vol": 0.4253894096733441,
       "price": 2815.0,
       "market_cap_cr": 2792.8879104,
-      "weekly_rsi": 60.096171339927956,
+      "weekly_rsi": 60.09617133329446,
       "ext20": 0.12703461557585927,
       "ext50": 0.12822305114067967,
       "rs_days": 0,
@@ -1152,7 +951,7 @@
       "name": "TINNA RUBBER AND INFR LTD",
       "sector": "Basic Materials",
       "rank": 2,
-      "composite": 3.0712160809707747,
+      "composite": 3.071216079211216,
       "r12m": 0.2122657741236773,
       "r6m": -0.01520358663215804,
       "r3m": -0.06329113924050633,
@@ -1187,14 +986,14 @@
       "name": "KOPRAN LTD",
       "sector": "Healthcare",
       "rank": 3,
-      "composite": 2.9720928395428237,
+      "composite": 2.972092839543569,
       "r12m": 1.1814461570268389,
       "r6m": 0.44386604599301727,
       "r3m": -0.004903104892019283,
       "ann_vol": 0.5484082146119531,
       "price": 278.04998779296875,
       "market_cap_cr": 1383.4836992,
-      "weekly_rsi": 57.75243244719666,
+      "weekly_rsi": 57.752432449611334,
       "ext20": -0.04148953256026722,
       "ext50": 0.013566177727448725,
       "rs_days": 6,
@@ -1222,14 +1021,14 @@
       "name": "AARTI DRUGS LTD.",
       "sector": "Healthcare",
       "rank": 4,
-      "composite": 2.8454393668592095,
+      "composite": 2.8454393657413934,
       "r12m": 0.40863650354985115,
       "r6m": 0.4485165319315705,
       "r3m": 0.236676217765043,
       "ann_vol": 0.34391659669958635,
       "price": 539.5,
       "market_cap_cr": 4876.5558784,
-      "weekly_rsi": 69.05272785620326,
+      "weekly_rsi": 69.05272786186143,
       "ext20": 0.03274342574299083,
       "ext50": 0.12685764845662884,
       "rs_days": 8,
@@ -1257,7 +1056,7 @@
       "name": "ARISINFRA SOLUTIONS LTD",
       "sector": "Industrials",
       "rank": 5,
-      "composite": 2.8323126110510466,
+      "composite": 2.832312610549886,
       "r12m": 0.6895518881486127,
       "r6m": 0.760448197999116,
       "r3m": 0.45372941066802963,
@@ -1292,14 +1091,14 @@
       "name": "ROTO PUMPS LIMITED",
       "sector": "Industrials",
       "rank": 6,
-      "composite": 2.7671804476838195,
+      "composite": 2.767180445864625,
       "r12m": 0.11845838067342807,
       "r6m": 0.03450063475335097,
       "r3m": 0.244891414671363,
       "ann_vol": 0.48096805506069623,
       "price": 78.58999633789062,
       "market_cap_cr": 1511.8560256,
-      "weekly_rsi": 66.19504948111674,
+      "weekly_rsi": 66.1950494814861,
       "ext20": 0.04643649116075932,
       "ext50": 0.14399249200412023,
       "rs_days": 8,
@@ -1327,14 +1126,14 @@
       "name": "SIGACHI INDUSTRIES LTD",
       "sector": "Healthcare",
       "rank": 7,
-      "composite": 2.764104506348242,
+      "composite": 2.7641045044147354,
       "r12m": -0.16118618488289072,
       "r6m": 0.12924903384872954,
       "r3m": -0.08838546408031656,
       "ann_vol": 0.5513243202850794,
       "price": 28.56999969482422,
       "market_cap_cr": 1114.9448192,
-      "weekly_rsi": 50.86452488945845,
+      "weekly_rsi": 50.86452488946118,
       "ext20": -0.030572437612359726,
       "ext50": 0.008421737861265655,
       "rs_days": 69,
@@ -1362,14 +1161,14 @@
       "name": "CENTUM ELECTRONICS LTD",
       "sector": "Technology",
       "rank": 8,
-      "composite": 2.7260848208873387,
+      "composite": 2.7260848209538135,
       "r12m": 1.358794819148832,
       "r6m": 0.4737840754092497,
       "r3m": 0.1071879559519957,
       "ann_vol": 0.5315992885695769,
       "price": 5343.39990234375,
       "market_cap_cr": 7961.8932736,
-      "weekly_rsi": 69.8178635470464,
+      "weekly_rsi": 69.8178635322659,
       "ext20": 0.16043941543106333,
       "ext50": 0.23826423777488426,
       "rs_days": 1,
@@ -1397,14 +1196,14 @@
       "name": "DHAMPUR BIO ORGANICS LTD",
       "sector": "Consumer Defensive",
       "rank": 9,
-      "composite": 2.7223271765617634,
+      "composite": 2.7223271762393773,
       "r12m": 1.065547075838996,
       "r6m": 0.43145426129045883,
       "r3m": 0.3684164964629182,
       "ann_vol": 0.5104891738641288,
       "price": 158.22999572753906,
       "market_cap_cr": 1042.593792,
-      "weekly_rsi": 65.52429048520645,
+      "weekly_rsi": 65.52429048511902,
       "ext20": 0.003255814297731918,
       "ext50": 0.10082076518955096,
       "rs_days": 16,
@@ -1432,7 +1231,7 @@
       "name": "DHANLAXMI BANK LIMITED",
       "sector": "Financial Services",
       "rank": 10,
-      "composite": 2.7212195350948827,
+      "composite": 2.721219534311559,
       "r12m": 0.6154464546026486,
       "r6m": 0.1677813480712207,
       "r3m": 0.33822057784464277,
@@ -1467,7 +1266,7 @@
       "name": "YASHO INDUSTRIES LIMITED",
       "sector": "Basic Materials",
       "rank": 11,
-      "composite": 2.717455701480281,
+      "composite": 2.7174557013566867,
       "r12m": 1.4992315457209502,
       "r6m": 0.35266232355540383,
       "r3m": -0.09740154324529182,
@@ -1502,14 +1301,14 @@
       "name": "MARINE ELECTRICAL (I) LTD",
       "sector": "Industrials",
       "rank": 12,
-      "composite": 2.700706657398824,
+      "composite": 2.7007066572167995,
       "r12m": 1.1422471277249455,
       "r6m": 0.5801164970438424,
       "r3m": 0.020314759657222625,
       "ann_vol": 0.5567056626286958,
       "price": 434.45001220703125,
       "market_cap_cr": 6153.3560832,
-      "weekly_rsi": 59.72444025542264,
+      "weekly_rsi": 59.7244402552094,
       "ext20": -0.022527189078896503,
       "ext50": 0.010440507907165886,
       "rs_days": 53,
@@ -1537,14 +1336,14 @@
       "name": "INDIGO PAINTS LIMITED",
       "sector": "Basic Materials",
       "rank": 13,
-      "composite": 2.684854896613138,
+      "composite": 2.6848548941301855,
       "r12m": -0.0995159589493575,
       "r6m": 0.04977609847242204,
       "r3m": -0.057543838233278466,
       "ann_vol": 0.36046225788467645,
       "price": 1074.4000244140625,
       "market_cap_cr": 5162.5234432,
-      "weekly_rsi": 53.157833405707535,
+      "weekly_rsi": 53.157833405926205,
       "ext20": -0.0004418806230581662,
       "ext50": 0.05596706487640679,
       "rs_days": 74,
@@ -1572,14 +1371,14 @@
       "name": "AEROFLEX ENTERPRISES LTD",
       "sector": "Industrials",
       "rank": 14,
-      "composite": 2.6534725581946894,
+      "composite": 2.653472557091598,
       "r12m": 0.6563728057870672,
       "r6m": -0.01190585926804777,
       "r3m": 0.04466051245335345,
       "ann_vol": 0.5829740406061898,
       "price": 132.16000366210938,
       "market_cap_cr": 1495.8043136,
-      "weekly_rsi": 55.99339196278834,
+      "weekly_rsi": 55.993391958841656,
       "ext20": 0.01823676475532765,
       "ext50": 0.03461452851567204,
       "rs_days": 73,
@@ -1607,7 +1406,7 @@
       "name": "UNICHEM LABORATORIES LTD",
       "sector": "Healthcare",
       "rank": 15,
-      "composite": 2.637763375553017,
+      "composite": 2.6377633740801842,
       "r12m": 0.12839322675429643,
       "r6m": 0.1889056088572003,
       "r3m": -0.10075017231357208,
@@ -1642,14 +1441,14 @@
       "name": "ROSSELL TECHSYS LIMITED",
       "sector": "Industrials",
       "rank": 16,
-      "composite": 2.596228380563772,
+      "composite": 2.5962283810552704,
       "r12m": 1.6394822027671183,
       "r6m": 0.7982925783995678,
       "r3m": 0.15353839708162886,
       "ann_vol": 0.599968123675704,
       "price": 1672.4000244140625,
       "market_cap_cr": 6643.6149248,
-      "weekly_rsi": 71.81670260879082,
+      "weekly_rsi": 71.81670257116902,
       "ext20": 0.02620114860845124,
       "ext50": 0.0931662181794124,
       "rs_days": 2,
@@ -1677,7 +1476,7 @@
       "name": "SYNCOM FORMU (I) LTD",
       "sector": "Healthcare",
       "rank": 17,
-      "composite": 2.5539965327435565,
+      "composite": 2.5539965329603183,
       "r12m": 1.0798197815356145,
       "r6m": 1.1857502703413982,
       "r3m": 0.5152423462275246,
@@ -1712,14 +1511,14 @@
       "name": "EIMCO ELECON (INDIA) LTD",
       "sector": "Industrials",
       "rank": 18,
-      "composite": 2.5313521430569326,
+      "composite": 2.531352142652322,
       "r12m": 0.8566888708620637,
       "r6m": 0.6184136747576152,
       "r3m": 0.26455735461132845,
       "ann_vol": 0.4659637925509252,
       "price": 2905.699951171875,
       "market_cap_cr": 1583.2485888,
-      "weekly_rsi": 68.96986733265365,
+      "weekly_rsi": 68.9698673323955,
       "ext20": 0.03359345669848701,
       "ext50": 0.14100704511954132,
       "rs_days": 0,
@@ -1747,7 +1546,7 @@
       "name": "IVALUE INFOSOLUTIONS LTD",
       "sector": "Technology",
       "rank": 19,
-      "composite": 2.5213098988914924,
+      "composite": 2.5213098973500103,
       "r12m": 0.07804181085357431,
       "r6m": 0.1278091894762372,
       "r3m": 0.3133821415543159,
@@ -1782,7 +1581,7 @@
       "name": "IDEAFORGE TECHNO LTD",
       "sector": "Industrials",
       "rank": 20,
-      "composite": 2.5033267877590113,
+      "composite": 2.5033267874506273,
       "r12m": 1.1800434160181466,
       "r6m": 0.10648967703596046,
       "r3m": 0.2554653128940185,
@@ -1817,14 +1616,14 @@
       "name": "KRSNAA DIAGNOSTICS LTD",
       "sector": "Healthcare",
       "rank": 21,
-      "composite": 2.487103066085342,
+      "composite": 2.487103064453277,
       "r12m": -0.21156958871772236,
       "r6m": 0.05617845380500652,
       "r3m": 0.009999172829486591,
       "ann_vol": 0.3318452487381154,
       "price": 565.6500244140625,
       "market_cap_cr": 1806.0230656,
-      "weekly_rsi": 54.104725076956825,
+      "weekly_rsi": 54.10472507600031,
       "ext20": 0.07169758502074708,
       "ext50": 0.09670769524035538,
       "rs_days": 4,
@@ -1852,14 +1651,14 @@
       "name": "ARVIND SMARTSPACES LTD",
       "sector": "Real Estate",
       "rank": 22,
-      "composite": 2.446471590816787,
+      "composite": 2.446471588846059,
       "r12m": 0.08066783505024255,
       "r6m": 0.06716071985081307,
       "r3m": 0.01987230796258288,
       "ann_vol": 0.37490309392852,
       "price": 646.6500244140625,
       "market_cap_cr": 2967.6142592,
-      "weekly_rsi": 54.39570970864887,
+      "weekly_rsi": 54.395709713036744,
       "ext20": -0.02357812813657789,
       "ext50": 0.030948426186866218,
       "rs_days": 15,
@@ -1887,14 +1686,14 @@
       "name": "XPRO INDIA LIMITED",
       "sector": "Basic Materials",
       "rank": 23,
-      "composite": 2.4247615868060692,
+      "composite": 2.424761585586751,
       "r12m": 0.4013670890150767,
       "r6m": 0.011335556970221372,
       "r3m": 0.11189213274545362,
       "ann_vol": 0.5490267548115225,
       "price": 1360.4000244140625,
       "market_cap_cr": 3139.1649792,
-      "weekly_rsi": 59.41562678629859,
+      "weekly_rsi": 59.41562678629351,
       "ext20": 0.11007752824423611,
       "ext50": 0.19152098198940992,
       "rs_days": 0,
@@ -1922,14 +1721,14 @@
       "name": "PARAS DEF AND SPCE TECH L",
       "sector": "Industrials",
       "rank": 24,
-      "composite": 2.4058993545942307,
+      "composite": 2.4058993547130685,
       "r12m": 1.5102755131247108,
       "r6m": 0.2247931710784703,
       "r3m": 0.1417608280843039,
       "ann_vol": 0.5376074223579116,
       "price": 1577.0,
       "market_cap_cr": 13232.439296,
-      "weekly_rsi": 66.87912639025086,
+      "weekly_rsi": 66.87912640443602,
       "ext20": 0.05232602498107686,
       "ext50": 0.16323327299762336,
       "rs_days": 2,
@@ -1957,14 +1756,14 @@
       "name": "ARFIN INDIA LIMITED",
       "sector": "Basic Materials",
       "rank": 25,
-      "composite": 2.388237508256129,
+      "composite": 2.388237507527484,
       "r12m": 0.7986344091852817,
       "r6m": 0.2541965555416288,
       "r3m": 0.2776561596333478,
       "ann_vol": 0.4447121063263719,
       "price": 116.6500015258789,
       "market_cap_cr": 1968.991232,
-      "weekly_rsi": 63.76474745249604,
+      "weekly_rsi": 63.764747551942676,
       "ext20": 0.02458927643217179,
       "ext50": 0.14241784840888294,
       "rs_days": 3,
@@ -1992,14 +1791,14 @@
       "name": "BAJAJ HEALTHCARE LIMITED",
       "sector": "Healthcare",
       "rank": 26,
-      "composite": 2.386676215493469,
+      "composite": 2.3866762142620686,
       "r12m": 0.17795147467211136,
       "r6m": 0.5201942898625629,
       "r3m": 0.33356957704732104,
       "ann_vol": 0.48325728017860625,
       "price": 470.3500061035156,
       "market_cap_cr": 1607.1022592,
-      "weekly_rsi": 71.49798264419242,
+      "weekly_rsi": 71.49798271328632,
       "ext20": 0.1831811625483073,
       "ext50": 0.3364608015771644,
       "rs_days": 2,
@@ -2027,14 +1826,14 @@
       "name": "MM FORGINGS LTD",
       "sector": "Industrials",
       "rank": 27,
-      "composite": 2.384897917706767,
+      "composite": 2.3848979172564126,
       "r12m": 0.8724993344334284,
       "r6m": 0.535627053924459,
       "r3m": 0.12551852324817236,
       "ann_vol": 0.5011926644828273,
       "price": 691.7999877929688,
       "market_cap_cr": 3371.7454848,
-      "weekly_rsi": 61.80463288137624,
+      "weekly_rsi": 61.8046328711853,
       "ext20": -0.0011839253532159866,
       "ext50": 0.12382547088798179,
       "rs_days": 7,
@@ -2062,14 +1861,14 @@
       "name": "NELCAST LIMITED",
       "sector": "Industrials",
       "rank": 28,
-      "composite": 2.3795443305703943,
+      "composite": 2.379544330280792,
       "r12m": 0.922967094773745,
       "r6m": 0.4810258953701505,
       "r3m": 0.9242848583908683,
       "ann_vol": 0.5977755370015876,
       "price": 205.86000061035156,
       "market_cap_cr": 1872.598016,
-      "weekly_rsi": 72.10732937033727,
+      "weekly_rsi": 72.10732937078807,
       "ext20": 0.11242903640068946,
       "ext50": 0.29334879285892335,
       "rs_days": 2,
@@ -2097,14 +1896,14 @@
       "name": "JUBILANT INGREVIA LIMITED",
       "sector": "Basic Materials",
       "rank": 29,
-      "composite": 2.3753829757039284,
+      "composite": 2.3753829768233383,
       "r12m": -0.035011884560954165,
       "r6m": 0.05179646666944482,
       "r3m": 0.03346596738982943,
-      "ann_vol": 0.39200372559704466,
+      "ann_vol": 0.39200370832596443,
       "price": 662.4000244140625,
       "market_cap_cr": 8825.0130432,
-      "weekly_rsi": 55.14826758739745,
+      "weekly_rsi": 55.14826757681754,
       "ext20": 0.12783494448585397,
       "ext50": 0.12330972619902325,
       "rs_days": 9999,
@@ -2132,14 +1931,14 @@
       "name": "HARSHA ENGINEERS INT LTD",
       "sector": "Industrials",
       "rank": 30,
-      "composite": 2.359397652337459,
+      "composite": 2.3593976510181465,
       "r12m": 0.37610725136738554,
       "r6m": 0.19207046842342956,
       "r3m": 0.09752419331102002,
       "ann_vol": 0.3602906882083139,
       "price": 509.79998779296875,
       "market_cap_cr": 4472.9966592,
-      "weekly_rsi": 65.8832364085569,
+      "weekly_rsi": 65.88323640855236,
       "ext20": 0.15047191375237778,
       "ext50": 0.15694036809474543,
       "rs_days": 0,
@@ -2167,7 +1966,7 @@
       "name": "GALA PRECISION ENG LTD",
       "sector": "Industrials",
       "rank": 31,
-      "composite": 2.355982910347695,
+      "composite": 2.3559829099311225,
       "r12m": 0.9082232841582065,
       "r6m": 0.24509804978597272,
       "r3m": 0.21087442904707343,
@@ -2202,14 +2001,14 @@
       "name": "SPORTKING INDIA LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 32,
-      "composite": 2.3311995018499134,
+      "composite": 2.3311995023421104,
       "r12m": 1.5750956224030919,
       "r6m": 0.22411220600060267,
       "r3m": 0.07261200414441604,
       "ann_vol": 0.5274839631858468,
       "price": 226.60000610351562,
       "market_cap_cr": 3088.22016,
-      "weekly_rsi": 55.85887301675981,
+      "weekly_rsi": 55.858873016743786,
       "ext20": -0.09035253859034298,
       "ext50": 0.00312893894125299,
       "rs_days": 15,
@@ -2237,7 +2036,7 @@
       "name": "SOLARA ACTIVE PHA SCI LTD",
       "sector": "Healthcare",
       "rank": 33,
-      "composite": 2.3276590882183195,
+      "composite": 2.327659086746724,
       "r12m": 0.296472981362907,
       "r6m": 0.32954751117227077,
       "r3m": 0.052566051620762444,
@@ -2272,14 +2071,14 @@
       "name": "SHARDA MOTOR INDS LTD",
       "sector": "Consumer Cyclical",
       "rank": 34,
-      "composite": 2.3232113723636894,
+      "composite": 2.3232113708931053,
       "r12m": 0.22817055091724314,
       "r6m": 0.3547802079798523,
       "r3m": 0.15563101692605374,
       "ann_vol": 0.37478334122159984,
       "price": 1123.0999755859375,
       "market_cap_cr": 6431.3851904,
-      "weekly_rsi": 66.69135053295375,
+      "weekly_rsi": 66.69135053276513,
       "ext20": -0.0008207435097362659,
       "ext50": 0.14266002487021057,
       "rs_days": 7,
@@ -2307,14 +2106,14 @@
       "name": "ZEN TECHNOLOGIES LIMITED",
       "sector": "Industrials",
       "rank": 35,
-      "composite": 2.3144052314755115,
+      "composite": 2.3144052302886227,
       "r12m": 0.39112111036774566,
       "r6m": 0.029299700940681905,
       "r3m": 0.13364826494899584,
       "ann_vol": 0.3958355326870957,
       "price": 1895.800048828125,
       "market_cap_cr": 17521.1626496,
-      "weekly_rsi": 57.05775248106642,
+      "weekly_rsi": 57.05775246052107,
       "ext20": -0.010310326084565058,
       "ext50": 0.07149965467263275,
       "rs_days": 10,
@@ -2335,21 +2134,21 @@
       "obv_cross": false,
       "obv_month": null,
       "catalyst": "Volume pivot 02 Nov 2026 (8% on 12.1x volume) | Sunrise theme: aerospace",
-      "rs_rating": 79
+      "rs_rating": 78
     },
     {
       "symbol": "DALMIASUG",
       "name": "DALMIA BHARAT SUG IN LTD",
       "sector": "Consumer Defensive",
       "rank": 36,
-      "composite": 2.3121297011973145,
+      "composite": 2.3121297004815595,
       "r12m": 0.7054294872122566,
       "r6m": 0.5582358362620912,
       "r3m": 0.24843651206123551,
       "ann_vol": 0.5165128501763993,
       "price": 509.04998779296875,
       "market_cap_cr": 4240.00512,
-      "weekly_rsi": 58.72074299230875,
+      "weekly_rsi": 58.720742995775254,
       "ext20": -0.02922529710531696,
       "ext50": 0.05604143135831108,
       "rs_days": 7,
@@ -2377,14 +2176,14 @@
       "name": "TALBROS AUTO. COMP. LTD",
       "sector": "Consumer Cyclical",
       "rank": 37,
-      "composite": 2.3113399984869667,
+      "composite": 2.311339997672225,
       "r12m": 0.5459348513333322,
       "r6m": 0.11636393124865263,
       "r3m": -0.0779188592060227,
       "ann_vol": 0.4491725636361139,
       "price": 430.20001220703125,
       "market_cap_cr": 2766.6558976,
-      "weekly_rsi": 57.39073137255341,
+      "weekly_rsi": 57.3907313839599,
       "ext20": 0.03957617474285313,
       "ext50": 0.09465248877286903,
       "rs_days": 2,
@@ -2412,14 +2211,14 @@
       "name": "MENON BEARINGS LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 38,
-      "composite": 2.305809183722636,
+      "composite": 2.305809184393579,
       "r12m": 2.595533123143927,
       "r6m": 1.2141873514992807,
       "r3m": 0.23319502074688803,
       "ann_vol": 0.5610930974473858,
       "price": 371.5,
       "market_cap_cr": 2100.099072,
-      "weekly_rsi": 65.11633977675774,
+      "weekly_rsi": 65.11633977085887,
       "ext20": 0.029428068212774328,
       "ext50": 0.13776269863628432,
       "rs_days": 5,
@@ -2447,7 +2246,7 @@
       "name": "CYIENT DLM LIMITED",
       "sector": "Industrials",
       "rank": 39,
-      "composite": 2.293089100275878,
+      "composite": 2.2930891002595084,
       "r12m": 1.2145065688633325,
       "r6m": 0.9940043087944994,
       "r3m": -0.03352359916239622,
@@ -2482,14 +2281,14 @@
       "name": "ENGINEERS INDIA LTD",
       "sector": "Industrials",
       "rank": 40,
-      "composite": 2.27218338265144,
-      "r12m": 0.7528353198214466,
+      "composite": 2.272183411022474,
+      "r12m": 0.7528351793101813,
       "r6m": 0.33265857575158453,
-      "r3m": 0.10412204615945186,
-      "ann_vol": 0.4803777961156836,
+      "r3m": 0.10412193465478015,
+      "ann_vol": 0.48037778454684854,
       "price": 333.6499938964844,
       "market_cap_cr": 18418.1293056,
-      "weekly_rsi": 65.72101226678996,
+      "weekly_rsi": 65.7210140573132,
       "ext20": 0.07814227202359358,
       "ext50": 0.135066171019248,
       "rs_days": 0,
@@ -2517,7 +2316,7 @@
       "name": "SAMBHV STEEL TUBES LTD",
       "sector": "Basic Materials",
       "rank": 41,
-      "composite": 2.2624358037909262,
+      "composite": 2.262435803352406,
       "r12m": 0.9377378489994403,
       "r6m": 0.6249446106350827,
       "r3m": 0.1585766410334699,
@@ -2552,14 +2351,14 @@
       "name": "INDEGENE LIMITED",
       "sector": "Healthcare",
       "rank": 42,
-      "composite": 2.2285441620796775,
+      "composite": 2.2285441609637076,
       "r12m": 0.33619160581201823,
       "r6m": 0.34531574023190537,
       "r3m": 0.18006349532740407,
       "ann_vol": 0.3008730828986018,
       "price": 706.1500244140625,
       "market_cap_cr": 17154.768896,
-      "weekly_rsi": 73.76279877808983,
+      "weekly_rsi": 73.76279879550088,
       "ext20": 0.01708223513926499,
       "ext50": 0.08873128720250723,
       "rs_days": 1,
@@ -2587,14 +2386,14 @@
       "name": "KRISHNA DEF AND ALD IND L",
       "sector": "Industrials",
       "rank": 43,
-      "composite": 2.2270534335019057,
-      "r12m": 1.1490459054180397,
-      "r6m": 0.12273565415941423,
+      "composite": 2.227053423188236,
+      "r12m": 1.1490460937806772,
+      "r6m": 0.12273575698197203,
       "r3m": 0.44969649898024944,
-      "ann_vol": 0.5840014628692791,
+      "ann_vol": 0.584001530323289,
       "price": 1496.5,
       "market_cap_cr": 2361.7153024,
-      "weekly_rsi": 64.96089571710738,
+      "weekly_rsi": 64.96089619175146,
       "ext20": 0.018533012146626282,
       "ext50": 0.13829664150527354,
       "rs_days": 2,
@@ -2622,14 +2421,14 @@
       "name": "CARRARO INDIA LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 44,
-      "composite": 2.2202093925476367,
+      "composite": 2.2202093910982814,
       "r12m": 0.22435685098995228,
       "r6m": 0.13323148197296875,
       "r3m": 0.15362426245514538,
       "ann_vol": 0.4505365168845963,
       "price": 639.7999877929688,
       "market_cap_cr": 3516.5515776,
-      "weekly_rsi": 66.0538713428177,
+      "weekly_rsi": 66.05387136560768,
       "ext20": 0.07223058118479764,
       "ext50": 0.20579108908575927,
       "rs_days": 12,
@@ -2657,14 +2456,14 @@
       "name": "MACPOWER CNC MACHINES LTD",
       "sector": "Industrials",
       "rank": 45,
-      "composite": 2.216702978645217,
+      "composite": 2.2167029788425374,
       "r12m": 1.4030703372367936,
       "r6m": 1.063561875579338,
       "r3m": 0.17067249332362233,
       "ann_vol": 0.5593713684718254,
       "price": 2411.0,
       "market_cap_cr": 2384.6916096,
-      "weekly_rsi": 64.84171601741882,
+      "weekly_rsi": 64.84171602465138,
       "ext20": -0.02518507351759125,
       "ext50": 0.08240948241184998,
       "rs_days": 13,
@@ -2692,14 +2491,14 @@
       "name": "HMA AGRO INDUSTRIES LTD",
       "sector": "Consumer Defensive",
       "rank": 46,
-      "composite": 2.202033633490747,
+      "composite": 2.2020336330625563,
       "r12m": 0.3175257611680997,
       "r6m": 0.7293640063440634,
       "r3m": 0.6238881474563838,
       "ann_vol": 0.5377845843357557,
       "price": 38.34000015258789,
       "market_cap_cr": 1880.8911872,
-      "weekly_rsi": 67.95995507232429,
+      "weekly_rsi": 67.95995507160126,
       "ext20": -0.04378297327342462,
       "ext50": 0.17333104786004205,
       "rs_days": 20,
@@ -2727,7 +2526,7 @@
       "name": "UNIMECH AEROSPACE N MFG L",
       "sector": "Industrials",
       "rank": 47,
-      "composite": 2.1794341626338882,
+      "composite": 2.179434162564415,
       "r12m": 1.1791954469254606,
       "r6m": 0.7447809554777729,
       "r3m": 0.1664238562141016,
@@ -2762,14 +2561,14 @@
       "name": "VADILAL INDUSTRIES LTD",
       "sector": "Consumer Defensive",
       "rank": 48,
-      "composite": 2.1780540067605307,
+      "composite": 2.1780540058574624,
       "r12m": 0.5666277635603736,
       "r6m": 0.22540790879833694,
       "r3m": 0.041243993593166106,
       "ann_vol": 0.3934834681751915,
       "price": 7801.0,
       "market_cap_cr": 5552.5986304,
-      "weekly_rsi": 63.249629476480756,
+      "weekly_rsi": 63.24962947642825,
       "ext20": 0.05326758005663956,
       "ext50": 0.07964398459351774,
       "rs_days": 38,
@@ -2797,14 +2596,14 @@
       "name": "JUPITER LIFE LINE HOSP L",
       "sector": "Healthcare",
       "rank": 49,
-      "composite": 2.1723812430763925,
+      "composite": 2.1723812414867614,
       "r12m": 0.11412759453810573,
       "r6m": 0.13406004512658365,
       "r3m": 0.1350118651636345,
       "ann_vol": 0.34247752853735397,
       "price": 311.04998779296875,
       "market_cap_cr": 10118.4765952,
-      "weekly_rsi": 56.6429263842818,
+      "weekly_rsi": 56.64292638500266,
       "ext20": -0.01635719408770464,
       "ext50": 0.07575779668077942,
       "rs_days": 19,
@@ -2832,7 +2631,7 @@
       "name": "FAZE THREE LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 50,
-      "composite": 2.1710737218276295,
+      "composite": 2.1710737208380575,
       "r12m": 0.5118953517900044,
       "r6m": 0.08294304417068399,
       "r3m": 0.5305331146907815,
@@ -2867,7 +2666,7 @@
       "name": "ROLEX RINGS LIMITED",
       "sector": "Industrials",
       "rank": 51,
-      "composite": 2.168698140146496,
+      "composite": 2.1686981390702758,
       "r12m": 0.4696745648899032,
       "r6m": 0.2797538122207337,
       "r3m": 0.030885707116199423,
@@ -2902,14 +2701,14 @@
       "name": "HIKAL LIMITED",
       "sector": "Healthcare",
       "rank": 52,
-      "composite": 2.13334001816407,
+      "composite": 2.133340063802975,
       "r12m": -0.02678282997928516,
       "r6m": 0.08113226475844426,
       "r3m": 0.013810638966653688,
-      "ann_vol": 0.5115148354148357,
+      "ann_vol": 0.5115148856829951,
       "price": 235.63999938964844,
       "market_cap_cr": 2837.8902528,
-      "weekly_rsi": 55.31771303901421,
+      "weekly_rsi": 55.31771302811048,
       "ext20": 0.006354841981649706,
       "ext50": 0.05617957225491366,
       "rs_days": 9,
@@ -2930,14 +2729,14 @@
       "obv_cross": false,
       "obv_month": null,
       "catalyst": "",
-      "rs_rating": 71
+      "rs_rating": 70
     },
     {
       "symbol": "BOROLTD",
       "name": "BOROSIL LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 53,
-      "composite": 2.1141334613949194,
+      "composite": 2.114133459557827,
       "r12m": 0.05804835328268343,
       "r6m": 0.37080736972601125,
       "r3m": 0.1856074538186332,
@@ -2972,14 +2771,14 @@
       "name": "NRB BEARING LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 54,
-      "composite": 2.098538312903477,
+      "composite": 2.098538308502678,
       "r12m": 0.845281268958261,
       "r6m": 0.20094270060788966,
       "r3m": -0.046437449501880446,
-      "ann_vol": 0.4407733809408996,
+      "ann_vol": 0.4407733562132062,
       "price": 512.9500122070312,
       "market_cap_cr": 4909.6142848,
-      "weekly_rsi": 61.97172499614187,
+      "weekly_rsi": 61.97172529108989,
       "ext20": 0.02268369542748161,
       "ext50": 0.09038941741507167,
       "rs_days": 56,
@@ -3007,14 +2806,14 @@
       "name": "DATA PATTERNS INDIA LTD",
       "sector": "Industrials",
       "rank": 55,
-      "composite": 2.0962840988164904,
+      "composite": 2.096284098308276,
       "r12m": 1.122215442555678,
       "r6m": 0.13352332666481947,
       "r3m": 0.18162088753819527,
       "ann_vol": 0.5213408740917005,
       "price": 5225.60009765625,
       "market_cap_cr": 29503.5502592,
-      "weekly_rsi": 68.49154077598168,
+      "weekly_rsi": 68.49154076656382,
       "ext20": 0.10279858805272846,
       "ext50": 0.20932340118783133,
       "rs_days": 2,
@@ -3042,14 +2841,14 @@
       "name": "SASKEN TECHNOLOGIES LTD",
       "sector": "Technology",
       "rank": 56,
-      "composite": 2.094150785702348,
+      "composite": 2.094150785064438,
       "r12m": 0.8173117677151542,
       "r6m": -0.023488310350223585,
       "r3m": 0.22720511416483635,
       "ann_vol": 0.5863600747514803,
       "price": 2169.5,
       "market_cap_cr": 3396.5135872,
-      "weekly_rsi": 63.92493477305702,
+      "weekly_rsi": 63.92493480290549,
       "ext20": 0.03549906618433085,
       "ext50": 0.14846848834825788,
       "rs_days": 3,
@@ -3077,7 +2876,7 @@
       "name": "KNOWLEDGE MARINE & EN W L",
       "sector": "Industrials",
       "rank": 57,
-      "composite": 2.0625594630823283,
+      "composite": 2.062559462709774,
       "r12m": 1.1495670427709261,
       "r6m": 0.6440838481435129,
       "r3m": 0.2714409508904898,
@@ -3112,7 +2911,7 @@
       "name": "GOKALDAS EXPORTS LTD.",
       "sector": "Consumer Cyclical",
       "rank": 58,
-      "composite": 2.056823540599269,
+      "composite": 2.0568235386747107,
       "r12m": 0.1524326821762283,
       "r6m": 0.08739167830881445,
       "r3m": 0.3156635159549894,
@@ -3147,14 +2946,14 @@
       "name": "LINCOLN PHARMA LTD",
       "sector": "Healthcare",
       "rank": 59,
-      "composite": 2.054446578429394,
+      "composite": 2.0544465772114844,
       "r12m": 0.35068325094640196,
       "r6m": 0.09220118705377645,
       "r3m": 0.08955345685717941,
       "ann_vol": 0.43109851572785335,
       "price": 657.5999755859375,
       "market_cap_cr": 1163.8273024,
-      "weekly_rsi": 66.11422981482576,
+      "weekly_rsi": 66.11422981483716,
       "ext20": 0.21652742920896206,
       "ext50": 0.24324821720458245,
       "rs_days": 0,
@@ -3182,7 +2981,7 @@
       "name": "PIRAMAL PHARMA LIMITED",
       "sector": "Healthcare",
       "rank": 60,
-      "composite": 2.052920486539021,
+      "composite": 2.052920485753115,
       "r12m": 0.6153067380233952,
       "r6m": 0.57277886578106,
       "r3m": 0.2869411805338289,
@@ -3493,14 +3292,14 @@
       "name": "BAJAJ HEALTHCARE LIMITED",
       "sector": "Healthcare",
       "rank": 26,
-      "composite": 2.386676215493469,
+      "composite": 2.3866762142620686,
       "price": 470.3500061035156,
       "r12m": 0.17795147467211136,
       "r6m": 0.5201942898625629,
       "r3m": 0.33356957704732104,
       "ann_vol": 0.48325728017860625,
       "market_cap_cr": 1607.1022592,
-      "weekly_rsi": 71.49798264419242,
+      "weekly_rsi": 71.49798271328632,
       "ext20": 0.1831811625483073,
       "rs_days": 2,
       "quality_score": 3.0,
@@ -3521,14 +3320,14 @@
       "name": "ALEMBIC PHARMA LTD",
       "sector": "Healthcare",
       "rank": 62,
-      "composite": 2.0161872495292474,
+      "composite": 2.0161872488766424,
       "price": 1176.0,
       "r12m": 0.40891309601590287,
       "r6m": 0.528841598973683,
       "r3m": 0.3927048389370169,
       "ann_vol": 0.32360936108107863,
       "market_cap_cr": 22944.8138752,
-      "weekly_rsi": 78.40779415453076,
+      "weekly_rsi": 78.40779415880641,
       "ext20": 0.09015064656373317,
       "rs_days": 1,
       "quality_score": 3.0,
@@ -3549,14 +3348,14 @@
       "name": "GHCL LIMITED",
       "sector": "Basic Materials",
       "rank": 65,
-      "composite": 1.9983886182641635,
+      "composite": 1.9983886164283053,
       "price": 459.3500061035156,
       "r12m": -0.1748547579178027,
       "r6m": 0.05258939626033787,
       "r3m": 0.08337265590451803,
       "ann_vol": 0.2915697409204225,
       "market_cap_cr": 4153.249792,
-      "weekly_rsi": 56.868720087942044,
+      "weekly_rsi": 56.86872010114679,
       "ext20": 0.03348971270477441,
       "rs_days": 10,
       "quality_score": 3.0,
@@ -3577,14 +3376,14 @@
       "name": "JUBILANT PHARMOVA LTD",
       "sector": "Healthcare",
       "rank": 87,
-      "composite": 1.782838466102326,
+      "composite": 1.7828384643751622,
       "price": 1173.3499755859375,
       "r12m": 0.12744908987305625,
       "r6m": 0.2124018353375252,
       "r3m": 0.10902644195268185,
       "ann_vol": 0.3018825930839846,
       "market_cap_cr": 18635.9758848,
-      "weekly_rsi": 68.78175404143958,
+      "weekly_rsi": 68.78175404135241,
       "ext20": 0.10165431416488002,
       "rs_days": 0,
       "quality_score": 2.0,
@@ -3605,14 +3404,14 @@
       "name": "ARCHEAN CHEMICAL IND LTD",
       "sector": "Basic Materials",
       "rank": 92,
-      "composite": 1.7352727524122291,
+      "composite": 1.7352727506737269,
       "price": 559.8499755859375,
       "r12m": 0.10727366973227936,
       "r6m": 0.0567194950648271,
       "r3m": 0.1796248807123444,
       "ann_vol": 0.3755634842733783,
       "market_cap_cr": 6978.8327936,
-      "weekly_rsi": 59.40580361765284,
+      "weekly_rsi": 59.40580361759629,
       "ext20": 0.07924967785685233,
       "rs_days": 4,
       "quality_score": 2.0,
@@ -3633,14 +3432,14 @@
       "name": "PDS LIMITED",
       "sector": "Industrials",
       "rank": 95,
-      "composite": 1.7145442436174014,
+      "composite": 1.714544164750404,
       "price": 443.6000061035156,
-      "r12m": 0.27422233777818605,
+      "r12m": 0.2742224494771097,
       "r6m": 0.2549511867955574,
       "r3m": 0.2341074300035828,
-      "ann_vol": 0.42905296701156,
+      "ann_vol": 0.4290531030132248,
       "market_cap_cr": 6370.6775552,
-      "weekly_rsi": 67.11615771064183,
+      "weekly_rsi": 67.11615747257143,
       "ext20": -0.036128856507236295,
       "rs_days": 13,
       "quality_score": 3.0,
@@ -3661,14 +3460,14 @@
       "name": "TRIDENT LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 102,
-      "composite": 1.6352684418707155,
+      "composite": 1.635268440093143,
       "price": 24.459999084472656,
       "r12m": -0.07528676810660151,
       "r6m": -0.08663187239310921,
       "r3m": 0.04440644768534452,
       "ann_vol": 0.3384144156766919,
       "market_cap_cr": 12458.7040768,
-      "weekly_rsi": 51.637556111610266,
+      "weekly_rsi": 51.63755611181189,
       "ext20": -0.024215140342761066,
       "rs_days": 10,
       "quality_score": 2.0,
@@ -3689,14 +3488,14 @@
       "name": "SANOFI INDIA LIMITED",
       "sector": "Healthcare",
       "rank": 106,
-      "composite": 1.6074316296507176,
+      "composite": 1.6074317532509965,
       "price": 3341.89990234375,
       "r12m": -0.1695798724208737,
       "r6m": 0.004985567360296761,
       "r3m": 0.11916755730733053,
-      "ann_vol": 0.2280830749729557,
+      "ann_vol": 0.22808303877601396,
       "market_cap_cr": 7585.1350016,
-      "weekly_rsi": 55.44848863703583,
+      "weekly_rsi": 55.44848871327771,
       "ext20": 0.010582371555658776,
       "rs_days": 34,
       "quality_score": 2.0,
@@ -3717,14 +3516,14 @@
       "name": "PRIVI SPECIALITY CHE LTD",
       "sector": "Basic Materials",
       "rank": 118,
-      "composite": 1.485043084605489,
+      "composite": 1.485043083166156,
       "price": 4116.5,
       "r12m": 0.3502637794512613,
       "r6m": 0.14566805491590928,
       "r3m": 0.1834206963078464,
       "ann_vol": 0.3211489150787071,
       "market_cap_cr": 16245.3962752,
-      "weekly_rsi": 71.9815669558534,
+      "weekly_rsi": 71.98156698277111,
       "ext20": 0.05676603995763596,
       "rs_days": 2,
       "quality_score": 4.0,
@@ -3745,14 +3544,14 @@
       "name": "BLS INTL SERVS LTD",
       "sector": "Industrials",
       "rank": 120,
-      "composite": 1.4766522056549571,
+      "composite": 1.4766522039268144,
       "price": 276.4700012207031,
       "r12m": -0.10526959828152394,
       "r6m": 0.06896697794730366,
       "r3m": 0.20167771730061568,
       "ann_vol": 0.45078720262013694,
       "market_cap_cr": 11418.4388608,
-      "weekly_rsi": 60.143598318991785,
+      "weekly_rsi": 60.14359832515974,
       "ext20": 0.11663543480096261,
       "rs_days": 3,
       "quality_score": 3.0,
@@ -3773,14 +3572,14 @@
       "name": "DODLA DAIRY LIMITED",
       "sector": "Consumer Defensive",
       "rank": 146,
-      "composite": 1.2812847988621403,
+      "composite": 1.28128479673771,
       "price": 1090.800048828125,
       "r12m": -0.10960341840518595,
       "r6m": -0.025316818821944365,
       "r3m": 0.04024420582177379,
       "ann_vol": 0.31520779054382575,
       "market_cap_cr": 6490.0657152,
-      "weekly_rsi": 55.52824933709432,
+      "weekly_rsi": 55.528249345565285,
       "ext20": 0.030495459566036498,
       "rs_days": 13,
       "quality_score": 2.0,
@@ -3801,7 +3600,7 @@
       "name": "STAR HEALTH & AL INS CO L",
       "sector": "Financial Services",
       "rank": 156,
-      "composite": 1.199986150751392,
+      "composite": 1.1999861494224058,
       "price": 639.75,
       "r12m": 0.38563998935553245,
       "r6m": 0.11396485042347848,
@@ -3829,7 +3628,7 @@
       "name": "ITC HOTELS LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 181,
-      "composite": 0.7947490656714247,
+      "composite": 0.7947490634395811,
       "price": 195.80999755859375,
       "r12m": 0.026690783803755114,
       "r6m": 0.09660618411657107,
@@ -3857,14 +3656,14 @@
       "name": "APOLLO TYRES LTD",
       "sector": "Consumer Cyclical",
       "rank": 184,
-      "composite": 0.7615014244114058,
+      "composite": 0.7615014223727042,
       "price": 440.5,
       "r12m": -0.10653876793585337,
       "r6m": 0.050306237060636416,
       "r3m": 0.08577763555799467,
       "ann_vol": 0.28699506912319783,
       "market_cap_cr": 27270.5814528,
-      "weekly_rsi": 55.07214121179747,
+      "weekly_rsi": 55.072141211761014,
       "ext20": 0.017144832760977113,
       "rs_days": 8,
       "quality_score": 2.0,
@@ -3885,14 +3684,14 @@
       "name": "FORCE MOTORS LIMITED",
       "sector": "Consumer Cyclical",
       "rank": 198,
-      "composite": 0.2576217637697046,
+      "composite": 0.2576217628191104,
       "price": 26525.0,
       "r12m": 0.5585904837015239,
       "r6m": 0.48216767021769336,
       "r3m": 0.5286422314430612,
       "ann_vol": 0.44907353761024793,
       "market_cap_cr": 34679.9210496,
-      "weekly_rsi": 78.23686531137471,
+      "weekly_rsi": 78.23686532163973,
       "ext20": 0.09520093479167446,
       "rs_days": 0,
       "quality_score": 2.0,
@@ -3918,12 +3717,12 @@
       "date": "2026-12-24",
       "price": 4835.89990234375,
       "detail": "Cleared every entry rule \u00b7 rank 116",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 4835.89990234375,
       "active": true,
       "ended": null,
       "since": 0.0,
-      "age": 1,
+      "age": 2,
       "rs_rating": 93
     },
     {
@@ -3934,12 +3733,12 @@
       "date": "2026-12-24",
       "price": 761.3499755859375,
       "detail": "Listed 16 Sep 2026 \u00b7 listing-day high Rs 671",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 761.3499755859375,
       "active": true,
       "ended": null,
       "since": 0.0,
-      "age": 1,
+      "age": 2,
       "rs_rating": 73
     },
     {
@@ -3950,12 +3749,12 @@
       "date": "2026-12-24",
       "price": 1173.3499755859375,
       "detail": "Cleared every entry rule \u00b7 rank 87",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1173.3499755859375,
       "active": true,
       "ended": null,
       "since": 0.0,
-      "age": 1,
+      "age": 2,
       "rs_rating": 78
     },
     {
@@ -3966,12 +3765,12 @@
       "date": "2026-12-24",
       "price": 2686.800048828125,
       "detail": "Cleared every entry rule \u00b7 rank 155",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 2686.800048828125,
       "active": true,
       "ended": null,
       "since": 0.0,
-      "age": 1,
+      "age": 2,
       "rs_rating": 96
     },
     {
@@ -3982,12 +3781,12 @@
       "date": "2026-12-24",
       "price": 670.4500122070312,
       "detail": "Cleared every entry rule \u00b7 rank 50",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 670.4500122070312,
       "active": true,
       "ended": null,
       "since": 0.0,
-      "age": 1,
+      "age": 2,
       "rs_rating": 91
     },
     {
@@ -3998,12 +3797,12 @@
       "date": "2026-12-24",
       "price": 333.6499938964844,
       "detail": "Cleared every entry rule \u00b7 rank 40",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 333.6499938964844,
       "active": true,
       "ended": null,
       "since": 0.0,
-      "age": 1,
+      "age": 2,
       "rs_rating": 88
     },
     {
@@ -4014,12 +3813,12 @@
       "date": "2026-12-24",
       "price": 639.7999877929688,
       "detail": "Cleared every entry rule \u00b7 rank 44",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 639.7999877929688,
       "active": true,
       "ended": null,
       "since": 0.0,
-      "age": 1,
+      "age": 2,
       "rs_rating": 81
     },
     {
@@ -4030,12 +3829,12 @@
       "date": "2026-12-24",
       "price": 182.17999267578125,
       "detail": "Cleared every entry rule \u00b7 rank 69",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 182.17999267578125,
       "active": true,
       "ended": null,
       "since": 0.0,
-      "age": 1,
+      "age": 2,
       "rs_rating": 94
     },
     {
@@ -4051,7 +3850,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": 0.03835612680210154,
-      "age": 2,
+      "age": 3,
       "rs_rating": 98
     },
     {
@@ -4067,7 +3866,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": -0.022564825533457622,
-      "age": 2,
+      "age": 3,
       "rs_rating": 53
     },
     {
@@ -4078,12 +3877,12 @@
       "date": "2026-12-23",
       "price": 23865.0,
       "detail": "Cleared every entry rule \u00b7 rank 173",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 23675.0,
       "active": true,
       "ended": null,
       "since": -0.007961449821914934,
-      "age": 2,
+      "age": 3,
       "rs_rating": 87
     },
     {
@@ -4099,7 +3898,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": 0.022920927062031415,
-      "age": 2,
+      "age": 3,
       "rs_rating": 95
     },
     {
@@ -4115,7 +3914,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.02186697410815719,
-      "age": 2,
+      "age": 3,
       "rs_rating": 98
     },
     {
@@ -4131,7 +3930,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": 0.0377649630711252,
-      "age": 2,
+      "age": 3,
       "rs_rating": 92
     },
     {
@@ -4147,7 +3946,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.014705955085673628,
-      "age": 2,
+      "age": 3,
       "rs_rating": 50
     },
     {
@@ -4158,12 +3957,12 @@
       "date": "2026-12-23",
       "price": 5217.60009765625,
       "detail": "Cleared every entry rule \u00b7 rank 56",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 5225.60009765625,
       "active": true,
       "ended": null,
       "since": 0.0015332719737555234,
-      "age": 2,
+      "age": 3,
       "rs_rating": 88
     },
     {
@@ -4179,7 +3978,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": -0.06099187595415434,
-      "age": 2,
+      "age": 3,
       "rs_rating": 82
     },
     {
@@ -4190,12 +3989,12 @@
       "date": "2026-12-23",
       "price": 1827.0999755859375,
       "detail": "Cleared every entry rule \u00b7 rank 211",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1892.5,
       "active": true,
       "ended": null,
       "since": 0.03579444216953109,
-      "age": 2,
+      "age": 3,
       "rs_rating": 92
     },
     {
@@ -4206,12 +4005,12 @@
       "date": "2026-12-23",
       "price": 207.42999267578125,
       "detail": "Cleared every entry rule \u00b7 rank 5",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 208.92999267578125,
       "active": true,
       "ended": null,
       "since": 0.0072313554112906075,
-      "age": 2,
+      "age": 3,
       "rs_rating": 96
     },
     {
@@ -4227,7 +4026,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": -0.05592421632606481,
-      "age": 2,
+      "age": 3,
       "rs_rating": 90
     },
     {
@@ -4238,12 +4037,12 @@
       "date": "2026-12-22",
       "price": 419.70001220703125,
       "detail": "Cleared every entry rule \u00b7 rank 104",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 424.75,
       "active": true,
       "ended": null,
       "since": 0.012032374663066836,
-      "age": 3,
+      "age": 4,
       "rs_rating": 87
     },
     {
@@ -4254,12 +4053,12 @@
       "date": "2026-12-22",
       "price": 3293.5,
       "detail": "Monthly OBV above its 21-month EMA, crossed Dec 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 3341.89990234375,
       "active": true,
       "ended": null,
       "since": 0.014695582919007188,
-      "age": 3,
+      "age": 4,
       "rs_rating": 59
     },
     {
@@ -4270,12 +4069,12 @@
       "date": "2026-12-22",
       "price": 91.69000244140625,
       "detail": "Cleared every entry rule \u00b7 rank 110",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 94.9000015258789,
       "active": true,
       "ended": null,
       "since": 0.03500925945033084,
-      "age": 3,
+      "age": 4,
       "rs_rating": 96
     },
     {
@@ -4291,7 +4090,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.053746443250079046,
-      "age": 3,
+      "age": 4,
       "rs_rating": 93
     },
     {
@@ -4307,7 +4106,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.02043183192634279,
-      "age": 3,
+      "age": 4,
       "rs_rating": 88
     },
     {
@@ -4318,12 +4117,12 @@
       "date": "2026-12-22",
       "price": 672.4500122070312,
       "detail": "Cleared every entry rule \u00b7 rank 102",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 681.8499755859375,
       "active": true,
       "ended": null,
       "since": 0.013978679765436874,
-      "age": 3,
+      "age": 4,
       "rs_rating": 99
     },
     {
@@ -4334,12 +4133,12 @@
       "date": "2026-12-22",
       "price": 923.8499755859375,
       "detail": "Cleared every entry rule \u00b7 rank 64",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 934.4500122070312,
       "active": true,
       "ended": null,
       "since": 0.011473764032272404,
-      "age": 3,
+      "age": 4,
       "rs_rating": 84
     },
     {
@@ -4350,12 +4149,12 @@
       "date": "2026-12-22",
       "price": 842.5,
       "detail": "Cleared every entry rule \u00b7 rank 132",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 878.7999877929688,
       "active": true,
       "ended": null,
       "since": 0.04308603892340512,
-      "age": 3,
+      "age": 4,
       "rs_rating": 98
     },
     {
@@ -4366,12 +4165,12 @@
       "date": "2026-12-22",
       "price": 1075.800048828125,
       "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1090.800048828125,
       "active": true,
       "ended": null,
       "since": 0.013943111469775005,
-      "age": 3,
+      "age": 4,
       "rs_rating": 56
     },
     {
@@ -4387,7 +4186,7 @@
       "active": false,
       "ended": "2026-12-24",
       "since": -0.041588257433195386,
-      "age": 7,
+      "age": 8,
       "rs_rating": 86
     },
     {
@@ -4398,12 +4197,12 @@
       "date": "2026-12-18",
       "price": 631.2999877929688,
       "detail": "Cleared every entry rule \u00b7 rank 127",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 631.7999877929688,
       "active": true,
       "ended": null,
       "since": 0.0007920164892574189,
-      "age": 7,
+      "age": 8,
       "rs_rating": 79
     },
     {
@@ -4419,7 +4218,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.020360857658302534,
-      "age": 7,
+      "age": 8,
       "rs_rating": 81
     },
     {
@@ -4430,12 +4229,12 @@
       "date": "2026-12-18",
       "price": 1545.5999755859375,
       "detail": "Cleared every entry rule \u00b7 rank 141",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1608.5,
       "active": true,
       "ended": null,
       "since": 0.0406961862109354,
-      "age": 7,
+      "age": 8,
       "rs_rating": 92
     },
     {
@@ -4446,12 +4245,12 @@
       "date": "2026-12-18",
       "price": 464.3500061035156,
       "detail": "Monthly OBV above its 21-month EMA, crossed Dec 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 459.3500061035156,
       "active": true,
       "ended": null,
       "since": -0.010767739709871771,
-      "age": 7,
+      "age": 8,
       "rs_rating": 62
     },
     {
@@ -4467,7 +4266,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.038325918696174854,
-      "age": 7,
+      "age": 8,
       "rs_rating": 85
     },
     {
@@ -4483,7 +4282,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.11161843409143213,
-      "age": 7,
+      "age": 8,
       "rs_rating": 56
     },
     {
@@ -4499,7 +4298,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.005559550126960078,
-      "age": 8,
+      "age": 9,
       "rs_rating": 71
     },
     {
@@ -4510,12 +4309,12 @@
       "date": "2026-12-17",
       "price": 617.2000122070312,
       "detail": "Cleared every entry rule \u00b7 rank 182",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 639.75,
       "active": true,
       "ended": null,
       "since": 0.03653594839107788,
-      "age": 8,
+      "age": 9,
       "rs_rating": 82
     },
     {
@@ -4531,7 +4330,7 @@
       "active": false,
       "ended": "2026-12-24",
       "since": -0.013056114916468298,
-      "age": 8,
+      "age": 9,
       "rs_rating": 89
     },
     {
@@ -4547,7 +4346,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.11778910804699527,
-      "age": 8,
+      "age": 9,
       "rs_rating": 47
     },
     {
@@ -4558,12 +4357,12 @@
       "date": "2026-12-17",
       "price": 49.34000015258789,
       "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 40",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 71.93000030517578,
       "active": true,
       "ended": null,
       "since": 0.4578435363341409,
-      "age": 8,
+      "age": 9,
       "rs_rating": 98
     },
     {
@@ -4574,12 +4373,12 @@
       "date": "2026-12-17",
       "price": 280.5,
       "detail": "Monthly OBV above its 21-month EMA, crossed Dec 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 276.4700012207031,
       "active": true,
       "ended": null,
       "since": -0.014367197074142135,
-      "age": 8,
+      "age": 9,
       "rs_rating": 71
     },
     {
@@ -4590,12 +4389,12 @@
       "date": "2026-12-17",
       "price": 2505.0,
       "detail": "Cleared every entry rule \u00b7 rank 230",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 2480.0,
       "active": true,
       "ended": null,
       "since": -0.009980039920159722,
-      "age": 8,
+      "age": 9,
       "rs_rating": 87
     },
     {
@@ -4606,12 +4405,12 @@
       "date": "2026-12-16",
       "price": 525.7000122070312,
       "detail": "Listed 23 Oct 2026 \u00b7 listing-day high Rs 410",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 653.7000122070312,
       "active": true,
       "ended": null,
       "since": 0.24348487165260146,
-      "age": 9,
+      "age": 10,
       "rs_rating": null
     },
     {
@@ -4627,7 +4426,7 @@
       "active": false,
       "ended": "2026-12-17",
       "since": -0.08299458579721564,
-      "age": 9,
+      "age": 10,
       "rs_rating": 36
     },
     {
@@ -4643,7 +4442,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.02377241827696408,
-      "age": 9,
+      "age": 10,
       "rs_rating": 54
     },
     {
@@ -4659,7 +4458,7 @@
       "active": false,
       "ended": "2026-12-17",
       "since": -0.09753332591772379,
-      "age": 9,
+      "age": 10,
       "rs_rating": 94
     },
     {
@@ -4675,7 +4474,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.01867763156275204,
-      "age": 9,
+      "age": 10,
       "rs_rating": 92
     },
     {
@@ -4691,7 +4490,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.1343764444457708,
-      "age": 10,
+      "age": 11,
       "rs_rating": 91
     },
     {
@@ -4702,12 +4501,12 @@
       "date": "2026-12-15",
       "price": 80.31999969482422,
       "detail": "Cleared every entry rule \u00b7 rank 21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 78.58999633789062,
       "active": true,
       "ended": null,
       "since": -0.021538886497842857,
-      "age": 10,
+      "age": 11,
       "rs_rating": 82
     },
     {
@@ -4723,7 +4522,7 @@
       "active": false,
       "ended": "2026-12-17",
       "since": 0.013050919982884102,
-      "age": 10,
+      "age": 11,
       "rs_rating": 87
     },
     {
@@ -4734,12 +4533,12 @@
       "date": "2026-12-15",
       "price": 798.9000244140625,
       "detail": "Cleared every entry rule \u00b7 rank 94",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 815.9000244140625,
       "active": true,
       "ended": null,
       "since": 0.021279258330813455,
-      "age": 10,
+      "age": 11,
       "rs_rating": 85
     },
     {
@@ -4755,8 +4554,8 @@
       "active": false,
       "ended": "2026-12-17",
       "since": -0.02511905384897173,
-      "age": 10,
-      "rs_rating": 77
+      "age": 11,
+      "rs_rating": 76
     },
     {
       "type": "IPO",
@@ -4766,12 +4565,12 @@
       "date": "2026-12-15",
       "price": 1558.4000244140625,
       "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 1,256",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1506.5,
       "active": true,
       "ended": null,
       "since": -0.03330340323472225,
-      "age": 10,
+      "age": 11,
       "rs_rating": 75
     },
     {
@@ -4782,12 +4581,12 @@
       "date": "2026-12-15",
       "price": 37.400001525878906,
       "detail": "Cleared every entry rule \u00b7 rank 50",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 38.34000015258789,
       "active": true,
       "ended": null,
       "since": 0.02513365209513574,
-      "age": 10,
+      "age": 11,
       "rs_rating": 94
     },
     {
@@ -4803,7 +4602,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": 0.11585974065832882,
-      "age": 10,
+      "age": 11,
       "rs_rating": 92
     },
     {
@@ -4814,12 +4613,12 @@
       "date": "2026-12-15",
       "price": 1415.9000244140625,
       "detail": "Cleared every entry rule \u00b7 rank 155",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1474.199951171875,
       "active": true,
       "ended": null,
       "since": 0.041175171800663435,
-      "age": 10,
+      "age": 11,
       "rs_rating": 91
     },
     {
@@ -4830,12 +4629,12 @@
       "date": "2026-12-15",
       "price": 890.9500122070312,
       "detail": "Cleared every entry rule \u00b7 rank 198",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 960.7999877929688,
       "active": true,
       "ended": null,
       "since": 0.0783994327727855,
-      "age": 10,
+      "age": 11,
       "rs_rating": 95
     },
     {
@@ -4851,7 +4650,7 @@
       "active": false,
       "ended": "2026-12-18",
       "since": 0.12788263847728332,
-      "age": 10,
+      "age": 11,
       "rs_rating": 87
     },
     {
@@ -4862,12 +4661,12 @@
       "date": "2026-12-15",
       "price": 581.9500122070312,
       "detail": "Cleared every entry rule \u00b7 rank 243",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 580.0999755859375,
       "active": true,
       "ended": null,
       "since": -0.003179030126793103,
-      "age": 10,
+      "age": 11,
       "rs_rating": 80
     },
     {
@@ -4883,7 +4682,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.09108810283593716,
-      "age": 10,
+      "age": 11,
       "rs_rating": 58
     },
     {
@@ -4899,7 +4698,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.04650971305981921,
-      "age": 13,
+      "age": 14,
       "rs_rating": 53
     },
     {
@@ -4910,12 +4709,12 @@
       "date": "2026-12-11",
       "price": 193.17999267578125,
       "detail": "Cleared every entry rule \u00b7 rank 164",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 200.6699981689453,
       "active": true,
       "ended": null,
       "since": 0.03877215952551949,
-      "age": 14,
+      "age": 15,
       "rs_rating": 89
     },
     {
@@ -4931,7 +4730,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": 0.09775520541460492,
-      "age": 14,
+      "age": 15,
       "rs_rating": 98
     },
     {
@@ -4947,7 +4746,7 @@
       "active": false,
       "ended": "2026-12-17",
       "since": -0.09400709872649415,
-      "age": 14,
+      "age": 15,
       "rs_rating": 82
     },
     {
@@ -4958,12 +4757,12 @@
       "date": "2026-12-11",
       "price": 1649.300048828125,
       "detail": "Cleared every entry rule \u00b7 rank 88",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1617.5999755859375,
       "active": true,
       "ended": null,
       "since": -0.019220319107315476,
-      "age": 14,
+      "age": 15,
       "rs_rating": 90
     },
     {
@@ -4979,7 +4778,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": 0.03525237934127712,
-      "age": 14,
+      "age": 15,
       "rs_rating": 95
     },
     {
@@ -4995,7 +4794,7 @@
       "active": false,
       "ended": "2026-12-12",
       "since": -0.03145464479663107,
-      "age": 14,
+      "age": 15,
       "rs_rating": 98
     },
     {
@@ -5011,7 +4810,7 @@
       "active": false,
       "ended": "2026-12-11",
       "since": -0.003661784287616543,
-      "age": 14,
+      "age": 15,
       "rs_rating": 93
     },
     {
@@ -5027,7 +4826,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.036094389650719205,
-      "age": 14,
+      "age": 15,
       "rs_rating": 55
     },
     {
@@ -5043,7 +4842,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.04280794987740877,
-      "age": 14,
+      "age": 15,
       "rs_rating": 69
     },
     {
@@ -5059,7 +4858,7 @@
       "active": false,
       "ended": "2026-12-17",
       "since": -0.11777903245675725,
-      "age": 14,
+      "age": 15,
       "rs_rating": 72
     },
     {
@@ -5075,7 +4874,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": -0.09943397392288145,
-      "age": 15,
+      "age": 16,
       "rs_rating": 72
     },
     {
@@ -5086,12 +4885,12 @@
       "date": "2026-12-10",
       "price": 27.889999389648438,
       "detail": "Monthly OBV above its 21-month EMA, crossed Dec 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 24.459999084472656,
       "active": true,
       "ended": null,
       "since": -0.12298316171526524,
-      "age": 15,
+      "age": 16,
       "rs_rating": 58
     },
     {
@@ -5107,7 +4906,7 @@
       "active": false,
       "ended": "2026-12-11",
       "since": 0.014992880199983905,
-      "age": 15,
+      "age": 16,
       "rs_rating": 82
     },
     {
@@ -5118,12 +4917,12 @@
       "date": "2026-12-10",
       "price": 3552.0,
       "detail": "Cleared every entry rule \u00b7 rank 92",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 3868.300048828125,
       "active": true,
       "ended": null,
       "since": 0.08904843717008015,
-      "age": 15,
+      "age": 16,
       "rs_rating": 89
     },
     {
@@ -5139,7 +4938,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": -0.10867342169623129,
-      "age": 15,
+      "age": 16,
       "rs_rating": 60
     },
     {
@@ -5150,12 +4949,12 @@
       "date": "2026-12-10",
       "price": 59.849998474121094,
       "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 48",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 66.72000122070312,
       "active": true,
       "ended": null,
       "since": 0.1147870162361424,
-      "age": 15,
+      "age": 16,
       "rs_rating": 86
     },
     {
@@ -5171,7 +4970,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.034212031987552405,
-      "age": 15,
+      "age": 16,
       "rs_rating": 83
     },
     {
@@ -5187,7 +4986,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": -0.038899695019241176,
-      "age": 15,
+      "age": 16,
       "rs_rating": 91
     },
     {
@@ -5203,7 +5002,7 @@
       "active": false,
       "ended": "2026-12-24",
       "since": -0.003158760373047853,
-      "age": 15,
+      "age": 16,
       "rs_rating": 61
     },
     {
@@ -5214,12 +5013,12 @@
       "date": "2026-12-10",
       "price": 724.0999755859375,
       "detail": "Cleared every entry rule \u00b7 rank 93",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 762.0,
       "active": true,
       "ended": null,
       "since": 0.05234087238215146,
-      "age": 15,
+      "age": 16,
       "rs_rating": 96
     },
     {
@@ -5230,12 +5029,12 @@
       "date": "2026-12-10",
       "price": 476.25,
       "detail": "Cleared every entry rule \u00b7 rank 157",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 465.04998779296875,
       "active": true,
       "ended": null,
       "since": -0.023517085999015697,
-      "age": 15,
+      "age": 16,
       "rs_rating": 88
     },
     {
@@ -5251,7 +5050,7 @@
       "active": false,
       "ended": "2026-12-17",
       "since": -0.046795851206094086,
-      "age": 15,
+      "age": 16,
       "rs_rating": 88
     },
     {
@@ -5262,12 +5061,12 @@
       "date": "2026-12-10",
       "price": 432.54998779296875,
       "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 440.5,
       "active": true,
       "ended": null,
       "since": 0.0183794068463512,
-      "age": 15,
+      "age": 16,
       "rs_rating": 63
     },
     {
@@ -5278,12 +5077,12 @@
       "date": "2026-12-10",
       "price": 1961.199951171875,
       "detail": "Cleared every entry rule \u00b7 rank 134",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 2084.800048828125,
       "active": true,
       "ended": null,
       "since": 0.0630226905637008,
-      "age": 15,
+      "age": 16,
       "rs_rating": 96
     },
     {
@@ -5294,12 +5093,12 @@
       "date": "2026-12-10",
       "price": 536.25,
       "detail": "Monthly OBV above its 21-month EMA, crossed Dec 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 559.8499755859375,
       "active": true,
       "ended": null,
       "since": 0.04400927848193481,
-      "age": 15,
+      "age": 16,
       "rs_rating": 73
     },
     {
@@ -5310,12 +5109,12 @@
       "date": "2026-12-09",
       "price": 600.25,
       "detail": "Cleared every entry rule \u00b7 rank 64",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 623.9000244140625,
       "active": true,
       "ended": null,
       "since": 0.039400290569033825,
-      "age": 16,
+      "age": 17,
       "rs_rating": 89
     },
     {
@@ -5326,12 +5125,12 @@
       "date": "2026-12-09",
       "price": 3894.5,
       "detail": "Cleared every entry rule \u00b7 rank 148",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 4116.5,
       "active": true,
       "ended": null,
       "since": 0.057003466427012484,
-      "age": 16,
+      "age": 17,
       "rs_rating": 81
     },
     {
@@ -5347,7 +5146,7 @@
       "active": false,
       "ended": "2026-12-18",
       "since": -0.0858870967741936,
-      "age": 16,
+      "age": 17,
       "rs_rating": 55
     },
     {
@@ -5358,12 +5157,12 @@
       "date": "2026-12-09",
       "price": 1183.5,
       "detail": "Cleared every entry rule \u00b7 rank 172",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1162.199951171875,
       "active": true,
       "ended": null,
       "since": -0.017997506403147456,
-      "age": 16,
+      "age": 17,
       "rs_rating": 84
     },
     {
@@ -5379,7 +5178,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": 0.16747359154929575,
-      "age": 16,
+      "age": 17,
       "rs_rating": 91
     },
     {
@@ -5395,7 +5194,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.029105430504561602,
-      "age": 16,
+      "age": 17,
       "rs_rating": 56
     },
     {
@@ -5406,12 +5205,12 @@
       "date": "2026-12-08",
       "price": 283.8999938964844,
       "detail": "Cleared every entry rule \u00b7 rank 158",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 266.8999938964844,
       "active": true,
       "ended": null,
       "since": -0.05988024080831278,
-      "age": 17,
+      "age": 18,
       "rs_rating": 96
     },
     {
@@ -5427,7 +5226,7 @@
       "active": false,
       "ended": "2026-12-12",
       "since": -0.014946416180130151,
-      "age": 17,
+      "age": 18,
       "rs_rating": 86
     },
     {
@@ -5443,7 +5242,7 @@
       "active": false,
       "ended": "2026-12-09",
       "since": -0.04619547139175484,
-      "age": 17,
+      "age": 18,
       "rs_rating": 84
     },
     {
@@ -5459,7 +5258,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": 0.2350274462177402,
-      "age": 17,
+      "age": 18,
       "rs_rating": null
     },
     {
@@ -5470,12 +5269,12 @@
       "date": "2026-12-08",
       "price": 96.12000274658203,
       "detail": "Listed 14 Aug 2026 \u00b7 listing-day high Rs 43",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 102.83000183105469,
       "active": true,
       "ended": null,
       "since": 0.06980856109797884,
-      "age": 17,
+      "age": 18,
       "rs_rating": 99
     },
     {
@@ -5486,12 +5285,12 @@
       "date": "2026-12-08",
       "price": 1105.300048828125,
       "detail": "Cleared every entry rule \u00b7 rank 41",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1123.0999755859375,
       "active": true,
       "ended": null,
       "since": 0.016104158121303502,
-      "age": 17,
+      "age": 18,
       "rs_rating": 82
     },
     {
@@ -5507,7 +5306,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": -0.09800439730572408,
-      "age": 17,
+      "age": 18,
       "rs_rating": 44
     },
     {
@@ -5523,7 +5322,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.010394795943906687,
-      "age": 17,
+      "age": 18,
       "rs_rating": 95
     },
     {
@@ -5539,7 +5338,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": -0.07819004524886874,
-      "age": 17,
+      "age": 18,
       "rs_rating": 86
     },
     {
@@ -5555,7 +5354,7 @@
       "active": false,
       "ended": "2026-12-09",
       "since": -0.10797341551814865,
-      "age": 17,
+      "age": 18,
       "rs_rating": 93
     },
     {
@@ -5571,7 +5370,7 @@
       "active": false,
       "ended": "2026-12-08",
       "since": -0.09870546510604716,
-      "age": 17,
+      "age": 18,
       "rs_rating": 40
     },
     {
@@ -5587,7 +5386,7 @@
       "active": false,
       "ended": "2026-12-09",
       "since": -0.7815662959401171,
-      "age": 17,
+      "age": 18,
       "rs_rating": null
     },
     {
@@ -5598,12 +5397,12 @@
       "date": "2026-12-08",
       "price": 1015.5499877929688,
       "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1173.3499755859375,
       "active": true,
       "ended": null,
       "since": 0.15538377203460518,
-      "age": 17,
+      "age": 18,
       "rs_rating": 78
     },
     {
@@ -5619,7 +5418,7 @@
       "active": false,
       "ended": "2026-12-18",
       "since": 0.16301623479180471,
-      "age": 17,
+      "age": 18,
       "rs_rating": 96
     },
     {
@@ -5635,7 +5434,7 @@
       "active": false,
       "ended": "2026-12-11",
       "since": -0.07590421717887574,
-      "age": 17,
+      "age": 18,
       "rs_rating": 76
     },
     {
@@ -5651,7 +5450,7 @@
       "active": true,
       "ended": null,
       "since": 0.07256344319779684,
-      "age": 17,
+      "age": 18,
       "rs_rating": null
     },
     {
@@ -5667,7 +5466,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.01919408665197808,
-      "age": 17,
+      "age": 18,
       "rs_rating": 58
     },
     {
@@ -5683,7 +5482,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": -0.039812442244410384,
-      "age": 17,
+      "age": 18,
       "rs_rating": 68
     },
     {
@@ -5694,12 +5493,12 @@
       "date": "2026-12-08",
       "price": 876.0999755859375,
       "detail": "Cleared every entry rule \u00b7 rank 201",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 848.0999755859375,
       "active": true,
       "ended": null,
       "since": -0.03195982282875143,
-      "age": 17,
+      "age": 18,
       "rs_rating": 91
     },
     {
@@ -5715,7 +5514,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.04052408265287244,
-      "age": 22,
+      "age": 23,
       "rs_rating": 87
     },
     {
@@ -5731,7 +5530,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": -0.08826023157561291,
-      "age": 22,
+      "age": 23,
       "rs_rating": 60
     },
     {
@@ -5742,12 +5541,12 @@
       "date": "2026-12-03",
       "price": 817.75,
       "detail": "Cleared every entry rule \u00b7 rank 175",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 878.4500122070312,
       "active": true,
       "ended": null,
       "since": 0.07422807973956735,
-      "age": 22,
+      "age": 23,
       "rs_rating": 91
     },
     {
@@ -5763,7 +5562,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.02190925097188212,
-      "age": 22,
+      "age": 23,
       "rs_rating": 53
     },
     {
@@ -5779,7 +5578,7 @@
       "active": false,
       "ended": "2026-12-08",
       "since": -0.04528007665853362,
-      "age": 22,
+      "age": 23,
       "rs_rating": 59
     },
     {
@@ -5795,7 +5594,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.046979215466487756,
-      "age": 22,
+      "age": 23,
       "rs_rating": 86
     },
     {
@@ -5811,7 +5610,7 @@
       "active": false,
       "ended": "2026-12-09",
       "since": 0.21404123883462733,
-      "age": 22,
+      "age": 23,
       "rs_rating": 92
     },
     {
@@ -5827,7 +5626,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.04152748484727642,
-      "age": 22,
+      "age": 23,
       "rs_rating": 90
     },
     {
@@ -5838,12 +5637,12 @@
       "date": "2026-12-03",
       "price": 156.9499969482422,
       "detail": "Cleared every entry rule \u00b7 rank 34",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 158.22999572753906,
       "active": true,
       "ended": null,
       "since": 0.008155455904334863,
-      "age": 22,
+      "age": 23,
       "rs_rating": 93
     },
     {
@@ -5859,7 +5658,7 @@
       "active": false,
       "ended": "2026-12-08",
       "since": -0.09701845635994988,
-      "age": 22,
+      "age": 23,
       "rs_rating": 47
     },
     {
@@ -5870,12 +5669,12 @@
       "date": "2026-12-03",
       "price": 293.70001220703125,
       "detail": "Listed 03 Nov 2026 \u00b7 listing-day high Rs 285",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 310.1000061035156,
       "active": true,
       "ended": null,
       "since": 0.0558392686920417,
-      "age": 22,
+      "age": 23,
       "rs_rating": null
     },
     {
@@ -5886,12 +5685,12 @@
       "date": "2026-12-03",
       "price": 2374.0,
       "detail": "Cleared every entry rule \u00b7 rank 124",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 2383.5,
       "active": true,
       "ended": null,
       "since": 0.00400168491996622,
-      "age": 22,
+      "age": 23,
       "rs_rating": 85
     },
     {
@@ -5907,7 +5706,7 @@
       "active": false,
       "ended": "2026-12-03",
       "since": -0.04657890405770848,
-      "age": 23,
+      "age": 24,
       "rs_rating": 75
     },
     {
@@ -5923,7 +5722,7 @@
       "active": false,
       "ended": "2026-12-11",
       "since": 0.0216687626938612,
-      "age": 23,
+      "age": 24,
       "rs_rating": 79
     },
     {
@@ -5939,7 +5738,7 @@
       "active": false,
       "ended": "2026-12-08",
       "since": -0.0948645764885766,
-      "age": 23,
+      "age": 24,
       "rs_rating": 61
     },
     {
@@ -5955,7 +5754,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.014296483388620329,
-      "age": 23,
+      "age": 24,
       "rs_rating": 77
     },
     {
@@ -5971,7 +5770,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.10114453240116128,
-      "age": 23,
+      "age": 24,
       "rs_rating": 54
     },
     {
@@ -5982,12 +5781,12 @@
       "date": "2026-12-02",
       "price": 354.1000061035156,
       "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 470.3500061035156,
       "active": true,
       "ended": null,
       "since": 0.32829708555841175,
-      "age": 23,
+      "age": 24,
       "rs_rating": 88
     },
     {
@@ -6003,7 +5802,7 @@
       "active": false,
       "ended": "2026-12-03",
       "since": -0.12988007989158046,
-      "age": 23,
+      "age": 24,
       "rs_rating": 65
     },
     {
@@ -6019,7 +5818,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.015036528863394905,
-      "age": 23,
+      "age": 24,
       "rs_rating": 83
     },
     {
@@ -6035,7 +5834,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": -0.05592932105790671,
-      "age": 24,
+      "age": 25,
       "rs_rating": 62
     },
     {
@@ -6046,12 +5845,12 @@
       "date": "2026-12-01",
       "price": 1848.9000244140625,
       "detail": "Cleared every entry rule \u00b7 rank 74",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 2001.699951171875,
       "active": true,
       "ended": null,
       "since": 0.08264369340696853,
-      "age": 24,
+      "age": 25,
       "rs_rating": 97
     },
     {
@@ -6067,7 +5866,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.06532081523957267,
-      "age": 24,
+      "age": 25,
       "rs_rating": 54
     },
     {
@@ -6083,7 +5882,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.1148160343804947,
-      "age": 24,
+      "age": 25,
       "rs_rating": 89
     },
     {
@@ -6099,7 +5898,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": -0.027339539334477858,
-      "age": 24,
+      "age": 25,
       "rs_rating": 73
     },
     {
@@ -6115,7 +5914,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.05468066491688539,
-      "age": 24,
+      "age": 25,
       "rs_rating": 98
     },
     {
@@ -6131,7 +5930,7 @@
       "active": false,
       "ended": "2026-12-08",
       "since": -0.10471282457189013,
-      "age": 24,
+      "age": 25,
       "rs_rating": 76
     },
     {
@@ -6142,12 +5941,12 @@
       "date": "2026-12-01",
       "price": 205.0,
       "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 195.80999755859375,
       "active": true,
       "ended": null,
       "since": -0.044829280201981736,
-      "age": 24,
+      "age": 25,
       "rs_rating": 77
     },
     {
@@ -6163,7 +5962,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.15255240656596336,
-      "age": 24,
+      "age": 25,
       "rs_rating": 99
     },
     {
@@ -6179,7 +5978,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": 0.22094361334867663,
-      "age": 24,
+      "age": 25,
       "rs_rating": 91
     },
     {
@@ -6190,12 +5989,12 @@
       "date": "2026-12-01",
       "price": 2647.5,
       "detail": "Cleared every entry rule \u00b7 rank 50",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 2905.699951171875,
       "active": true,
       "ended": null,
       "since": 0.09752594945113313,
-      "age": 24,
+      "age": 25,
       "rs_rating": 94
     },
     {
@@ -6211,7 +6010,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": 0.011722766847192645,
-      "age": 24,
+      "age": 25,
       "rs_rating": 88
     },
     {
@@ -6227,7 +6026,7 @@
       "active": false,
       "ended": "2026-12-03",
       "since": 0.220667393205908,
-      "age": 24,
+      "age": 25,
       "rs_rating": 91
     },
     {
@@ -6243,7 +6042,7 @@
       "active": false,
       "ended": "2026-12-17",
       "since": 0.05047379110816719,
-      "age": 24,
+      "age": 25,
       "rs_rating": 88
     },
     {
@@ -6259,7 +6058,7 @@
       "active": false,
       "ended": "2026-12-03",
       "since": 0.010652597340313985,
-      "age": 24,
+      "age": 25,
       "rs_rating": 88
     },
     {
@@ -6275,7 +6074,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": -0.3042724321523933,
-      "age": 24,
+      "age": 25,
       "rs_rating": 11
     },
     {
@@ -6291,7 +6090,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": 0.09690983283483545,
-      "age": 24,
+      "age": 25,
       "rs_rating": 97
     },
     {
@@ -6307,7 +6106,7 @@
       "active": false,
       "ended": "2026-12-08",
       "since": -0.07386061443444725,
-      "age": 27,
+      "age": 28,
       "rs_rating": 91
     },
     {
@@ -6323,7 +6122,7 @@
       "active": false,
       "ended": "2026-12-24",
       "since": 0.020940596500427677,
-      "age": 27,
+      "age": 28,
       "rs_rating": null
     },
     {
@@ -6339,7 +6138,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.09829924100169096,
-      "age": 27,
+      "age": 28,
       "rs_rating": 96
     },
     {
@@ -6355,8 +6154,8 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.010246315766568426,
-      "age": 27,
-      "rs_rating": 75
+      "age": 28,
+      "rs_rating": 74
     },
     {
       "type": "Entry",
@@ -6371,7 +6170,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.037497002287485204,
-      "age": 27,
+      "age": 28,
       "rs_rating": 97
     },
     {
@@ -6387,7 +6186,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": -0.03405285371054301,
-      "age": 27,
+      "age": 28,
       "rs_rating": 58
     },
     {
@@ -6403,7 +6202,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.03937469138734606,
-      "age": 27,
+      "age": 28,
       "rs_rating": 81
     },
     {
@@ -6419,7 +6218,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": 0.0493016589287274,
-      "age": 27,
+      "age": 28,
       "rs_rating": 87
     },
     {
@@ -6435,7 +6234,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": -0.0146520146520146,
-      "age": 27,
+      "age": 28,
       "rs_rating": 60
     },
     {
@@ -6451,7 +6250,7 @@
       "active": false,
       "ended": "2026-11-28",
       "since": -0.012041516356762427,
-      "age": 28,
+      "age": 29,
       "rs_rating": 86
     },
     {
@@ -6467,7 +6266,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": 0.048463339811705364,
-      "age": 28,
+      "age": 29,
       "rs_rating": 88
     },
     {
@@ -6483,7 +6282,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.07842970839851804,
-      "age": 28,
+      "age": 29,
       "rs_rating": 46
     },
     {
@@ -6499,7 +6298,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": 0.007202455361893456,
-      "age": 28,
+      "age": 29,
       "rs_rating": 63
     },
     {
@@ -6515,7 +6314,7 @@
       "active": false,
       "ended": "2026-12-24",
       "since": 0.02654521540828214,
-      "age": 28,
+      "age": 29,
       "rs_rating": 90
     },
     {
@@ -6531,7 +6330,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": -0.010161327790716768,
-      "age": 30,
+      "age": 31,
       "rs_rating": 55
     },
     {
@@ -6547,7 +6346,7 @@
       "active": false,
       "ended": "2026-12-09",
       "since": -0.13982657327495396,
-      "age": 30,
+      "age": 31,
       "rs_rating": 85
     },
     {
@@ -6563,7 +6362,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": -0.11737903730747423,
-      "age": 30,
+      "age": 31,
       "rs_rating": 44
     },
     {
@@ -6579,7 +6378,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": -0.06855108399858156,
-      "age": 30,
+      "age": 31,
       "rs_rating": 93
     },
     {
@@ -6595,7 +6394,7 @@
       "active": false,
       "ended": "2026-12-24",
       "since": -0.06181583354827325,
-      "age": 30,
+      "age": 31,
       "rs_rating": 91
     },
     {
@@ -6611,7 +6410,7 @@
       "active": false,
       "ended": "2026-12-03",
       "since": -0.11654789265032595,
-      "age": 30,
+      "age": 31,
       "rs_rating": 42
     },
     {
@@ -6627,7 +6426,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.0706273166982736,
-      "age": 30,
+      "age": 31,
       "rs_rating": 89
     },
     {
@@ -6643,7 +6442,7 @@
       "active": false,
       "ended": "2026-11-27",
       "since": -0.04675495742874225,
-      "age": 30,
+      "age": 31,
       "rs_rating": 96
     },
     {
@@ -6654,12 +6453,12 @@
       "date": "2026-11-25",
       "price": 1016.7999877929688,
       "detail": "Cleared every entry rule \u00b7 rank 51",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1176.0,
       "active": true,
       "ended": null,
       "since": 0.15656964409744467,
-      "age": 30,
+      "age": 31,
       "rs_rating": 92
     },
     {
@@ -6675,7 +6474,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": 0.03941485862524585,
-      "age": 31,
+      "age": 32,
       "rs_rating": 90
     },
     {
@@ -6691,7 +6490,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": -0.09327359532783308,
-      "age": 31,
+      "age": 32,
       "rs_rating": 98
     },
     {
@@ -6707,7 +6506,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.055762852404643404,
-      "age": 31,
+      "age": 32,
       "rs_rating": 86
     },
     {
@@ -6723,7 +6522,7 @@
       "active": false,
       "ended": "2026-12-09",
       "since": 0.19132678376500944,
-      "age": 31,
+      "age": 32,
       "rs_rating": 95
     },
     {
@@ -6739,7 +6538,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": -0.03723154030654119,
-      "age": 31,
+      "age": 32,
       "rs_rating": 90
     },
     {
@@ -6755,7 +6554,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.01465614748025501,
-      "age": 31,
+      "age": 32,
       "rs_rating": 96
     },
     {
@@ -6771,7 +6570,7 @@
       "active": false,
       "ended": "2026-11-27",
       "since": -0.11557156780586952,
-      "age": 31,
+      "age": 32,
       "rs_rating": 49
     },
     {
@@ -6787,7 +6586,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": -0.02000632081167142,
-      "age": 31,
+      "age": 32,
       "rs_rating": 75
     },
     {
@@ -6803,7 +6602,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": -0.043673580085443975,
-      "age": 31,
+      "age": 32,
       "rs_rating": 85
     },
     {
@@ -6819,7 +6618,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": -0.13540014251903776,
-      "age": 31,
+      "age": 32,
       "rs_rating": 66
     },
     {
@@ -6835,7 +6634,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": -0.030418868912776564,
-      "age": 31,
+      "age": 32,
       "rs_rating": 82
     },
     {
@@ -6846,12 +6645,12 @@
       "date": "2026-11-24",
       "price": 951.0499877929688,
       "detail": "Cleared every entry rule \u00b7 rank 236",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1068.199951171875,
       "active": true,
       "ended": null,
       "since": 0.12317960662695282,
-      "age": 31,
+      "age": 32,
       "rs_rating": 88
     },
     {
@@ -6867,7 +6666,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": 0.21268903999696542,
-      "age": 34,
+      "age": 35,
       "rs_rating": null
     },
     {
@@ -6883,7 +6682,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": -0.15173306527678154,
-      "age": 34,
+      "age": 35,
       "rs_rating": 82
     },
     {
@@ -6899,7 +6698,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": -0.06495726495726495,
-      "age": 34,
+      "age": 35,
       "rs_rating": 61
     },
     {
@@ -6915,7 +6714,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": 0.11601656817709949,
-      "age": 34,
+      "age": 35,
       "rs_rating": null
     },
     {
@@ -6931,7 +6730,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.06598451636746494,
-      "age": 34,
+      "age": 35,
       "rs_rating": 48
     },
     {
@@ -6947,7 +6746,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.3269126473194195,
-      "age": 34,
+      "age": 35,
       "rs_rating": 91
     },
     {
@@ -6958,12 +6757,12 @@
       "date": "2026-11-21",
       "price": 11930.0,
       "detail": "Cleared every entry rule \u00b7 rank 217",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 13258.0,
       "active": true,
       "ended": null,
       "since": 0.11131601005867564,
-      "age": 34,
+      "age": 35,
       "rs_rating": 93
     },
     {
@@ -6979,7 +6778,7 @@
       "active": false,
       "ended": "2026-11-27",
       "since": -0.08768825254389734,
-      "age": 35,
+      "age": 36,
       "rs_rating": 77
     },
     {
@@ -6995,7 +6794,7 @@
       "active": false,
       "ended": "2026-11-21",
       "since": -0.1180918091809181,
-      "age": 35,
+      "age": 36,
       "rs_rating": 75
     },
     {
@@ -7011,7 +6810,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": 0.05394310632436761,
-      "age": 35,
+      "age": 36,
       "rs_rating": 89
     },
     {
@@ -7027,7 +6826,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": -0.09638632297998984,
-      "age": 35,
+      "age": 36,
       "rs_rating": 69
     },
     {
@@ -7043,7 +6842,7 @@
       "active": false,
       "ended": "2026-11-28",
       "since": -0.08695657165323101,
-      "age": 35,
+      "age": 36,
       "rs_rating": 93
     },
     {
@@ -7059,7 +6858,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": 0.018176517914250567,
-      "age": 35,
+      "age": 36,
       "rs_rating": 88
     },
     {
@@ -7075,7 +6874,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": 0.11040498803202126,
-      "age": 35,
+      "age": 36,
       "rs_rating": 87
     },
     {
@@ -7086,12 +6885,12 @@
       "date": "2026-11-20",
       "price": 505.75,
       "detail": "Cleared every entry rule \u00b7 rank 8",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 539.5,
       "active": true,
       "ended": null,
       "since": 0.06673257538309452,
-      "age": 35,
+      "age": 36,
       "rs_rating": 88
     },
     {
@@ -7107,7 +6906,7 @@
       "active": false,
       "ended": "2026-12-17",
       "since": -0.05876448704980619,
-      "age": 36,
+      "age": 37,
       "rs_rating": 68
     },
     {
@@ -7123,7 +6922,7 @@
       "active": false,
       "ended": "2026-12-24",
       "since": 0.2849558079681702,
-      "age": 36,
+      "age": 37,
       "rs_rating": 98
     },
     {
@@ -7139,7 +6938,7 @@
       "active": false,
       "ended": "2026-11-21",
       "since": -0.06951096726834483,
-      "age": 36,
+      "age": 37,
       "rs_rating": null
     },
     {
@@ -7150,12 +6949,12 @@
       "date": "2026-11-19",
       "price": 408.5,
       "detail": "Cleared every entry rule \u00b7 rank 84",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 443.6000061035156,
       "active": true,
       "ended": null,
       "since": 0.08592412754838596,
-      "age": 36,
+      "age": 37,
       "rs_rating": 85
     },
     {
@@ -7171,7 +6970,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.13141434159394716,
-      "age": 36,
+      "age": 37,
       "rs_rating": 76
     },
     {
@@ -7187,7 +6986,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.04677109230837495,
-      "age": 36,
+      "age": 37,
       "rs_rating": 69
     },
     {
@@ -7198,12 +6997,12 @@
       "date": "2026-11-19",
       "price": 517.7999877929688,
       "detail": "Cleared every entry rule \u00b7 rank 133",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 575.3499755859375,
       "active": true,
       "ended": null,
       "since": 0.11114327761625775,
-      "age": 36,
+      "age": 37,
       "rs_rating": 94
     },
     {
@@ -7219,7 +7018,7 @@
       "active": false,
       "ended": "2026-11-20",
       "since": 0.1339285766887719,
-      "age": 36,
+      "age": 37,
       "rs_rating": 92
     },
     {
@@ -7235,7 +7034,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": 0.12275886830443383,
-      "age": 36,
+      "age": 37,
       "rs_rating": 94
     },
     {
@@ -7251,7 +7050,7 @@
       "active": false,
       "ended": "2026-11-21",
       "since": -0.02781889303289453,
-      "age": 37,
+      "age": 38,
       "rs_rating": 49
     },
     {
@@ -7267,7 +7066,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": -0.11917162116871727,
-      "age": 37,
+      "age": 38,
       "rs_rating": 88
     },
     {
@@ -7278,12 +7077,12 @@
       "date": "2026-11-18",
       "price": 2309.300048828125,
       "detail": "Cleared every entry rule \u00b7 rank 209",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 2594.800048828125,
       "active": true,
       "ended": null,
       "since": 0.12363053477822405,
-      "age": 37,
+      "age": 38,
       "rs_rating": 91
     },
     {
@@ -7299,7 +7098,7 @@
       "active": false,
       "ended": "2026-11-28",
       "since": -0.09164114370632392,
-      "age": 37,
+      "age": 38,
       "rs_rating": 49
     },
     {
@@ -7315,7 +7114,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.0722849312971019,
-      "age": 37,
+      "age": 38,
       "rs_rating": 88
     },
     {
@@ -7331,7 +7130,7 @@
       "active": true,
       "ended": null,
       "since": 0.0,
-      "age": 37,
+      "age": 38,
       "rs_rating": null
     },
     {
@@ -7347,7 +7146,7 @@
       "active": false,
       "ended": "2026-11-19",
       "since": 0.03598303705014749,
-      "age": 37,
+      "age": 38,
       "rs_rating": 63
     },
     {
@@ -7363,7 +7162,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": -0.11824866266153944,
-      "age": 38,
+      "age": 39,
       "rs_rating": 64
     },
     {
@@ -7379,7 +7178,7 @@
       "active": true,
       "ended": null,
       "since": 0.05244212588552677,
-      "age": 38,
+      "age": 39,
       "rs_rating": null
     },
     {
@@ -7395,7 +7194,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.341194822092308,
-      "age": 38,
+      "age": 39,
       "rs_rating": 97
     },
     {
@@ -7411,7 +7210,7 @@
       "active": false,
       "ended": "2026-11-17",
       "since": -0.06623277182235832,
-      "age": 41,
+      "age": 42,
       "rs_rating": 78
     },
     {
@@ -7427,7 +7226,7 @@
       "active": false,
       "ended": "2026-11-18",
       "since": -0.037692218379114295,
-      "age": 42,
+      "age": 43,
       "rs_rating": 91
     },
     {
@@ -7443,7 +7242,7 @@
       "active": false,
       "ended": "2026-11-17",
       "since": -0.03300238076446482,
-      "age": 42,
+      "age": 43,
       "rs_rating": 55
     },
     {
@@ -7459,7 +7258,7 @@
       "active": false,
       "ended": "2026-11-27",
       "since": -0.15369321952549952,
-      "age": 42,
+      "age": 43,
       "rs_rating": 67
     },
     {
@@ -7470,12 +7269,12 @@
       "date": "2026-11-13",
       "price": 570.9500122070312,
       "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 639.75,
       "active": true,
       "ended": null,
       "since": 0.12050089556355292,
-      "age": 42,
+      "age": 43,
       "rs_rating": 82
     },
     {
@@ -7491,7 +7290,7 @@
       "active": false,
       "ended": "2026-11-13",
       "since": -0.09017098791616263,
-      "age": 42,
+      "age": 43,
       "rs_rating": 85
     },
     {
@@ -7502,12 +7301,12 @@
       "date": "2026-11-13",
       "price": 245.07000732421875,
       "detail": "Cleared every entry rule \u00b7 rank 79",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 271.2099914550781,
       "active": true,
       "ended": null,
       "since": 0.10666333435195563,
-      "age": 42,
+      "age": 43,
       "rs_rating": 93
     },
     {
@@ -7523,7 +7322,7 @@
       "active": false,
       "ended": "2026-11-13",
       "since": -0.2125343029165847,
-      "age": 42,
+      "age": 43,
       "rs_rating": 13
     },
     {
@@ -7539,7 +7338,7 @@
       "active": false,
       "ended": "2026-11-13",
       "since": -0.2213161834149231,
-      "age": 42,
+      "age": 43,
       "rs_rating": 66
     },
     {
@@ -7555,7 +7354,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": 0.04417978947691337,
-      "age": 42,
+      "age": 43,
       "rs_rating": 97
     },
     {
@@ -7571,7 +7370,7 @@
       "active": false,
       "ended": "2026-11-18",
       "since": -0.03812232072520072,
-      "age": 42,
+      "age": 43,
       "rs_rating": 94
     },
     {
@@ -7587,7 +7386,7 @@
       "active": false,
       "ended": "2026-11-17",
       "since": 0.18820250692246843,
-      "age": 42,
+      "age": 43,
       "rs_rating": 78
     },
     {
@@ -7598,12 +7397,12 @@
       "date": "2026-11-13",
       "price": 666.2000122070312,
       "detail": "Cleared every entry rule \u00b7 rank 58",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 706.1500244140625,
       "active": true,
       "ended": null,
       "since": 0.059966994108394234,
-      "age": 42,
+      "age": 43,
       "rs_rating": 85
     },
     {
@@ -7619,7 +7418,7 @@
       "active": false,
       "ended": "2026-12-12",
       "since": 0.05958075702924681,
-      "age": 42,
+      "age": 43,
       "rs_rating": 88
     },
     {
@@ -7635,7 +7434,7 @@
       "active": false,
       "ended": "2026-11-18",
       "since": -0.12378304343212554,
-      "age": 42,
+      "age": 43,
       "rs_rating": 71
     },
     {
@@ -7651,7 +7450,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": -0.08347249576623317,
-      "age": 42,
+      "age": 43,
       "rs_rating": 57
     },
     {
@@ -7667,7 +7466,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": -0.08990788946736084,
-      "age": 42,
+      "age": 43,
       "rs_rating": 81
     },
     {
@@ -7678,12 +7477,12 @@
       "date": "2026-11-13",
       "price": 19872.0,
       "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 26525.0,
       "active": true,
       "ended": null,
       "since": 0.3347926731078905,
-      "age": 42,
+      "age": 43,
       "rs_rating": 91
     },
     {
@@ -7699,7 +7498,7 @@
       "active": false,
       "ended": "2026-11-19",
       "since": 0.028674221716356918,
-      "age": 42,
+      "age": 43,
       "rs_rating": 96
     },
     {
@@ -7715,7 +7514,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": -0.04486010924471595,
-      "age": 42,
+      "age": 43,
       "rs_rating": 55
     },
     {
@@ -7731,7 +7530,7 @@
       "active": false,
       "ended": "2026-11-18",
       "since": 0.05431902578573666,
-      "age": 42,
+      "age": 43,
       "rs_rating": 99
     },
     {
@@ -7747,7 +7546,7 @@
       "active": false,
       "ended": "2026-11-20",
       "since": -0.007644084961476949,
-      "age": 42,
+      "age": 43,
       "rs_rating": 58
     },
     {
@@ -7758,12 +7557,12 @@
       "date": "2026-11-13",
       "price": 1849.699951171875,
       "detail": "Listed 18 Aug 2026 \u00b7 listing-day high Rs 1,553",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 2524.5,
       "active": true,
       "ended": null,
       "since": 0.3648159521227248,
-      "age": 42,
+      "age": 43,
       "rs_rating": 97
     },
     {
@@ -7779,7 +7578,7 @@
       "active": false,
       "ended": "2026-12-17",
       "since": -0.09927877101474192,
-      "age": 42,
+      "age": 43,
       "rs_rating": 46
     },
     {
@@ -7795,7 +7594,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.04924807029657441,
-      "age": 42,
+      "age": 43,
       "rs_rating": 58
     },
     {
@@ -7811,7 +7610,7 @@
       "active": false,
       "ended": "2026-12-24",
       "since": 0.06172206985925688,
-      "age": 42,
+      "age": 43,
       "rs_rating": 90
     },
     {
@@ -7827,7 +7626,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.05319533123152831,
-      "age": 42,
+      "age": 43,
       "rs_rating": 80
     },
     {
@@ -7843,7 +7642,7 @@
       "active": false,
       "ended": "2026-11-21",
       "since": 0.1240127479470996,
-      "age": 42,
+      "age": 43,
       "rs_rating": 97
     },
     {
@@ -7859,7 +7658,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": 0.11930838316286807,
-      "age": 42,
+      "age": 43,
       "rs_rating": 91
     },
     {
@@ -7870,12 +7669,12 @@
       "date": "2026-11-13",
       "price": 997.9500122070312,
       "detail": "Cleared every entry rule \u00b7 rank 118",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1215.5999755859375,
       "active": true,
       "ended": null,
       "since": 0.21809705968895088,
-      "age": 42,
+      "age": 43,
       "rs_rating": 94
     },
     {
@@ -7891,7 +7690,7 @@
       "active": false,
       "ended": "2026-11-19",
       "since": -0.054319710294878476,
-      "age": 42,
+      "age": 43,
       "rs_rating": 61
     },
     {
@@ -7902,12 +7701,12 @@
       "date": "2026-11-10",
       "price": 3491.89990234375,
       "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 4116.5,
       "active": true,
       "ended": null,
       "since": 0.1788711346613976,
-      "age": 45,
+      "age": 46,
       "rs_rating": 81
     },
     {
@@ -7923,7 +7722,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.04241918075548878,
-      "age": 45,
+      "age": 46,
       "rs_rating": null
     },
     {
@@ -7939,7 +7738,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": -0.06541957478036475,
-      "age": 45,
+      "age": 46,
       "rs_rating": 76
     },
     {
@@ -7955,7 +7754,7 @@
       "active": false,
       "ended": "2026-12-03",
       "since": -0.13392765745913282,
-      "age": 45,
+      "age": 46,
       "rs_rating": 50
     },
     {
@@ -7971,7 +7770,7 @@
       "active": false,
       "ended": "2026-11-19",
       "since": 0.14810906431369109,
-      "age": 45,
+      "age": 46,
       "rs_rating": 96
     },
     {
@@ -7987,7 +7786,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": -0.1743344688622277,
-      "age": 45,
+      "age": 46,
       "rs_rating": 87
     },
     {
@@ -8003,7 +7802,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": -0.08138738426279313,
-      "age": 48,
+      "age": 49,
       "rs_rating": 62
     },
     {
@@ -8019,7 +7818,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": 0.09446546403690315,
-      "age": 48,
+      "age": 49,
       "rs_rating": 89
     },
     {
@@ -8035,7 +7834,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": 0.11799519805362357,
-      "age": 48,
+      "age": 49,
       "rs_rating": 75
     },
     {
@@ -8051,7 +7850,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": 0.1296275119480108,
-      "age": 49,
+      "age": 50,
       "rs_rating": 97
     },
     {
@@ -8067,7 +7866,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": 0.06870716073895022,
-      "age": 49,
+      "age": 50,
       "rs_rating": 93
     },
     {
@@ -8083,7 +7882,7 @@
       "active": false,
       "ended": "2026-11-13",
       "since": -0.17544127059550074,
-      "age": 49,
+      "age": 50,
       "rs_rating": 71
     },
     {
@@ -8099,7 +7898,7 @@
       "active": false,
       "ended": "2026-12-17",
       "since": 0.10316230127637982,
-      "age": 49,
+      "age": 50,
       "rs_rating": 97
     },
     {
@@ -8115,7 +7914,7 @@
       "active": false,
       "ended": "2026-12-25",
       "since": 0.31047800528659986,
-      "age": 49,
+      "age": 50,
       "rs_rating": 97
     },
     {
@@ -8131,7 +7930,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": -0.012542408339984656,
-      "age": 49,
+      "age": 50,
       "rs_rating": 56
     },
     {
@@ -8142,12 +7941,12 @@
       "date": "2026-11-06",
       "price": 311.0,
       "detail": "Cleared every entry rule \u00b7 rank 95",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 339.8999938964844,
       "active": true,
       "ended": null,
       "since": 0.092926025390625,
-      "age": 49,
+      "age": 50,
       "rs_rating": 82
     },
     {
@@ -8158,12 +7957,12 @@
       "date": "2026-11-06",
       "price": 403.8999938964844,
       "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 443.6000061035156,
       "active": true,
       "ended": null,
       "since": 0.09829168805881672,
-      "age": 49,
+      "age": 50,
       "rs_rating": 85
     },
     {
@@ -8179,7 +7978,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": 0.06394517931388988,
-      "age": 49,
+      "age": 50,
       "rs_rating": 86
     },
     {
@@ -8195,7 +7994,7 @@
       "active": false,
       "ended": "2026-11-13",
       "since": 0.367779423493221,
-      "age": 49,
+      "age": 50,
       "rs_rating": 95
     },
     {
@@ -8211,7 +8010,7 @@
       "active": false,
       "ended": "2026-11-17",
       "since": -0.026442549676120475,
-      "age": 49,
+      "age": 50,
       "rs_rating": 95
     },
     {
@@ -8222,12 +8021,12 @@
       "date": "2026-11-06",
       "price": 4259.7001953125,
       "detail": "Cleared every entry rule \u00b7 rank 76",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 4543.7998046875,
       "active": true,
       "ended": null,
       "since": 0.0666947429041207,
-      "age": 49,
+      "age": 50,
       "rs_rating": 84
     },
     {
@@ -8243,7 +8042,7 @@
       "active": false,
       "ended": "2026-12-02",
       "since": -0.10679399329348305,
-      "age": 49,
+      "age": 50,
       "rs_rating": 43
     },
     {
@@ -8259,7 +8058,7 @@
       "active": false,
       "ended": "2026-11-19",
       "since": -0.043461157081464474,
-      "age": 49,
+      "age": 50,
       "rs_rating": 80
     },
     {
@@ -8275,7 +8074,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": 0.07476629242199029,
-      "age": 49,
+      "age": 50,
       "rs_rating": 78
     },
     {
@@ -8291,7 +8090,7 @@
       "active": false,
       "ended": "2026-11-07",
       "since": -0.09771279848405212,
-      "age": 49,
+      "age": 50,
       "rs_rating": 77
     },
     {
@@ -8307,7 +8106,7 @@
       "active": false,
       "ended": "2026-11-18",
       "since": 0.0854400181795627,
-      "age": 49,
+      "age": 50,
       "rs_rating": 91
     },
     {
@@ -8323,7 +8122,7 @@
       "active": false,
       "ended": "2026-11-28",
       "since": -0.16659909723054933,
-      "age": 49,
+      "age": 50,
       "rs_rating": 68
     },
     {
@@ -8339,7 +8138,7 @@
       "active": false,
       "ended": "2026-11-07",
       "since": 0.14150710544961997,
-      "age": 49,
+      "age": 50,
       "rs_rating": 88
     },
     {
@@ -8355,7 +8154,7 @@
       "active": false,
       "ended": "2026-11-07",
       "since": 0.39195665426172965,
-      "age": 49,
+      "age": 50,
       "rs_rating": 99
     },
     {
@@ -8371,7 +8170,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": 0.11492483218511751,
-      "age": 49,
+      "age": 50,
       "rs_rating": 79
     },
     {
@@ -8387,8 +8186,8 @@
       "active": false,
       "ended": "2026-11-13",
       "since": -0.12485258365568497,
-      "age": 49,
-      "rs_rating": 52
+      "age": 50,
+      "rs_rating": 53
     },
     {
       "type": "IPO",
@@ -8403,7 +8202,7 @@
       "active": false,
       "ended": "2026-12-24",
       "since": 0.1288526749557215,
-      "age": 49,
+      "age": 50,
       "rs_rating": 79
     },
     {
@@ -8419,7 +8218,7 @@
       "active": false,
       "ended": "2026-11-13",
       "since": 0.1952202025630998,
-      "age": 49,
+      "age": 50,
       "rs_rating": 94
     },
     {
@@ -8435,7 +8234,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": -0.4093840230749559,
-      "age": 49,
+      "age": 50,
       "rs_rating": 42
     },
     {
@@ -8451,7 +8250,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": 0.04126561438369247,
-      "age": 49,
+      "age": 50,
       "rs_rating": null
     },
     {
@@ -8467,7 +8266,7 @@
       "active": false,
       "ended": "2026-11-13",
       "since": 0.10493504176316537,
-      "age": 49,
+      "age": 50,
       "rs_rating": 81
     },
     {
@@ -8478,12 +8277,12 @@
       "date": "2026-11-06",
       "price": 906.7000122070312,
       "detail": "Monthly OBV above its 21-month EMA, crossed Nov 2026",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 1176.0,
       "active": true,
       "ended": null,
       "since": 0.29701112183450395,
-      "age": 49,
+      "age": 50,
       "rs_rating": 92
     },
     {
@@ -8494,12 +8293,12 @@
       "date": "2026-11-04",
       "price": 664.2999877929688,
       "detail": "Cleared every entry rule \u00b7 rank 12",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 736.4500122070312,
       "active": true,
       "ended": null,
       "since": 0.10861060626204355,
-      "age": 51,
+      "age": 52,
       "rs_rating": 95
     },
     {
@@ -8515,7 +8314,7 @@
       "active": false,
       "ended": "2026-12-23",
       "since": 0.03157031570315705,
-      "age": 52,
+      "age": 53,
       "rs_rating": 87
     },
     {
@@ -8531,7 +8330,7 @@
       "active": false,
       "ended": "2026-11-27",
       "since": -0.05341020171752442,
-      "age": 52,
+      "age": 53,
       "rs_rating": 83
     },
     {
@@ -8547,7 +8346,7 @@
       "active": false,
       "ended": "2026-11-06",
       "since": -0.09874784010093951,
-      "age": 52,
+      "age": 53,
       "rs_rating": 87
     },
     {
@@ -8563,7 +8362,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": -0.10257405779653317,
-      "age": 52,
+      "age": 53,
       "rs_rating": 76
     },
     {
@@ -8579,7 +8378,7 @@
       "active": false,
       "ended": "2026-11-17",
       "since": -0.8961800366825552,
-      "age": 52,
+      "age": 53,
       "rs_rating": 69
     },
     {
@@ -8595,7 +8394,7 @@
       "active": false,
       "ended": "2026-11-03",
       "since": 0.2146079134778911,
-      "age": 52,
+      "age": 53,
       "rs_rating": 91
     },
     {
@@ -8611,7 +8410,7 @@
       "active": false,
       "ended": "2026-11-05",
       "since": 0.061175597324861775,
-      "age": 56,
+      "age": 57,
       "rs_rating": 95
     },
     {
@@ -8627,7 +8426,7 @@
       "active": false,
       "ended": "2026-11-27",
       "since": -0.008631161825153,
-      "age": 56,
+      "age": 57,
       "rs_rating": 84
     },
     {
@@ -8643,7 +8442,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": 0.44500808838282513,
-      "age": 56,
+      "age": 57,
       "rs_rating": 98
     },
     {
@@ -8659,7 +8458,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": 0.05977529334220444,
-      "age": 56,
+      "age": 57,
       "rs_rating": 87
     },
     {
@@ -8675,7 +8474,7 @@
       "active": false,
       "ended": "2026-11-06",
       "since": 0.05531720972772858,
-      "age": 57,
+      "age": 58,
       "rs_rating": 85
     },
     {
@@ -8691,7 +8490,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": -0.06948183301506583,
-      "age": 57,
+      "age": 58,
       "rs_rating": 73
     },
     {
@@ -8707,7 +8506,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": -0.12522821332043055,
-      "age": 57,
+      "age": 58,
       "rs_rating": 88
     },
     {
@@ -8723,7 +8522,7 @@
       "active": false,
       "ended": "2026-11-03",
       "since": -0.05641958197431418,
-      "age": 57,
+      "age": 58,
       "rs_rating": 74
     },
     {
@@ -8739,7 +8538,7 @@
       "active": false,
       "ended": "2026-11-03",
       "since": -0.038855956583147444,
-      "age": 57,
+      "age": 58,
       "rs_rating": 76
     },
     {
@@ -8755,7 +8554,7 @@
       "active": false,
       "ended": "2026-11-03",
       "since": -0.038855956583147444,
-      "age": 57,
+      "age": 58,
       "rs_rating": 76
     },
     {
@@ -8771,7 +8570,7 @@
       "active": false,
       "ended": "2026-10-30",
       "since": -0.25043839750743235,
-      "age": 58,
+      "age": 59,
       "rs_rating": null
     },
     {
@@ -8787,7 +8586,7 @@
       "active": false,
       "ended": "2026-10-30",
       "since": -0.25043839750743235,
-      "age": 58,
+      "age": 59,
       "rs_rating": null
     },
     {
@@ -8803,7 +8602,7 @@
       "active": false,
       "ended": "2026-12-15",
       "since": 0.07717695582452766,
-      "age": 58,
+      "age": 59,
       "rs_rating": 71
     },
     {
@@ -8814,12 +8613,12 @@
       "date": "2026-10-28",
       "price": 3049.0,
       "detail": "Cleared every entry rule \u00b7 rank 69",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 3362.10009765625,
       "active": true,
       "ended": null,
       "since": 0.10268943839168587,
-      "age": 58,
+      "age": 59,
       "rs_rating": 93
     },
     {
@@ -8835,7 +8634,7 @@
       "active": false,
       "ended": "2026-10-30",
       "since": 0.19078537770548754,
-      "age": 58,
+      "age": 59,
       "rs_rating": 90
     },
     {
@@ -8851,7 +8650,7 @@
       "active": true,
       "ended": null,
       "since": 0.14926340090178836,
-      "age": 59,
+      "age": 60,
       "rs_rating": null
     },
     {
@@ -8867,7 +8666,7 @@
       "active": false,
       "ended": "2026-10-29",
       "since": 0.16598215550205353,
-      "age": 59,
+      "age": 60,
       "rs_rating": 81
     },
     {
@@ -8883,7 +8682,7 @@
       "active": false,
       "ended": "2026-11-06",
       "since": -0.0967640554101773,
-      "age": 59,
+      "age": 60,
       "rs_rating": null
     },
     {
@@ -8899,7 +8698,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": 0.30214992572630495,
-      "age": 59,
+      "age": 60,
       "rs_rating": 90
     },
     {
@@ -8915,7 +8714,7 @@
       "active": false,
       "ended": "2026-11-06",
       "since": -0.263311736915138,
-      "age": 59,
+      "age": 60,
       "rs_rating": 69
     },
     {
@@ -8931,7 +8730,7 @@
       "active": false,
       "ended": "2026-10-30",
       "since": 0.08863792514651214,
-      "age": 59,
+      "age": 60,
       "rs_rating": 75
     },
     {
@@ -8947,7 +8746,7 @@
       "active": false,
       "ended": "2026-11-24",
       "since": -0.27729343214381263,
-      "age": 59,
+      "age": 60,
       "rs_rating": 20
     },
     {
@@ -8963,7 +8762,7 @@
       "active": false,
       "ended": "2026-11-03",
       "since": -0.0844226974847676,
-      "age": 60,
+      "age": 61,
       "rs_rating": null
     },
     {
@@ -8979,7 +8778,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": 0.19562039835512968,
-      "age": 63,
+      "age": 64,
       "rs_rating": 91
     },
     {
@@ -8995,7 +8794,7 @@
       "active": false,
       "ended": "2026-11-06",
       "since": -0.32304040808845236,
-      "age": 64,
+      "age": 65,
       "rs_rating": 73
     },
     {
@@ -9011,7 +8810,7 @@
       "active": false,
       "ended": "2026-10-30",
       "since": -0.011887997110567095,
-      "age": 65,
+      "age": 66,
       "rs_rating": 95
     },
     {
@@ -9027,7 +8826,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": 0.07270305186962323,
-      "age": 65,
+      "age": 66,
       "rs_rating": 98
     },
     {
@@ -9043,7 +8842,7 @@
       "active": false,
       "ended": "2026-10-23",
       "since": 0.21514299971111162,
-      "age": 65,
+      "age": 66,
       "rs_rating": 98
     },
     {
@@ -9059,7 +8858,7 @@
       "active": false,
       "ended": "2026-12-10",
       "since": 0.1272727272727272,
-      "age": 65,
+      "age": 66,
       "rs_rating": 87
     },
     {
@@ -9075,7 +8874,7 @@
       "active": false,
       "ended": "2026-12-03",
       "since": -0.08765796053163755,
-      "age": 66,
+      "age": 67,
       "rs_rating": 73
     },
     {
@@ -9091,7 +8890,7 @@
       "active": false,
       "ended": "2026-11-18",
       "since": -0.04182221451135337,
-      "age": 66,
+      "age": 67,
       "rs_rating": null
     },
     {
@@ -9107,7 +8906,7 @@
       "active": false,
       "ended": "2026-12-22",
       "since": 0.1460474158316467,
-      "age": 66,
+      "age": 67,
       "rs_rating": 90
     },
     {
@@ -9123,7 +8922,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.14770482212035507,
-      "age": 66,
+      "age": 67,
       "rs_rating": 41
     },
     {
@@ -9139,7 +8938,7 @@
       "active": false,
       "ended": "2026-11-21",
       "since": 0.20785424117686757,
-      "age": 67,
+      "age": 68,
       "rs_rating": null
     },
     {
@@ -9155,7 +8954,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": -0.7796023203519136,
-      "age": 67,
+      "age": 68,
       "rs_rating": null
     },
     {
@@ -9171,7 +8970,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.1531633445063415,
-      "age": 67,
+      "age": 68,
       "rs_rating": 55
     },
     {
@@ -9187,7 +8986,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.04912186340035274,
-      "age": 67,
+      "age": 68,
       "rs_rating": 81
     },
     {
@@ -9203,7 +9002,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": -0.1622274655930569,
-      "age": 67,
+      "age": 68,
       "rs_rating": 95
     },
     {
@@ -9219,7 +9018,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.12632872938027262,
-      "age": 70,
+      "age": 71,
       "rs_rating": 95
     },
     {
@@ -9235,7 +9034,7 @@
       "active": false,
       "ended": "2026-10-23",
       "since": -0.13285533758156787,
-      "age": 70,
+      "age": 71,
       "rs_rating": 68
     },
     {
@@ -9251,7 +9050,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.27216256297697183,
-      "age": 70,
+      "age": 71,
       "rs_rating": 85
     },
     {
@@ -9267,7 +9066,7 @@
       "active": false,
       "ended": "2026-10-30",
       "since": -0.39199208047175815,
-      "age": 70,
+      "age": 71,
       "rs_rating": 42
     },
     {
@@ -9283,7 +9082,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": 0.23334190243091246,
-      "age": 70,
+      "age": 71,
       "rs_rating": 90
     },
     {
@@ -9299,7 +9098,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": 0.03783785144277663,
-      "age": 70,
+      "age": 71,
       "rs_rating": 97
     },
     {
@@ -9315,7 +9114,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.04212603216167432,
-      "age": 70,
+      "age": 71,
       "rs_rating": 64
     },
     {
@@ -9331,7 +9130,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.2436407706468019,
-      "age": 71,
+      "age": 72,
       "rs_rating": null
     },
     {
@@ -9347,7 +9146,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.12040053573954346,
-      "age": 71,
+      "age": 72,
       "rs_rating": 67
     },
     {
@@ -9363,7 +9162,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": -0.31105934010159775,
-      "age": 71,
+      "age": 72,
       "rs_rating": 73
     },
     {
@@ -9379,7 +9178,7 @@
       "active": true,
       "ended": null,
       "since": 0.005283550470240206,
-      "age": 71,
+      "age": 72,
       "rs_rating": null
     },
     {
@@ -9395,7 +9194,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.08905062946468933,
-      "age": 71,
+      "age": 72,
       "rs_rating": 80
     },
     {
@@ -9411,7 +9210,7 @@
       "active": false,
       "ended": "2026-11-19",
       "since": -0.1809219461044833,
-      "age": 71,
+      "age": 72,
       "rs_rating": 86
     },
     {
@@ -9427,7 +9226,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": 0.12044953262905378,
-      "age": 71,
+      "age": 72,
       "rs_rating": 90
     },
     {
@@ -9443,7 +9242,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.364268959666213,
-      "age": 72,
+      "age": 73,
       "rs_rating": 50
     },
     {
@@ -9459,7 +9258,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.04922945076852425,
-      "age": 72,
+      "age": 73,
       "rs_rating": 55
     },
     {
@@ -9475,7 +9274,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": 0.09483810331531584,
-      "age": 72,
+      "age": 73,
       "rs_rating": 93
     },
     {
@@ -9491,7 +9290,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": 0.21313506815365546,
-      "age": 72,
+      "age": 73,
       "rs_rating": null
     },
     {
@@ -9507,7 +9306,7 @@
       "active": false,
       "ended": "2026-10-23",
       "since": 0.10196218194058648,
-      "age": 72,
+      "age": 73,
       "rs_rating": 87
     },
     {
@@ -9523,7 +9322,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.38615658151123666,
-      "age": 72,
+      "age": 73,
       "rs_rating": 46
     },
     {
@@ -9539,7 +9338,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.16325536062378165,
-      "age": 72,
+      "age": 73,
       "rs_rating": 77
     },
     {
@@ -9555,7 +9354,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.08911439976755786,
-      "age": 72,
+      "age": 73,
       "rs_rating": null
     },
     {
@@ -9571,7 +9370,7 @@
       "active": false,
       "ended": "2026-10-14",
       "since": -0.2389896161516658,
-      "age": 72,
+      "age": 73,
       "rs_rating": 36
     },
     {
@@ -9587,7 +9386,7 @@
       "active": false,
       "ended": "2026-10-14",
       "since": -0.014469208867596284,
-      "age": 72,
+      "age": 73,
       "rs_rating": 80
     },
     {
@@ -9603,7 +9402,7 @@
       "active": false,
       "ended": "2026-11-18",
       "since": -0.05491280884125349,
-      "age": 72,
+      "age": 73,
       "rs_rating": 81
     },
     {
@@ -9619,7 +9418,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": 0.46492632442482784,
-      "age": 72,
+      "age": 73,
       "rs_rating": 99
     },
     {
@@ -9635,7 +9434,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": 0.3217304371535037,
-      "age": 72,
+      "age": 73,
       "rs_rating": 92
     },
     {
@@ -9651,7 +9450,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": -0.15240725707979352,
-      "age": 72,
+      "age": 73,
       "rs_rating": 65
     },
     {
@@ -9667,7 +9466,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": 0.0873103279903018,
-      "age": 72,
+      "age": 73,
       "rs_rating": 96
     },
     {
@@ -9683,7 +9482,7 @@
       "active": false,
       "ended": "2026-10-23",
       "since": 0.36208442870924684,
-      "age": 73,
+      "age": 74,
       "rs_rating": 98
     },
     {
@@ -9699,7 +9498,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": 0.08400309274320983,
-      "age": 73,
+      "age": 74,
       "rs_rating": 97
     },
     {
@@ -9715,7 +9514,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.09179357292758294,
-      "age": 73,
+      "age": 74,
       "rs_rating": 88
     },
     {
@@ -9731,7 +9530,7 @@
       "active": false,
       "ended": "2026-11-28",
       "since": -0.08080932769020677,
-      "age": 73,
+      "age": 74,
       "rs_rating": 55
     },
     {
@@ -9747,7 +9546,7 @@
       "active": false,
       "ended": "2026-10-23",
       "since": -0.1355932554627799,
-      "age": 73,
+      "age": 74,
       "rs_rating": null
     },
     {
@@ -9763,7 +9562,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.19071486424146067,
-      "age": 73,
+      "age": 74,
       "rs_rating": 76
     },
     {
@@ -9779,7 +9578,7 @@
       "active": false,
       "ended": "2026-10-23",
       "since": -0.031784816342086186,
-      "age": 73,
+      "age": 74,
       "rs_rating": 96
     },
     {
@@ -9795,7 +9594,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.258341787422499,
-      "age": 73,
+      "age": 74,
       "rs_rating": 46
     },
     {
@@ -9811,7 +9610,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.03233184875159978,
-      "age": 73,
+      "age": 74,
       "rs_rating": null
     },
     {
@@ -9827,7 +9626,7 @@
       "active": false,
       "ended": "2026-10-13",
       "since": -0.216755890132874,
-      "age": 77,
+      "age": 78,
       "rs_rating": 77
     },
     {
@@ -9843,7 +9642,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.0692307692307692,
-      "age": 77,
+      "age": 78,
       "rs_rating": 78
     },
     {
@@ -9859,7 +9658,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.08294505042104683,
-      "age": 77,
+      "age": 78,
       "rs_rating": 79
     },
     {
@@ -9875,7 +9674,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.11109937660810543,
-      "age": 77,
+      "age": 78,
       "rs_rating": 88
     },
     {
@@ -9891,7 +9690,7 @@
       "active": false,
       "ended": "2026-10-09",
       "since": -0.017570894704319717,
-      "age": 78,
+      "age": 79,
       "rs_rating": 95
     },
     {
@@ -9907,7 +9706,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.14258800346861134,
-      "age": 78,
+      "age": 79,
       "rs_rating": 97
     },
     {
@@ -9923,7 +9722,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": 0.16200796712830923,
-      "age": 78,
+      "age": 79,
       "rs_rating": 97
     },
     {
@@ -9939,7 +9738,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.22583052456565333,
-      "age": 78,
+      "age": 79,
       "rs_rating": 59
     },
     {
@@ -9955,7 +9754,7 @@
       "active": false,
       "ended": "2026-10-14",
       "since": 0.2170620898536093,
-      "age": 78,
+      "age": 79,
       "rs_rating": 98
     },
     {
@@ -9971,7 +9770,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.1120632850493738,
-      "age": 78,
+      "age": 79,
       "rs_rating": null
     },
     {
@@ -9987,7 +9786,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": 0.11190182795457271,
-      "age": 78,
+      "age": 79,
       "rs_rating": 79
     },
     {
@@ -10003,7 +9802,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.2065192368033324,
-      "age": 78,
+      "age": 79,
       "rs_rating": 90
     },
     {
@@ -10019,7 +9818,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.13382222093630836,
-      "age": 79,
+      "age": 80,
       "rs_rating": 52
     },
     {
@@ -10035,7 +9834,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": 0.20375049621153285,
-      "age": 79,
+      "age": 80,
       "rs_rating": 90
     },
     {
@@ -10051,7 +9850,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.20065176908752325,
-      "age": 79,
+      "age": 80,
       "rs_rating": 77
     },
     {
@@ -10067,7 +9866,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.252902536622295,
-      "age": 79,
+      "age": 80,
       "rs_rating": 36
     },
     {
@@ -10083,7 +9882,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.2708209462577442,
-      "age": 79,
+      "age": 80,
       "rs_rating": 74
     },
     {
@@ -10099,7 +9898,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.1631527801208157,
-      "age": 79,
+      "age": 80,
       "rs_rating": 85
     },
     {
@@ -10115,7 +9914,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.07746723930329824,
-      "age": 79,
+      "age": 80,
       "rs_rating": 57
     },
     {
@@ -10131,7 +9930,7 @@
       "active": false,
       "ended": "2026-10-27",
       "since": -0.23610499950136432,
-      "age": 79,
+      "age": 80,
       "rs_rating": 39
     },
     {
@@ -10147,7 +9946,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.2809030643788951,
-      "age": 79,
+      "age": 80,
       "rs_rating": 69
     },
     {
@@ -10163,7 +9962,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.02681348355323887,
-      "age": 79,
+      "age": 80,
       "rs_rating": 78
     },
     {
@@ -10179,7 +9978,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.08030908399322412,
-      "age": 80,
+      "age": 81,
       "rs_rating": 62
     },
     {
@@ -10195,7 +9994,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.2035681814199125,
-      "age": 80,
+      "age": 81,
       "rs_rating": 46
     },
     {
@@ -10211,7 +10010,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.3906742334669554,
-      "age": 80,
+      "age": 81,
       "rs_rating": 50
     },
     {
@@ -10227,7 +10026,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.12671587221602465,
-      "age": 80,
+      "age": 81,
       "rs_rating": null
     },
     {
@@ -10243,7 +10042,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.2523779093154026,
-      "age": 80,
+      "age": 81,
       "rs_rating": 31
     },
     {
@@ -10254,12 +10053,12 @@
       "date": "2026-10-06",
       "price": 162.19000244140625,
       "detail": "Cleared every entry rule \u00b7 rank 100",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 183.30999755859375,
       "active": true,
       "ended": null,
       "since": 0.1302176139051323,
-      "age": 80,
+      "age": 81,
       "rs_rating": 94
     },
     {
@@ -10275,7 +10074,7 @@
       "active": false,
       "ended": "2026-11-25",
       "since": -0.11573449006105518,
-      "age": 80,
+      "age": 81,
       "rs_rating": 91
     },
     {
@@ -10291,7 +10090,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.09143275441848486,
-      "age": 80,
+      "age": 81,
       "rs_rating": null
     },
     {
@@ -10307,7 +10106,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": 0.4063964386129335,
-      "age": 80,
+      "age": 81,
       "rs_rating": 95
     },
     {
@@ -10323,7 +10122,7 @@
       "active": false,
       "ended": "2026-10-29",
       "since": -0.0991689086277342,
-      "age": 80,
+      "age": 81,
       "rs_rating": 50
     },
     {
@@ -10339,7 +10138,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.1594575174303473,
-      "age": 80,
+      "age": 81,
       "rs_rating": 57
     },
     {
@@ -10355,7 +10154,7 @@
       "active": false,
       "ended": "2026-10-07",
       "since": -0.16704361708723037,
-      "age": 80,
+      "age": 81,
       "rs_rating": 85
     },
     {
@@ -10371,7 +10170,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.07947606137675722,
-      "age": 80,
+      "age": 81,
       "rs_rating": 78
     },
     {
@@ -10387,7 +10186,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.15996559400324073,
-      "age": 80,
+      "age": 81,
       "rs_rating": 65
     },
     {
@@ -10403,7 +10202,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.3132562759617121,
-      "age": 80,
+      "age": 81,
       "rs_rating": 92
     },
     {
@@ -10419,7 +10218,7 @@
       "active": false,
       "ended": "2026-10-07",
       "since": -0.20116569651085237,
-      "age": 80,
+      "age": 81,
       "rs_rating": 57
     },
     {
@@ -10435,7 +10234,7 @@
       "active": false,
       "ended": "2026-12-01",
       "since": 0.15907408235717035,
-      "age": 81,
+      "age": 82,
       "rs_rating": 96
     },
     {
@@ -10451,7 +10250,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.14048182541996335,
-      "age": 81,
+      "age": 82,
       "rs_rating": 80
     },
     {
@@ -10467,7 +10266,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.2704966528399301,
-      "age": 81,
+      "age": 82,
       "rs_rating": 64
     },
     {
@@ -10483,7 +10282,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.035105522635530684,
-      "age": 81,
+      "age": 82,
       "rs_rating": 73
     },
     {
@@ -10499,7 +10298,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": 0.262633408515903,
-      "age": 81,
+      "age": 82,
       "rs_rating": 88
     },
     {
@@ -10515,7 +10314,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.1510103704845549,
-      "age": 81,
+      "age": 82,
       "rs_rating": 66
     },
     {
@@ -10531,7 +10330,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.27120745782613287,
-      "age": 81,
+      "age": 82,
       "rs_rating": 76
     },
     {
@@ -10547,7 +10346,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.23030165464840913,
-      "age": 81,
+      "age": 82,
       "rs_rating": 64
     },
     {
@@ -10563,7 +10362,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.03479707912604568,
-      "age": 81,
+      "age": 82,
       "rs_rating": 94
     },
     {
@@ -10579,7 +10378,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": 0.16003175271966508,
-      "age": 81,
+      "age": 82,
       "rs_rating": 92
     },
     {
@@ -10595,7 +10394,7 @@
       "active": false,
       "ended": "2026-10-06",
       "since": -0.008951778906916119,
-      "age": 81,
+      "age": 82,
       "rs_rating": 96
     },
     {
@@ -10611,7 +10410,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.2833490169105696,
-      "age": 85,
+      "age": 86,
       "rs_rating": null
     },
     {
@@ -10627,7 +10426,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.34455907156117294,
-      "age": 85,
+      "age": 86,
       "rs_rating": 8
     },
     {
@@ -10643,7 +10442,7 @@
       "active": false,
       "ended": "2026-10-05",
       "since": -0.056302879109192516,
-      "age": 85,
+      "age": 86,
       "rs_rating": 78
     },
     {
@@ -10659,7 +10458,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.23584645345163635,
-      "age": 85,
+      "age": 86,
       "rs_rating": 74
     },
     {
@@ -10675,7 +10474,7 @@
       "active": false,
       "ended": "2026-10-29",
       "since": 0.33460074574950305,
-      "age": 85,
+      "age": 86,
       "rs_rating": 91
     },
     {
@@ -10691,7 +10490,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.1252587274698982,
-      "age": 85,
+      "age": 86,
       "rs_rating": 96
     },
     {
@@ -10707,7 +10506,7 @@
       "active": false,
       "ended": "2026-10-14",
       "since": 0.05909490818702068,
-      "age": 86,
+      "age": 87,
       "rs_rating": 87
     },
     {
@@ -10723,7 +10522,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.15698772752224388,
-      "age": 86,
+      "age": 87,
       "rs_rating": 55
     },
     {
@@ -10739,7 +10538,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": 0.2494824046988049,
-      "age": 86,
+      "age": 87,
       "rs_rating": 91
     },
     {
@@ -10755,7 +10554,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.08129812327605224,
-      "age": 86,
+      "age": 87,
       "rs_rating": 72
     },
     {
@@ -10771,7 +10570,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.4809947537472028,
-      "age": 86,
+      "age": 87,
       "rs_rating": 99
     },
     {
@@ -10787,7 +10586,7 @@
       "active": false,
       "ended": "2026-10-05",
       "since": 0.0839889454077305,
-      "age": 86,
+      "age": 87,
       "rs_rating": 82
     },
     {
@@ -10803,7 +10602,7 @@
       "active": false,
       "ended": "2026-10-13",
       "since": 0.19153832945413662,
-      "age": 86,
+      "age": 87,
       "rs_rating": 90
     },
     {
@@ -10819,7 +10618,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.08506407309061004,
-      "age": 86,
+      "age": 87,
       "rs_rating": 67
     },
     {
@@ -10835,7 +10634,7 @@
       "active": false,
       "ended": "2026-11-03",
       "since": 0.00027116929789872124,
-      "age": 87,
+      "age": 88,
       "rs_rating": 67
     },
     {
@@ -10851,7 +10650,7 @@
       "active": false,
       "ended": "2026-10-13",
       "since": 0.4427848339201301,
-      "age": 87,
+      "age": 88,
       "rs_rating": 98
     },
     {
@@ -10867,7 +10666,7 @@
       "active": false,
       "ended": "2026-11-18",
       "since": 0.1300199689372088,
-      "age": 87,
+      "age": 88,
       "rs_rating": 86
     },
     {
@@ -10883,7 +10682,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.7262012046891957,
-      "age": 87,
+      "age": 88,
       "rs_rating": null
     },
     {
@@ -10899,7 +10698,7 @@
       "active": false,
       "ended": "2026-12-08",
       "since": 0.016746241003349205,
-      "age": 87,
+      "age": 88,
       "rs_rating": 90
     },
     {
@@ -10915,7 +10714,7 @@
       "active": false,
       "ended": "2026-10-29",
       "since": -0.12772797931565205,
-      "age": 87,
+      "age": 88,
       "rs_rating": 85
     },
     {
@@ -10931,7 +10730,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.0755963274231024,
-      "age": 87,
+      "age": 88,
       "rs_rating": 88
     },
     {
@@ -10947,7 +10746,7 @@
       "active": false,
       "ended": "2026-10-05",
       "since": -0.20497934686359742,
-      "age": 87,
+      "age": 88,
       "rs_rating": 37
     },
     {
@@ -10963,7 +10762,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.4139665483671272,
-      "age": 87,
+      "age": 88,
       "rs_rating": 33
     },
     {
@@ -10979,7 +10778,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.04440323399625168,
-      "age": 87,
+      "age": 88,
       "rs_rating": 88
     },
     {
@@ -10995,7 +10794,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": 0.006178514882525299,
-      "age": 87,
+      "age": 88,
       "rs_rating": 75
     },
     {
@@ -11011,7 +10810,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.0915272132110917,
-      "age": 88,
+      "age": 89,
       "rs_rating": 95
     },
     {
@@ -11027,7 +10826,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.07476637793742713,
-      "age": 88,
+      "age": 89,
       "rs_rating": 91
     },
     {
@@ -11043,7 +10842,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.019150387332476426,
-      "age": 88,
+      "age": 89,
       "rs_rating": 85
     },
     {
@@ -11059,7 +10858,7 @@
       "active": false,
       "ended": "2026-09-29",
       "since": 0.19032465947138788,
-      "age": 88,
+      "age": 89,
       "rs_rating": 94
     },
     {
@@ -11075,7 +10874,7 @@
       "active": false,
       "ended": "2026-09-29",
       "since": -0.38487677652433294,
-      "age": 88,
+      "age": 89,
       "rs_rating": null
     },
     {
@@ -11091,7 +10890,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.04974873317064321,
-      "age": 88,
+      "age": 89,
       "rs_rating": 89
     },
     {
@@ -11107,7 +10906,7 @@
       "active": false,
       "ended": "2026-09-29",
       "since": -0.04045879853281409,
-      "age": 88,
+      "age": 89,
       "rs_rating": 82
     },
     {
@@ -11123,7 +10922,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.08974717358388062,
-      "age": 88,
+      "age": 89,
       "rs_rating": null
     },
     {
@@ -11139,7 +10938,7 @@
       "active": false,
       "ended": "2026-10-06",
       "since": -0.038584880502003815,
-      "age": 88,
+      "age": 89,
       "rs_rating": 90
     },
     {
@@ -11155,7 +10954,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.011259359296239335,
-      "age": 88,
+      "age": 89,
       "rs_rating": 81
     },
     {
@@ -11171,7 +10970,7 @@
       "active": false,
       "ended": "2026-10-06",
       "since": -0.12280979984687734,
-      "age": 88,
+      "age": 89,
       "rs_rating": 82
     },
     {
@@ -11187,7 +10986,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": -0.17286145933010988,
-      "age": 88,
+      "age": 89,
       "rs_rating": 81
     },
     {
@@ -11203,7 +11002,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.20853660108887673,
-      "age": 88,
+      "age": 89,
       "rs_rating": 85
     },
     {
@@ -11219,7 +11018,7 @@
       "active": false,
       "ended": "2026-10-07",
       "since": 0.16892712505199303,
-      "age": 88,
+      "age": 89,
       "rs_rating": 93
     },
     {
@@ -11235,7 +11034,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.06242788822950085,
-      "age": 88,
+      "age": 89,
       "rs_rating": 78
     },
     {
@@ -11251,7 +11050,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.3319246123534383,
-      "age": 88,
+      "age": 89,
       "rs_rating": 74
     },
     {
@@ -11267,7 +11066,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.03950423387164814,
-      "age": 89,
+      "age": 90,
       "rs_rating": 83
     },
     {
@@ -11283,7 +11082,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": -0.07746961376647532,
-      "age": 89,
+      "age": 90,
       "rs_rating": 84
     },
     {
@@ -11299,7 +11098,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.008474554353937958,
-      "age": 89,
+      "age": 90,
       "rs_rating": 87
     },
     {
@@ -11315,7 +11114,7 @@
       "active": false,
       "ended": "2026-10-05",
       "since": -0.16162538238657942,
-      "age": 89,
+      "age": 90,
       "rs_rating": 66
     },
     {
@@ -11331,7 +11130,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.2507517927365256,
-      "age": 89,
+      "age": 90,
       "rs_rating": 21
     },
     {
@@ -11347,7 +11146,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.22661797618924717,
-      "age": 89,
+      "age": 90,
       "rs_rating": 37
     },
     {
@@ -11363,7 +11162,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.20347089365000104,
-      "age": 89,
+      "age": 90,
       "rs_rating": 79
     },
     {
@@ -11379,7 +11178,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.20347089365000104,
-      "age": 89,
+      "age": 90,
       "rs_rating": 79
     },
     {
@@ -11395,7 +11194,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.19033390689478535,
-      "age": 89,
+      "age": 90,
       "rs_rating": 46
     },
     {
@@ -11411,7 +11210,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.06243393335376979,
-      "age": 89,
+      "age": 90,
       "rs_rating": 86
     },
     {
@@ -11427,7 +11226,7 @@
       "active": false,
       "ended": "2026-10-14",
       "since": -0.16420116456615663,
-      "age": 89,
+      "age": 90,
       "rs_rating": 79
     },
     {
@@ -11443,7 +11242,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.2070426325826984,
-      "age": 89,
+      "age": 90,
       "rs_rating": 35
     },
     {
@@ -11459,7 +11258,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.06576027428206466,
-      "age": 89,
+      "age": 90,
       "rs_rating": 76
     },
     {
@@ -11475,7 +11274,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.03537062844249794,
-      "age": 89,
+      "age": 90,
       "rs_rating": 84
     },
     {
@@ -11491,7 +11290,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.23306186185320799,
-      "age": 89,
+      "age": 90,
       "rs_rating": 66
     },
     {
@@ -11507,7 +11306,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": 0.2021500093215065,
-      "age": 89,
+      "age": 90,
       "rs_rating": 97
     },
     {
@@ -11523,7 +11322,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.21386628302062083,
-      "age": 89,
+      "age": 90,
       "rs_rating": 62
     },
     {
@@ -11539,7 +11338,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.17204541019548425,
-      "age": 89,
+      "age": 90,
       "rs_rating": null
     },
     {
@@ -11555,7 +11354,7 @@
       "active": false,
       "ended": "2026-10-27",
       "since": -0.03449218007109778,
-      "age": 89,
+      "age": 90,
       "rs_rating": 92
     },
     {
@@ -11571,7 +11370,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.10065323459565334,
-      "age": 89,
+      "age": 90,
       "rs_rating": 69
     },
     {
@@ -11582,12 +11381,12 @@
       "date": "2026-09-27",
       "price": 546.1500244140625,
       "detail": "Cleared every entry rule \u00b7 rank 266",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "last_price": 745.7000122070312,
       "active": true,
       "ended": null,
       "since": 0.3653757738215908,
-      "age": 89,
+      "age": 90,
       "rs_rating": 94
     },
     {
@@ -11603,7 +11402,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.11633639954011143,
-      "age": 89,
+      "age": 90,
       "rs_rating": 55
     },
     {
@@ -11619,7 +11418,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.12994283506839976,
-      "age": 89,
+      "age": 90,
       "rs_rating": 52
     },
     {
@@ -11635,7 +11434,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.0603390330794763,
-      "age": 89,
+      "age": 90,
       "rs_rating": 79
     },
     {
@@ -11651,7 +11450,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.05936371167411614,
-      "age": 89,
+      "age": 90,
       "rs_rating": 81
     },
     {
@@ -11667,7 +11466,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.24686751997419587,
-      "age": 89,
+      "age": 90,
       "rs_rating": 31
     },
     {
@@ -11683,7 +11482,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": -0.02862748256080494,
-      "age": 89,
+      "age": 90,
       "rs_rating": 92
     },
     {
@@ -11699,7 +11498,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.5122194936935727,
-      "age": 89,
+      "age": 90,
       "rs_rating": 98
     },
     {
@@ -11715,7 +11514,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.14479600362369371,
-      "age": 89,
+      "age": 90,
       "rs_rating": 64
     },
     {
@@ -11731,7 +11530,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.12143859878560426,
-      "age": 89,
+      "age": 90,
       "rs_rating": 91
     },
     {
@@ -11747,7 +11546,7 @@
       "active": false,
       "ended": "2026-10-23",
       "since": -0.1709233890399029,
-      "age": 89,
+      "age": 90,
       "rs_rating": 59
     },
     {
@@ -11763,7 +11562,7 @@
       "active": false,
       "ended": "2026-09-29",
       "since": -0.29369319568980823,
-      "age": 89,
+      "age": 90,
       "rs_rating": 26
     },
     {
@@ -11779,7 +11578,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.1873862947240752,
-      "age": 89,
+      "age": 90,
       "rs_rating": null
     },
     {
@@ -11795,7 +11594,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.20192539480281269,
-      "age": 89,
+      "age": 90,
       "rs_rating": 63
     },
     {
@@ -11811,7 +11610,7 @@
       "active": false,
       "ended": "2026-10-05",
       "since": 0.029425690700939366,
-      "age": 89,
+      "age": 90,
       "rs_rating": 83
     },
     {
@@ -11827,7 +11626,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.37871216795015017,
-      "age": 89,
+      "age": 90,
       "rs_rating": 39
     },
     {
@@ -11843,7 +11642,7 @@
       "active": true,
       "ended": null,
       "since": 0.46969419809989477,
-      "age": 89,
+      "age": 90,
       "rs_rating": null
     },
     {
@@ -11859,7 +11658,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.04565174769267866,
-      "age": 89,
+      "age": 90,
       "rs_rating": 80
     },
     {
@@ -11875,7 +11674,7 @@
       "active": false,
       "ended": "2026-10-14",
       "since": 0.3900136747258951,
-      "age": 89,
+      "age": 90,
       "rs_rating": 99
     },
     {
@@ -11891,7 +11690,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.6661758389809577,
-      "age": 89,
+      "age": 90,
       "rs_rating": 2
     },
     {
@@ -11907,7 +11706,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.19246943780112913,
-      "age": 89,
+      "age": 90,
       "rs_rating": 89
     },
     {
@@ -11923,7 +11722,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.17888290101732995,
-      "age": 89,
+      "age": 90,
       "rs_rating": 67
     },
     {
@@ -11939,7 +11738,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.17411004672789798,
-      "age": 89,
+      "age": 90,
       "rs_rating": 97
     },
     {
@@ -11955,7 +11754,7 @@
       "active": false,
       "ended": "2026-09-29",
       "since": 0.192272105675108,
-      "age": 89,
+      "age": 90,
       "rs_rating": 97
     },
     {
@@ -11971,7 +11770,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.13794147899768483,
-      "age": 89,
+      "age": 90,
       "rs_rating": 77
     },
     {
@@ -11987,7 +11786,7 @@
       "active": false,
       "ended": "2026-10-23",
       "since": -0.1621185507767705,
-      "age": 89,
+      "age": 90,
       "rs_rating": 71
     },
     {
@@ -12003,7 +11802,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.23720075163539744,
-      "age": 89,
+      "age": 90,
       "rs_rating": 65
     },
     {
@@ -12019,7 +11818,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.26315789473684215,
-      "age": 89,
+      "age": 90,
       "rs_rating": 65
     },
     {
@@ -12035,7 +11834,7 @@
       "active": false,
       "ended": "2026-10-06",
       "since": -0.06952180144846154,
-      "age": 89,
+      "age": 90,
       "rs_rating": 84
     },
     {
@@ -12051,7 +11850,7 @@
       "active": false,
       "ended": "2026-10-13",
       "since": 0.11648433329167274,
-      "age": 89,
+      "age": 90,
       "rs_rating": 95
     },
     {
@@ -12067,7 +11866,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.2893352519239989,
-      "age": 89,
+      "age": 90,
       "rs_rating": 90
     },
     {
@@ -12083,7 +11882,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": 0.2893352519239989,
-      "age": 89,
+      "age": 90,
       "rs_rating": 90
     },
     {
@@ -12099,7 +11898,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.14534929138017394,
-      "age": 89,
+      "age": 90,
       "rs_rating": 81
     },
     {
@@ -12115,7 +11914,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.29150599565269575,
-      "age": 89,
+      "age": 90,
       "rs_rating": 32
     },
     {
@@ -12131,8 +11930,8 @@
       "active": false,
       "ended": "2026-10-05",
       "since": -0.19049663948048445,
-      "age": 89,
-      "rs_rating": 50
+      "age": 90,
+      "rs_rating": 51
     },
     {
       "type": "Entry",
@@ -12147,7 +11946,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.20358742209537717,
-      "age": 89,
+      "age": 90,
       "rs_rating": 53
     },
     {
@@ -12163,7 +11962,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.3014069542882445,
-      "age": 89,
+      "age": 90,
       "rs_rating": 97
     },
     {
@@ -12179,7 +11978,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.2791519474321247,
-      "age": 89,
+      "age": 90,
       "rs_rating": 17
     },
     {
@@ -12195,7 +11994,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.10353956716876911,
-      "age": 89,
+      "age": 90,
       "rs_rating": 86
     },
     {
@@ -12211,7 +12010,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.016621232759961746,
-      "age": 89,
+      "age": 90,
       "rs_rating": 83
     },
     {
@@ -12227,7 +12026,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": -0.0408563501957222,
-      "age": 89,
+      "age": 90,
       "rs_rating": 89
     },
     {
@@ -12243,7 +12042,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.034738085352038595,
-      "age": 89,
+      "age": 90,
       "rs_rating": 74
     },
     {
@@ -12259,7 +12058,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.20266194426209694,
-      "age": 89,
+      "age": 90,
       "rs_rating": 95
     },
     {
@@ -12275,7 +12074,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.08862994751467768,
-      "age": 89,
+      "age": 90,
       "rs_rating": 93
     },
     {
@@ -12291,7 +12090,7 @@
       "active": false,
       "ended": "2026-09-29",
       "since": 0.39845069602189986,
-      "age": 89,
+      "age": 90,
       "rs_rating": 95
     },
     {
@@ -12307,7 +12106,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.08195957288852918,
-      "age": 89,
+      "age": 90,
       "rs_rating": 77
     },
     {
@@ -12323,7 +12122,7 @@
       "active": true,
       "ended": null,
       "since": -0.12398612496130557,
-      "age": 89,
+      "age": 90,
       "rs_rating": null
     },
     {
@@ -12339,7 +12138,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.17602587139262904,
-      "age": 89,
+      "age": 90,
       "rs_rating": 68
     },
     {
@@ -12355,7 +12154,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.12277847988539281,
-      "age": 89,
+      "age": 90,
       "rs_rating": 91
     },
     {
@@ -12371,7 +12170,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.04567334869783379,
-      "age": 89,
+      "age": 90,
       "rs_rating": 81
     },
     {
@@ -12387,7 +12186,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.1611515546620116,
-      "age": 89,
+      "age": 90,
       "rs_rating": 79
     },
     {
@@ -12403,7 +12202,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.05003024098376141,
-      "age": 89,
+      "age": 90,
       "rs_rating": 95
     },
     {
@@ -12419,7 +12218,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.10488264056998242,
-      "age": 89,
+      "age": 90,
       "rs_rating": 61
     },
     {
@@ -12435,7 +12234,7 @@
       "active": false,
       "ended": "2026-10-13",
       "since": -0.25717582880941636,
-      "age": 89,
+      "age": 90,
       "rs_rating": 29
     },
     {
@@ -12451,7 +12250,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.20720615002192377,
-      "age": 89,
+      "age": 90,
       "rs_rating": 64
     },
     {
@@ -12467,7 +12266,7 @@
       "active": false,
       "ended": "2026-10-05",
       "since": -0.25361558556307306,
-      "age": 89,
+      "age": 90,
       "rs_rating": 30
     },
     {
@@ -12483,7 +12282,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.25361558556307306,
-      "age": 89,
+      "age": 90,
       "rs_rating": 30
     },
     {
@@ -12499,7 +12298,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": 0.168969696969697,
-      "age": 89,
+      "age": 90,
       "rs_rating": 98
     },
     {
@@ -12515,7 +12314,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.20993778971043964,
-      "age": 89,
+      "age": 90,
       "rs_rating": 37
     },
     {
@@ -12531,7 +12330,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.005685651477042586,
-      "age": 89,
+      "age": 90,
       "rs_rating": 80
     },
     {
@@ -12547,7 +12346,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.18882267094937588,
-      "age": 89,
+      "age": 90,
       "rs_rating": 66
     },
     {
@@ -12563,7 +12362,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.20426037659329943,
-      "age": 89,
+      "age": 90,
       "rs_rating": 47
     },
     {
@@ -12579,7 +12378,7 @@
       "active": false,
       "ended": "2026-11-06",
       "since": 0.32033750249878556,
-      "age": 89,
+      "age": 90,
       "rs_rating": 97
     },
     {
@@ -12595,7 +12394,7 @@
       "active": false,
       "ended": "2026-09-29",
       "since": -0.7340407057249616,
-      "age": 89,
+      "age": 90,
       "rs_rating": 96
     },
     {
@@ -12611,7 +12410,7 @@
       "active": false,
       "ended": "2026-10-14",
       "since": 0.12622416795744074,
-      "age": 89,
+      "age": 90,
       "rs_rating": 78
     },
     {
@@ -12627,7 +12426,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.10548220621071269,
-      "age": 89,
+      "age": 90,
       "rs_rating": 77
     },
     {
@@ -12643,7 +12442,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.1495067374054092,
-      "age": 89,
+      "age": 90,
       "rs_rating": 57
     },
     {
@@ -12659,7 +12458,7 @@
       "active": false,
       "ended": "2026-10-14",
       "since": -0.1495067374054092,
-      "age": 89,
+      "age": 90,
       "rs_rating": 57
     },
     {
@@ -12675,7 +12474,7 @@
       "active": false,
       "ended": "2026-11-10",
       "since": -0.06613226452905807,
-      "age": 89,
+      "age": 90,
       "rs_rating": 78
     },
     {
@@ -12691,7 +12490,7 @@
       "active": false,
       "ended": "2026-10-13",
       "since": 0.07090792059418893,
-      "age": 89,
+      "age": 90,
       "rs_rating": 91
     },
     {
@@ -12707,7 +12506,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.09116512798014154,
-      "age": 89,
+      "age": 90,
       "rs_rating": 84
     },
     {
@@ -12723,7 +12522,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.09459399135492297,
-      "age": 89,
+      "age": 90,
       "rs_rating": 78
     },
     {
@@ -12739,7 +12538,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": -0.05104298889437697,
-      "age": 89,
+      "age": 90,
       "rs_rating": 49
     },
     {
@@ -12755,7 +12554,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.21109493393418988,
-      "age": 89,
+      "age": 90,
       "rs_rating": 72
     },
     {
@@ -12771,7 +12570,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": -0.08470150688031763,
-      "age": 89,
+      "age": 90,
       "rs_rating": 72
     },
     {
@@ -12787,7 +12586,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.09052162573272848,
-      "age": 89,
+      "age": 90,
       "rs_rating": 67
     },
     {
@@ -12803,7 +12602,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.2406582046236544,
-      "age": 89,
+      "age": 90,
       "rs_rating": 86
     },
     {
@@ -12819,7 +12618,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.24851676470408857,
-      "age": 89,
+      "age": 90,
       "rs_rating": 68
     },
     {
@@ -12835,7 +12634,7 @@
       "active": false,
       "ended": "2026-09-29",
       "since": -0.1571840076216624,
-      "age": 89,
+      "age": 90,
       "rs_rating": 76
     },
     {
@@ -12851,7 +12650,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": 0.15961903318590487,
-      "age": 89,
+      "age": 90,
       "rs_rating": 85
     },
     {
@@ -12867,7 +12666,7 @@
       "active": false,
       "ended": "2026-10-13",
       "since": -0.22001184379363603,
-      "age": 89,
+      "age": 90,
       "rs_rating": 64
     },
     {
@@ -12883,7 +12682,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.22001184379363603,
-      "age": 89,
+      "age": 90,
       "rs_rating": 64
     },
     {
@@ -12899,7 +12698,7 @@
       "active": false,
       "ended": "2026-11-03",
       "since": -0.13576933447599482,
-      "age": 89,
+      "age": 90,
       "rs_rating": 85
     },
     {
@@ -12915,7 +12714,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": 0.21098166340333835,
-      "age": 89,
+      "age": 90,
       "rs_rating": 86
     },
     {
@@ -12931,7 +12730,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.13061020069058293,
-      "age": 89,
+      "age": 90,
       "rs_rating": 54
     },
     {
@@ -12947,7 +12746,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.13273565515583352,
-      "age": 89,
+      "age": 90,
       "rs_rating": 78
     },
     {
@@ -12963,7 +12762,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.04526626521444599,
-      "age": 89,
+      "age": 90,
       "rs_rating": 78
     },
     {
@@ -12979,7 +12778,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.33269869229052274,
-      "age": 89,
+      "age": 90,
       "rs_rating": 22
     },
     {
@@ -12995,7 +12794,7 @@
       "active": false,
       "ended": "2026-10-07",
       "since": -0.19290863709929407,
-      "age": 89,
+      "age": 90,
       "rs_rating": 77
     },
     {
@@ -13011,7 +12810,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": 0.0686287883199177,
-      "age": 89,
+      "age": 90,
       "rs_rating": 92
     },
     {
@@ -13027,7 +12826,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.15250930821716668,
-      "age": 89,
+      "age": 90,
       "rs_rating": 93
     },
     {
@@ -13043,7 +12842,7 @@
       "active": false,
       "ended": "2026-09-29",
       "since": -0.035221348968254906,
-      "age": 89,
+      "age": 90,
       "rs_rating": 89
     },
     {
@@ -13059,7 +12858,7 @@
       "active": false,
       "ended": "2026-10-23",
       "since": 0.0392065690332426,
-      "age": 89,
+      "age": 90,
       "rs_rating": 76
     },
     {
@@ -13075,7 +12874,7 @@
       "active": false,
       "ended": "2026-10-07",
       "since": -0.061224489795918324,
-      "age": 89,
+      "age": 90,
       "rs_rating": 69
     },
     {
@@ -13091,7 +12890,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": -0.3150112974990251,
-      "age": 89,
+      "age": 90,
       "rs_rating": 45
     },
     {
@@ -13107,7 +12906,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.041497472625977694,
-      "age": 89,
+      "age": 90,
       "rs_rating": 87
     },
     {
@@ -13123,7 +12922,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.041497472625977694,
-      "age": 89,
+      "age": 90,
       "rs_rating": 87
     },
     {
@@ -13139,7 +12938,7 @@
       "active": false,
       "ended": "2026-10-14",
       "since": -0.3532114713292217,
-      "age": 89,
+      "age": 90,
       "rs_rating": 56
     },
     {
@@ -13155,7 +12954,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.17131330595778405,
-      "age": 89,
+      "age": 90,
       "rs_rating": 63
     },
     {
@@ -13171,7 +12970,7 @@
       "active": false,
       "ended": "2026-10-23",
       "since": 0.2624695115936031,
-      "age": 89,
+      "age": 90,
       "rs_rating": 94
     },
     {
@@ -13187,7 +12986,7 @@
       "active": false,
       "ended": "2026-10-22",
       "since": 0.12202539344636198,
-      "age": 89,
+      "age": 90,
       "rs_rating": 88
     },
     {
@@ -13203,7 +13002,7 @@
       "active": false,
       "ended": "2026-10-05",
       "since": -0.2394356443352904,
-      "age": 89,
+      "age": 90,
       "rs_rating": 70
     },
     {
@@ -13219,7 +13018,7 @@
       "active": false,
       "ended": "2026-10-20",
       "since": -0.2346690481656556,
-      "age": 89,
+      "age": 90,
       "rs_rating": 75
     },
     {
@@ -13235,7 +13034,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.00021474361368745143,
-      "age": 89,
+      "age": 90,
       "rs_rating": 97
     },
     {
@@ -13251,7 +13050,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.38038058994890345,
-      "age": 89,
+      "age": 90,
       "rs_rating": 61
     },
     {
@@ -13267,7 +13066,7 @@
       "active": false,
       "ended": "2026-09-29",
       "since": -0.11843733172040272,
-      "age": 89,
+      "age": 90,
       "rs_rating": null
     },
     {
@@ -13283,7 +13082,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": -0.060792356910547296,
-      "age": 89,
+      "age": 90,
       "rs_rating": 64
     },
     {
@@ -13299,7 +13098,7 @@
       "active": false,
       "ended": "2026-09-30",
       "since": -0.3072554998592043,
-      "age": 89,
+      "age": 90,
       "rs_rating": 35
     },
     {
@@ -13315,7 +13114,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": -0.1150364469102283,
-      "age": 89,
+      "age": 90,
       "rs_rating": 68
     },
     {
@@ -13331,7 +13130,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.1150364469102283,
-      "age": 89,
+      "age": 90,
       "rs_rating": 68
     },
     {
@@ -13347,7 +13146,7 @@
       "active": false,
       "ended": "2026-10-13",
       "since": -0.06801264780375216,
-      "age": 89,
+      "age": 90,
       "rs_rating": 95
     },
     {
@@ -13363,7 +13162,7 @@
       "active": false,
       "ended": "2026-10-07",
       "since": -0.4386689276599378,
-      "age": 89,
+      "age": 90,
       "rs_rating": 94
     },
     {
@@ -13379,7 +13178,7 @@
       "active": false,
       "ended": "2026-10-16",
       "since": -0.10939446290158883,
-      "age": 89,
+      "age": 90,
       "rs_rating": null
     },
     {
@@ -13395,7 +13194,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": 0.1375026514988571,
-      "age": 89,
+      "age": 90,
       "rs_rating": 88
     },
     {
@@ -13411,7 +13210,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": 0.020184668241357118,
-      "age": 89,
+      "age": 90,
       "rs_rating": 96
     },
     {
@@ -13427,7 +13226,7 @@
       "active": false,
       "ended": "2026-09-28",
       "since": -0.41373652033412356,
-      "age": 89,
+      "age": 90,
       "rs_rating": 15
     },
     {
@@ -13443,7 +13242,7 @@
       "active": false,
       "ended": "2026-10-13",
       "since": -0.22433209863707237,
-      "age": 89,
+      "age": 90,
       "rs_rating": 76
     },
     {
@@ -13459,7 +13258,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.16961513647085347,
-      "age": 89,
+      "age": 90,
       "rs_rating": 41
     },
     {
@@ -13475,7 +13274,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.16961513647085347,
-      "age": 89,
+      "age": 90,
       "rs_rating": 41
     },
     {
@@ -13491,7 +13290,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.09834508730896907,
-      "age": 89,
+      "age": 90,
       "rs_rating": 87
     },
     {
@@ -13507,7 +13306,7 @@
       "active": false,
       "ended": "2026-10-13",
       "since": 0.17235068281848598,
-      "age": 89,
+      "age": 90,
       "rs_rating": 95
     },
     {
@@ -13523,7 +13322,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.19070138274434612,
-      "age": 89,
+      "age": 90,
       "rs_rating": 42
     },
     {
@@ -13539,7 +13338,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": 0.1798528855846775,
-      "age": 89,
+      "age": 90,
       "rs_rating": 96
     },
     {
@@ -13555,7 +13354,7 @@
       "active": false,
       "ended": "2026-10-05",
       "since": 0.25469043678146863,
-      "age": 89,
+      "age": 90,
       "rs_rating": 92
     },
     {
@@ -13571,7 +13370,7 @@
       "active": false,
       "ended": "2026-10-01",
       "since": -0.19769357201384874,
-      "age": 89,
+      "age": 90,
       "rs_rating": 70
     },
     {
@@ -13587,7 +13386,7 @@
       "active": false,
       "ended": "2026-10-15",
       "since": 0.07875426178758271,
-      "age": 89,
+      "age": 90,
       "rs_rating": 83
     },
     {
@@ -13603,7 +13402,7 @@
       "active": false,
       "ended": "2026-10-08",
       "since": 0.29381085772926085,
-      "age": 89,
+      "age": 90,
       "rs_rating": 94
     }
   ],
