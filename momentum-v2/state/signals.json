@@ -5416,7 +5416,7 @@
   "price": 4978.60009765625,
   "detail": "Cleared every entry rule \u00b7 rank 238",
   "last_seen": "2026-11-24",
-  "last_price": 5556.2001953125,
+  "last_price": 5519.89990234375,
   "active": false,
   "ended": "2026-11-25"
  },
@@ -6455,8 +6455,8 @@
   "date": "2026-12-08",
   "price": 5180.2998046875,
   "detail": "Cleared every entry rule \u00b7 rank 256",
-  "last_seen": "2026-12-15",
-  "last_price": 5556.2001953125,
+  "last_seen": "2026-12-30",
+  "last_price": 5519.89990234375,
   "active": true,
   "ended": null
  },

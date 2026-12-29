@@ -42903,7 +42903,7 @@
     "sector": "Industrials",
     "price": 2887.1,
     "mcap": 1717,
-    "rank": 13,
+    "rank": 12,
     "rs": 94
    },
    {
@@ -42912,7 +42912,7 @@
     "sector": "Industrials",
     "price": 1060.4,
     "mcap": 1712,
-    "rank": 14,
+    "rank": 13,
     "rs": 92
    },
    {
@@ -42939,7 +42939,7 @@
     "sector": "Basic Materials",
     "price": 182.29,
     "mcap": 5366,
-    "rank": 29,
+    "rank": 28,
     "rs": 94
    },
    {
@@ -42952,15 +42952,6 @@
     "rs": 86
    },
    {
-    "symbol": "ENGINERSIN",
-    "name": "ENGINEERS INDIA LTD",
-    "sector": "Industrials",
-    "price": 341.15,
-    "mcap": 18418,
-    "rank": 31,
-    "rs": 91
-   },
-   {
     "symbol": "UNIMECH",
     "name": "UNIMECH AEROSPACE N MFG L",
     "sector": "Industrials",
@@ -42968,6 +42959,15 @@
     "mcap": 9736,
     "rank": 32,
     "rs": 96
+   },
+   {
+    "symbol": "ENGINERSIN",
+    "name": "ENGINEERS INDIA LTD",
+    "sector": "Industrials",
+    "price": 341.15,
+    "mcap": 19286,
+    "rank": 33,
+    "rs": 91
    },
    {
     "symbol": "CARRARO",
@@ -42992,7 +42992,7 @@
     "name": "KNOWLEDGE MARINE & EN W L",
     "sector": "Industrials",
     "price": 741.9,
-    "mcap": 9238,
+    "mcap": 9237,
     "rank": 44,
     "rs": 96
    },
@@ -43001,7 +43001,7 @@
     "name": "GOKALDAS EXPORTS LTD.",
     "sector": "Consumer Cyclical",
     "price": 921.75,
-    "mcap": 6770,
+    "mcap": 6780,
     "rank": 48,
     "rs": 83
    },
@@ -43020,7 +43020,7 @@
     "sector": "Industrials",
     "price": 176.45,
     "mcap": 3231,
-    "rank": 51,
+    "rank": 50,
     "rs": 94
    },
    {
@@ -43047,7 +43047,7 @@
     "sector": "Consumer Cyclical",
     "price": 4467.4,
     "mcap": 5422,
-    "rank": 60,
+    "rank": 59,
     "rs": 91
    },
    {
@@ -43060,22 +43060,22 @@
     "rs": 86
    },
    {
-    "symbol": "AJAXENGG",
-    "name": "AJAX ENGINEERING LIMITED",
-    "sector": "Industrials",
-    "price": 719.4,
-    "mcap": 8402,
-    "rank": 69,
-    "rs": 85
-   },
-   {
     "symbol": "INDGN",
     "name": "INDEGENE LIMITED",
     "sector": "Healthcare",
     "price": 711.05,
     "mcap": 17447,
-    "rank": 70,
+    "rank": 69,
     "rs": 86
+   },
+   {
+    "symbol": "AJAXENGG",
+    "name": "AJAX ENGINEERING LIMITED",
+    "sector": "Industrials",
+    "price": 719.4,
+    "mcap": 8402,
+    "rank": 70,
+    "rs": 85
    },
    {
     "symbol": "DIFFNKG",
@@ -43084,16 +43084,7 @@
     "price": 499.25,
     "mcap": 1679,
     "rank": 75,
-    "rs": 91
-   },
-   {
-    "symbol": "VSSL",
-    "name": "VARDHMAN SPC STEEL LTD",
-    "sector": "Basic Materials",
-    "price": 424.05,
-    "mcap": 4058,
-    "rank": 77,
-    "rs": 88
+    "rs": 90
    },
    {
     "symbol": "DATAPATTNS",
@@ -43101,8 +43092,17 @@
     "sector": "Industrials",
     "price": 5192.0,
     "mcap": 28409,
-    "rank": 78,
+    "rank": 77,
     "rs": 90
+   },
+   {
+    "symbol": "VSSL",
+    "name": "VARDHMAN SPC STEEL LTD",
+    "sector": "Basic Materials",
+    "price": 424.05,
+    "mcap": 4058,
+    "rank": 78,
+    "rs": 87
    },
    {
     "symbol": "BEML",
@@ -43110,7 +43110,7 @@
     "sector": "Industrials",
     "price": 2411.7,
     "mcap": 20174,
-    "rank": 81,
+    "rank": 80,
     "rs": 87
    },
    {
@@ -43119,7 +43119,7 @@
     "sector": "Consumer Defensive",
     "price": 574.3,
     "mcap": 18451,
-    "rank": 87,
+    "rank": 86,
     "rs": 95
    },
    {
@@ -43182,7 +43182,7 @@
     "sector": "Technology",
     "price": 4497.5,
     "mcap": 49972,
-    "rank": 105,
+    "rank": 106,
     "rs": 85
    },
    {
@@ -43190,8 +43190,8 @@
     "name": "KRISHANA PHOSCHEM LIMITED",
     "sector": "Basic Materials",
     "price": 250.36,
-    "mcap": 7566,
-    "rank": 113,
+    "mcap": 7991,
+    "rank": 118,
     "rs": 98
    },
    {
@@ -43208,8 +43208,8 @@
     "name": "JUBILANT PHARMOVA LTD",
     "sector": "Healthcare",
     "price": 1170.35,
-    "mcap": 18636,
-    "rank": 124,
+    "mcap": 18443,
+    "rank": 121,
     "rs": 79
    },
    {
@@ -43218,7 +43218,7 @@
     "sector": "Industrials",
     "price": 912.5,
     "mcap": 16369,
-    "rank": 125,
+    "rank": 124,
     "rs": 93
    },
    {
@@ -43227,7 +43227,7 @@
     "sector": "Industrials",
     "price": 1400.1,
     "mcap": 14516,
-    "rank": 128,
+    "rank": 126,
     "rs": 90
    },
    {
@@ -43244,7 +43244,7 @@
     "name": "INOX INDIA LIMITED",
     "sector": "Industrials",
     "price": 2678.8,
-    "mcap": 24635,
+    "mcap": 24439,
     "rank": 136,
     "rs": 96
    },
@@ -43308,7 +43308,7 @@
     "sector": "Consumer Cyclical",
     "price": 2719.0,
     "mcap": 16620,
-    "rank": 168,
+    "rank": 169,
     "rs": 95
    },
    {
@@ -43357,22 +43357,31 @@
     "rs": 87
    },
    {
-    "symbol": "JYOTICNC",
-    "name": "JYOTI CNC AUTOMATION LTD",
-    "sector": "Industrials",
-    "price": 1183.5,
-    "mcap": 26695,
-    "rank": 187,
-    "rs": 85
-   },
-   {
     "symbol": "AGARWALEYE",
     "name": "DR AGARWALS HEALTH CARE L",
     "sector": "Healthcare",
     "price": 581.8,
     "mcap": 19702,
-    "rank": 188,
+    "rank": 187,
     "rs": 80
+   },
+   {
+    "symbol": "JYOTICNC",
+    "name": "JYOTI CNC AUTOMATION LTD",
+    "sector": "Industrials",
+    "price": 1183.5,
+    "mcap": 26927,
+    "rank": 188,
+    "rs": 85
+   },
+   {
+    "symbol": "FLUOROCHEM",
+    "name": "GUJARAT FLUOROCHEM LTD",
+    "sector": "Basic Materials",
+    "price": 5519.9,
+    "mcap": 57716,
+    "rank": 193,
+    "rs": 91
    },
    {
     "symbol": "PETRONET",
@@ -43380,7 +43389,7 @@
     "sector": "Energy",
     "price": 344.8,
     "mcap": 50625,
-    "rank": 193,
+    "rank": 194,
     "rs": 82
    },
    {
@@ -43388,8 +43397,8 @@
     "name": "GLAND PHARMA LIMITED",
     "sector": "Healthcare",
     "price": 3338.6,
-    "mcap": 54920,
-    "rank": 194,
+    "mcap": 54869,
+    "rank": 195,
     "rs": 94
    },
    {
@@ -43398,7 +43407,7 @@
     "sector": "Energy",
     "price": 1543.0,
     "mcap": 59291,
-    "rank": 197,
+    "rank": 198,
     "rs": 96
    }
   ],
@@ -43409,7 +43418,7 @@
     "sector": "Industrials",
     "price": 1060.4,
     "mcap": 1712,
-    "rank": 14,
+    "rank": 13,
     "rs": 92
    },
    {
@@ -43417,8 +43426,8 @@
     "name": "FIEM INDUSTRIES LIMITED",
     "sector": "Consumer Cyclical",
     "price": 2107.0,
-    "mcap": 5345,
-    "rank": 35,
+    "mcap": 5589,
+    "rank": 37,
     "rs": 63
    },
    {
@@ -43426,8 +43435,8 @@
     "name": "GHCL LIMITED",
     "sector": "Basic Materials",
     "price": 450.05,
-    "mcap": 4153,
-    "rank": 52,
+    "mcap": 4130,
+    "rank": 53,
     "rs": 58
    },
    {
@@ -43454,7 +43463,7 @@
     "sector": "Basic Materials",
     "price": 568.25,
     "mcap": 6916,
-    "rank": 71,
+    "rank": 72,
     "rs": 73
    },
    {
@@ -43481,8 +43490,8 @@
     "sector": "Industrials",
     "price": 274.17,
     "mcap": 11379,
-    "rank": 96,
-    "rs": 72
+    "rank": 97,
+    "rs": 71
    },
    {
     "symbol": "PRIVISCL",
@@ -43498,8 +43507,8 @@
     "name": "JUBILANT PHARMOVA LTD",
     "sector": "Healthcare",
     "price": 1170.35,
-    "mcap": 18636,
-    "rank": 124,
+    "mcap": 18443,
+    "rank": 121,
     "rs": 79
    },
    {
@@ -43517,7 +43526,7 @@
     "sector": "Consumer Defensive",
     "price": 1080.4,
     "mcap": 6556,
-    "rank": 142,
+    "rank": 143,
     "rs": 56
    },
    {
@@ -43534,7 +43543,7 @@
     "name": "ITC HOTELS LIMITED",
     "sector": "Consumer Cyclical",
     "price": 196.74,
-    "mcap": 40937,
+    "mcap": 41142,
     "rank": 164,
     "rs": 78
    },
@@ -43545,14 +43554,14 @@
     "price": 437.3,
     "mcap": 27002,
     "rank": 170,
-    "rs": 63
+    "rs": 62
    },
    {
     "symbol": "FORCEMOT",
     "name": "FORCE MOTORS LIMITED",
     "sector": "Consumer Cyclical",
     "price": 26625.0,
-    "mcap": 34680,
+    "mcap": 35470,
     "rank": 189,
     "rs": 91
    },
@@ -43581,7 +43590,7 @@
     "name": "GRAND OAK CANYONS DIST L",
     "sector": "Financial Services",
     "price": 68.34,
-    "mcap": 3386,
+    "mcap": 3369,
     "rank": null,
     "rs": 97
    },
