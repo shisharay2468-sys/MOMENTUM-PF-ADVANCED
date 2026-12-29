@@ -42903,7 +42903,7 @@
     "sector": "Industrials",
     "price": 2887.1,
     "mcap": 1717,
-    "rank": 12,
+    "rank": 13,
     "rs": 94
    },
    {
@@ -42912,7 +42912,7 @@
     "sector": "Industrials",
     "price": 1060.4,
     "mcap": 1712,
-    "rank": 13,
+    "rank": 14,
     "rs": 92
    },
    {
@@ -42921,7 +42921,7 @@
     "sector": "Industrials",
     "price": 192.62,
     "mcap": 1652,
-    "rank": 18,
+    "rank": 19,
     "rs": 96
    },
    {
@@ -42930,7 +42930,7 @@
     "sector": "Healthcare",
     "price": 532.3,
     "mcap": 4853,
-    "rank": 23,
+    "rank": 24,
     "rs": 88
    },
    {
@@ -42984,7 +42984,7 @@
     "sector": "Consumer Defensive",
     "price": 38.39,
     "mcap": 1904,
-    "rank": 35,
+    "rank": 34,
     "rs": 94
    },
    {
@@ -42997,22 +42997,22 @@
     "rs": 96
    },
    {
-    "symbol": "GOKEX",
-    "name": "GOKALDAS EXPORTS LTD.",
-    "sector": "Consumer Cyclical",
-    "price": 921.75,
-    "mcap": 6780,
-    "rank": 47,
-    "rs": 83
-   },
-   {
     "symbol": "SYNCOMF",
     "name": "SYNCOM FORMU (I) LTD",
     "sector": "Healthcare",
     "price": 28.62,
     "mcap": 3028,
-    "rank": 48,
+    "rank": 47,
     "rs": 98
+   },
+   {
+    "symbol": "GOKEX",
+    "name": "GOKALDAS EXPORTS LTD.",
+    "sector": "Consumer Cyclical",
+    "price": 921.75,
+    "mcap": 6780,
+    "rank": 48,
+    "rs": 83
    },
    {
     "symbol": "BLSE",
@@ -43038,7 +43038,7 @@
     "sector": "Consumer Cyclical",
     "price": 820.15,
     "mcap": 19844,
-    "rank": 57,
+    "rank": 58,
     "rs": 86
    },
    {
@@ -43047,7 +43047,7 @@
     "sector": "Consumer Cyclical",
     "price": 4467.4,
     "mcap": 5422,
-    "rank": 59,
+    "rank": 60,
     "rs": 92
    },
    {
@@ -43060,22 +43060,22 @@
     "rs": 86
    },
    {
-    "symbol": "INDGN",
-    "name": "INDEGENE LIMITED",
-    "sector": "Healthcare",
-    "price": 711.05,
-    "mcap": 17447,
-    "rank": 69,
-    "rs": 86
-   },
-   {
     "symbol": "AJAXENGG",
     "name": "AJAX ENGINEERING LIMITED",
     "sector": "Industrials",
     "price": 719.4,
     "mcap": 8402,
-    "rank": 70,
+    "rank": 69,
     "rs": 85
+   },
+   {
+    "symbol": "INDGN",
+    "name": "INDEGENE LIMITED",
+    "sector": "Healthcare",
+    "price": 711.05,
+    "mcap": 17447,
+    "rank": 70,
+    "rs": 86
    },
    {
     "symbol": "DIFFNKG",
@@ -43084,15 +43084,6 @@
     "price": 499.25,
     "mcap": 1679,
     "rank": 75,
-    "rs": 91
-   },
-   {
-    "symbol": "DATAPATTNS",
-    "name": "DATA PATTERNS INDIA LTD",
-    "sector": "Industrials",
-    "price": 5192.0,
-    "mcap": 28409,
-    "rank": 77,
     "rs": 90
    },
    {
@@ -43100,9 +43091,18 @@
     "name": "VARDHMAN SPC STEEL LTD",
     "sector": "Basic Materials",
     "price": 424.05,
-    "mcap": 4058,
-    "rank": 78,
+    "mcap": 4013,
+    "rank": 77,
     "rs": 88
+   },
+   {
+    "symbol": "DATAPATTNS",
+    "name": "DATA PATTERNS INDIA LTD",
+    "sector": "Industrials",
+    "price": 5192.0,
+    "mcap": 28409,
+    "rank": 78,
+    "rs": 90
    },
    {
     "symbol": "BEML",
@@ -43154,8 +43154,8 @@
     "name": "SANATHAN TEXTILES LIMITED",
     "sector": "Consumer Cyclical",
     "price": 632.8,
-    "mcap": 5227,
-    "rank": 92,
+    "mcap": 5331,
+    "rank": 93,
     "rs": 89
    },
    {
@@ -43163,8 +43163,8 @@
     "name": "WELSPUN LIVING LIMITED",
     "sector": "Consumer Cyclical",
     "price": 265.0,
-    "mcap": 24591,
-    "rank": 94,
+    "mcap": 25179,
+    "rank": 98,
     "rs": 96
    },
    {
@@ -43173,7 +43173,7 @@
     "sector": "Technology",
     "price": 4497.5,
     "mcap": 47668,
-    "rank": 103,
+    "rank": 104,
     "rs": 85
    },
    {
@@ -43191,7 +43191,7 @@
     "sector": "Basic Materials",
     "price": 250.36,
     "mcap": 7991,
-    "rank": 119,
+    "rank": 118,
     "rs": 98
    },
    {
@@ -43199,8 +43199,8 @@
     "name": "URBAN COMPANY LIMITED",
     "sector": "Technology",
     "price": 201.91,
-    "mcap": 32628,
-    "rank": 120,
+    "mcap": 32910,
+    "rank": 122,
     "rs": 91
    },
    {
@@ -43209,7 +43209,7 @@
     "sector": "Healthcare",
     "price": 1170.35,
     "mcap": 18443,
-    "rank": 122,
+    "rank": 123,
     "rs": 79
    },
    {
@@ -43218,7 +43218,7 @@
     "sector": "Industrials",
     "price": 1400.1,
     "mcap": 14516,
-    "rank": 126,
+    "rank": 127,
     "rs": 90
    },
    {
@@ -43235,7 +43235,7 @@
     "name": "SUNTECK REALTY LIMITED",
     "sector": "Real Estate",
     "price": 353.25,
-    "mcap": 5092,
+    "mcap": 5208,
     "rank": 132,
     "rs": 73
    },
@@ -43253,8 +43253,8 @@
     "name": "STAR HEALTH & AL INS CO L",
     "sector": "Financial Services",
     "price": 648.7,
-    "mcap": 37461,
-    "rank": 140,
+    "mcap": 38240,
+    "rank": 139,
     "rs": 82
    },
    {
@@ -43272,7 +43272,7 @@
     "sector": "Healthcare",
     "price": 934.65,
     "mcap": 14650,
-    "rank": 153,
+    "rank": 152,
     "rs": 95
    },
    {
@@ -43280,8 +43280,8 @@
     "name": "LEELA PALACES HOTEL LTD",
     "sector": "Consumer Cyclical",
     "price": 772.85,
-    "mcap": 26012,
-    "rank": 160,
+    "mcap": 25970,
+    "rank": 159,
     "rs": 96
    },
    {
@@ -43308,7 +43308,7 @@
     "sector": "Consumer Cyclical",
     "price": 2719.0,
     "mcap": 18720,
-    "rank": 173,
+    "rank": 171,
     "rs": 95
    },
    {
@@ -43317,7 +43317,7 @@
     "sector": "Technology",
     "price": 1889.6,
     "mcap": 17666,
-    "rank": 178,
+    "rank": 179,
     "rs": 93
    },
    {
@@ -43380,7 +43380,7 @@
     "sector": "Basic Materials",
     "price": 5519.9,
     "mcap": 57716,
-    "rank": 193,
+    "rank": 192,
     "rs": 91
    },
    {
@@ -43389,7 +43389,7 @@
     "sector": "Energy",
     "price": 344.8,
     "mcap": 51473,
-    "rank": 194,
+    "rank": 193,
     "rs": 82
    },
    {
@@ -43398,7 +43398,7 @@
     "sector": "Healthcare",
     "price": 3338.6,
     "mcap": 54869,
-    "rank": 195,
+    "rank": 194,
     "rs": 94
    },
    {
@@ -43407,7 +43407,7 @@
     "sector": "Energy",
     "price": 1543.0,
     "mcap": 59291,
-    "rank": 197,
+    "rank": 196,
     "rs": 96
    }
   ],
@@ -43418,7 +43418,7 @@
     "sector": "Industrials",
     "price": 1060.4,
     "mcap": 1712,
-    "rank": 13,
+    "rank": 14,
     "rs": 92
    },
    {
@@ -43427,7 +43427,7 @@
     "sector": "Consumer Cyclical",
     "price": 2107.0,
     "mcap": 5589,
-    "rank": 36,
+    "rank": 35,
     "rs": 63
    },
    {
@@ -43436,7 +43436,7 @@
     "sector": "Basic Materials",
     "price": 450.05,
     "mcap": 4130,
-    "rank": 53,
+    "rank": 51,
     "rs": 58
    },
    {
@@ -43471,7 +43471,7 @@
     "name": "TRIDENT LIMITED",
     "sector": "Consumer Cyclical",
     "price": 24.33,
-    "mcap": 12459,
+    "mcap": 12398,
     "rank": 80,
     "rs": 55
    },
@@ -43490,7 +43490,7 @@
     "sector": "Industrials",
     "price": 274.17,
     "mcap": 11379,
-    "rank": 99,
+    "rank": 97,
     "rs": 71
    },
    {
@@ -43508,7 +43508,7 @@
     "sector": "Healthcare",
     "price": 1170.35,
     "mcap": 18443,
-    "rank": 122,
+    "rank": 123,
     "rs": 79
    },
    {
@@ -43516,8 +43516,8 @@
     "name": "STAR HEALTH & AL INS CO L",
     "sector": "Financial Services",
     "price": 648.7,
-    "mcap": 37461,
-    "rank": 140,
+    "mcap": 38240,
+    "rank": 139,
     "rs": 82
    },
    {
@@ -43534,8 +43534,8 @@
     "name": "SANOFI INDIA LIMITED",
     "sector": "Healthcare",
     "price": 3281.0,
-    "mcap": 7585,
-    "rank": 149,
+    "mcap": 7324,
+    "rank": 148,
     "rs": 58
    },
    {
@@ -43564,15 +43564,6 @@
     "mcap": 35470,
     "rank": 189,
     "rs": 91
-   },
-   {
-    "symbol": "YESBANK",
-    "name": "YES BANK LIMITED",
-    "sector": "Financial Services",
-    "price": 21.2,
-    "mcap": 57511,
-    "rank": 190,
-    "rs": 49
    }
   ],
   "IPO": [
@@ -43602,6 +43593,15 @@
     "mcap": 4550,
     "rank": null,
     "rs": 99
+   },
+   {
+    "symbol": "SMT",
+    "name": "SAHAJANAND MEDICAL TECH L",
+    "sector": "Healthcare",
+    "price": 660.25,
+    "mcap": 6645,
+    "rank": null,
+    "rs": null
    }
   ]
  }
