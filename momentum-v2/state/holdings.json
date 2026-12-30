@@ -60,11 +60,6 @@
       "entry_date": "2026-11-20",
       "weight": 0.059375
     },
-    "CNL.NS": {
-      "entry_price": 1351.699951171875,
-      "entry_date": "2026-11-27",
-      "weight": 0.05277777777777777
-    },
     "ALICON.NS": {
       "entry_price": 1009.5999755859375,
       "entry_date": "2026-11-27",
@@ -99,9 +94,14 @@
       "entry_price": 3854.199951171875,
       "entry_date": "2026-12-23",
       "weight": 0.0475
+    },
+    "CENTUM.NS": {
+      "entry_price": 5144.7998046875,
+      "entry_date": "2026-12-31",
+      "weight": 0.0475
     }
   },
-  "last_rebalance": "2026-12-23",
+  "last_rebalance": "2026-12-31",
   "history": [
     {
       "date": "2026-09-27",
@@ -296,31 +296,36 @@
       "sold": [
         "RATNAVEER"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "bought": [
+        "CENTUM"
+      ],
+      "sold": [
+        "CNL"
+      ]
     }
   ],
   "buyable": [
     "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
+    "ABDL.NS",
     "AEGISLOG.NS",
-    "AETHER.NS",
     "AGARWALEYE.NS",
-    "AJAXENGG.NS",
     "AKUMS.NS",
     "ALICON.NS",
     "ANANDRATHI.NS",
+    "ANGELONE.NS",
     "APLLTD.NS",
-    "ASTRAMICRO.NS",
     "BEML.NS",
     "BLSE.NS",
-    "CARRARO.NS",
     "CENTUM.NS",
     "CRAFTSMAN.NS",
     "CYIENT.NS",
-    "DATAPATTNS.NS",
-    "DIFFNKG.NS",
-    "EIMCOELECO.NS",
+    "ENDURANCE.NS",
     "ENGINERSIN.NS",
-    "FLUOROCHEM.NS",
+    "FINEORG.NS",
     "GLAND.NS",
     "GOKEX.NS",
     "HMAAGRO.NS",
@@ -329,33 +334,28 @@
     "INOXINDIA.NS",
     "JUBLPHARMA.NS",
     "JYOTICNC.NS",
-    "KDDL.NS",
     "KMEW.NS",
     "KRISHANA.NS",
     "LTTS.NS",
-    "LUMAXTECH.NS",
     "MEDANTA.NS",
     "METROPOLIS.NS",
     "MINDACORP.NS",
-    "NELCAST.NS",
-    "NEULANDLAB.NS",
+    "NITINSPIN.NS",
     "PDSL.NS",
     "PETRONET.NS",
-    "PGIL.NS",
     "PPLPHARMA.NS",
     "PRIVISCL.NS",
     "RKFORGE.NS",
+    "SAILIFE.NS",
     "SAMBHV.NS",
     "SANATHAN.NS",
     "SHAILY.NS",
     "SHARDAMOTR.NS",
     "STARHEALTH.NS",
     "SUNTECK.NS",
-    "SYNCOMF.NS",
     "THELEELA.NS",
-    "UNIMECH.NS",
     "URBANCO.NS",
-    "VSSL.NS",
+    "VADILALIND.NS",
     "WELSPUNLIV.NS"
   ]
 }
