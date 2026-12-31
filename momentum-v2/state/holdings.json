@@ -1,54 +1,9 @@
 {
   "holdings": {
-    "SYNCOMF.NS": {
-      "entry_price": 20.049999237060547,
-      "entry_date": "2026-09-27",
-      "weight": 0.0475
-    },
-    "ROSSTECH.NS": {
-      "entry_price": 1402.699951171875,
-      "entry_date": "2026-09-27",
-      "weight": 0.0475
-    },
-    "KOPRAN.NS": {
-      "entry_price": 254.3000030517578,
-      "entry_date": "2026-10-08",
-      "weight": 0.0475
-    },
-    "ORIENTHOT.NS": {
-      "entry_price": 160.86000061035156,
-      "entry_date": "2026-10-30",
-      "weight": 0.0475
-    },
-    "NITINSPIN.NS": {
-      "entry_price": 664.2999877929688,
-      "entry_date": "2026-11-04",
-      "weight": 0.0475
-    },
-    "EIMCOELECO.NS": {
-      "entry_price": 2431.10009765625,
-      "entry_date": "2026-11-06",
-      "weight": 0.07916666666666666
-    },
     "UNIMECH.NS": {
       "entry_price": 1739.300048828125,
       "entry_date": "2026-11-06",
       "weight": 0.07916666666666666
-    },
-    "UTTAMSUGAR.NS": {
-      "entry_price": 374.70001220703125,
-      "entry_date": "2026-11-17",
-      "weight": 0.06785714285714285
-    },
-    "INDGN.NS": {
-      "entry_price": 666.2000122070312,
-      "entry_date": "2026-11-17",
-      "weight": 0.06785714285714285
-    },
-    "AVTNPL.NS": {
-      "entry_price": 103.43000030517578,
-      "entry_date": "2026-11-20",
-      "weight": 0.059375
     },
     "AARTIDRUGS.NS": {
       "entry_price": 505.75,
@@ -65,43 +20,88 @@
       "entry_date": "2026-11-27",
       "weight": 0.05277777777777777
     },
-    "KDDL.NS": {
-      "entry_price": 4694.2998046875,
-      "entry_date": "2026-12-02",
-      "weight": 0.0475
-    },
-    "HONASA.NS": {
-      "entry_price": 538.0499877929688,
-      "entry_date": "2026-12-02",
-      "weight": 0.0475
-    },
-    "DBOL.NS": {
-      "entry_price": 161.49000549316406,
-      "entry_date": "2026-12-10",
-      "weight": 0.0475
-    },
     "SHARDAMOTR.NS": {
       "entry_price": 1144.0999755859375,
       "entry_date": "2026-12-11",
-      "weight": 0.0475
-    },
-    "HMAAGRO.NS": {
-      "entry_price": 37.560001373291016,
-      "entry_date": "2026-12-22",
-      "weight": 0.0475
-    },
-    "SHAILY.NS": {
-      "entry_price": 3854.199951171875,
-      "entry_date": "2026-12-23",
       "weight": 0.0475
     },
     "CENTUM.NS": {
       "entry_price": 5144.7998046875,
       "entry_date": "2026-12-31",
       "weight": 0.0475
+    },
+    "ENGINERSIN.NS": {
+      "entry_price": 336.79998779296875,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "HARSHA.NS": {
+      "entry_price": 510.6499938964844,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "VADILALIND.NS": {
+      "entry_price": 8118.5,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "SYNCOMF.NS": {
+      "entry_price": 30.229999542236328,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "MINDACORP.NS": {
+      "entry_price": 816.0,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "SHAILY.NS": {
+      "entry_price": 3803.89990234375,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "PVRINOX.NS": {
+      "entry_price": 1616.300048828125,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "FINEORG.NS": {
+      "entry_price": 6918.0,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "INDGN.NS": {
+      "entry_price": 711.2000122070312,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "ICIL.NS": {
+      "entry_price": 666.4500122070312,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "NITINSPIN.NS": {
+      "entry_price": 722.2000122070312,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "HONASA.NS": {
+      "entry_price": 572.9500122070312,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "PPLPHARMA.NS": {
+      "entry_price": 260.3999938964844,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
+    },
+    "AETHER.NS": {
+      "entry_price": 2150.0,
+      "entry_date": "2027-01-01",
+      "weight": 0.0475
     }
   },
-  "last_rebalance": "2026-12-31",
+  "last_rebalance": "2027-01-01",
   "history": [
     {
       "date": "2026-09-27",
@@ -305,56 +305,94 @@
       "sold": [
         "CNL"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "bought": [
+        "ENGINERSIN",
+        "HARSHA",
+        "VADILALIND",
+        "SYNCOMF",
+        "MINDACORP",
+        "SHAILY",
+        "PVRINOX",
+        "FINEORG",
+        "INDGN",
+        "ICIL",
+        "NITINSPIN",
+        "HONASA",
+        "PPLPHARMA",
+        "AETHER"
+      ],
+      "sold": [
+        "SYNCOMF",
+        "ROSSTECH",
+        "KOPRAN",
+        "ORIENTHOT",
+        "NITINSPIN",
+        "EIMCOELECO",
+        "UTTAMSUGAR",
+        "INDGN",
+        "AVTNPL",
+        "KDDL",
+        "HONASA",
+        "DBOL",
+        "HMAAGRO",
+        "SHAILY"
+      ]
     }
   ],
   "buyable": [
-    "AARTIDRUGS.NS",
     "AARTIPHARM.NS",
     "ABDL.NS",
-    "AEGISLOG.NS",
-    "AGARWALEYE.NS",
-    "AKUMS.NS",
+    "AETHER.NS",
     "ALICON.NS",
     "ANANDRATHI.NS",
-    "ANGELONE.NS",
     "APLLTD.NS",
+    "ASTRAMICRO.NS",
     "BEML.NS",
     "BLSE.NS",
     "CENTUM.NS",
     "CRAFTSMAN.NS",
     "CYIENT.NS",
+    "DYNAMATECH.NS",
     "ENDURANCE.NS",
     "ENGINERSIN.NS",
     "FINEORG.NS",
+    "FLUOROCHEM.NS",
+    "FORCEMOT.NS",
     "GLAND.NS",
-    "GOKEX.NS",
-    "HMAAGRO.NS",
+    "HARSHA.NS",
     "HONASA.NS",
+    "ICIL.NS",
     "INDGN.NS",
     "INOXINDIA.NS",
-    "JUBLPHARMA.NS",
+    "ITCHOTELS.NS",
     "JYOTICNC.NS",
-    "KMEW.NS",
     "KRISHANA.NS",
     "LTTS.NS",
+    "LUMAXTECH.NS",
     "MEDANTA.NS",
     "METROPOLIS.NS",
     "MINDACORP.NS",
+    "NEULANDLAB.NS",
     "NITINSPIN.NS",
-    "PDSL.NS",
     "PETRONET.NS",
+    "PGIL.NS",
     "PPLPHARMA.NS",
     "PRIVISCL.NS",
+    "PVRINOX.NS",
     "RKFORGE.NS",
     "SAILIFE.NS",
     "SAMBHV.NS",
     "SANATHAN.NS",
     "SHAILY.NS",
     "SHARDAMOTR.NS",
-    "STARHEALTH.NS",
     "SUNTECK.NS",
+    "SYNCOMF.NS",
+    "TCPLPACK.NS",
     "THELEELA.NS",
-    "URBANCO.NS",
+    "UNIMECH.NS",
     "VADILALIND.NS",
     "WELSPUNLIV.NS"
   ]
