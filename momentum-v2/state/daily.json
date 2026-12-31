@@ -44693,7 +44693,7 @@
     "price": 1204.5,
     "mcap": 26927,
     "rank": 161,
-    "rs": 88
+    "rs": 87
    },
    {
     "symbol": "FORCEMOT",
@@ -44912,15 +44912,6 @@
     "sector": "Consumer Cyclical",
     "price": 196.9,
     "mcap": 1108,
-    "rank": null,
-    "rs": null
-   },
-   {
-    "symbol": "SMT",
-    "name": "SAHAJANAND MEDICAL TECH L",
-    "sector": "Healthcare",
-    "price": 638.85,
-    "mcap": 6645,
     "rank": null,
     "rs": null
    }
